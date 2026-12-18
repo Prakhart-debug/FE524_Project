@@ -1,0 +1,5 @@
+metric,n_questions,assistant_mean,assistant_scored,baseline_mean,baseline_scored,scored_by
+correctness,8,0.938,8,0.562,8,"AI (Claude), not human-reviewed"
+factual_support,8,1.0,8,0.643,7,"AI (Claude), not human-reviewed"
+citation_accuracy,8,1.0,8,,0,"AI (Claude), not human-reviewed"
+comparison_accuracy,8,1.0,8,0.562,8,"AI (Claude), not human-reviewed"

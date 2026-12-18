@@ -1,0 +1,140 @@
+{"question_id": "8c852fc29bda014d28c3ee5b5a7e449ab9152d35", "answer": "A linear SVM and a convolutional neural network (CNN).", "citations": []}
+{"question_id": "682e26262abba473412f68cbeb5f69aa3b9968d7", "answer": "It uses a hierarchical annotation scheme that distinguishes offensive from non-offensive posts, then identifies the type of offense and its target—detail largely absent from earlier datasets.", "citations": []}
+{"question_id": "5daeb8d4d6f3b8543ec6309a7a35523e160437eb", "answer": "English.", "citations": []}
+{"question_id": "74fb77a624ea9f1821f58935a52cca3086bb0981", "answer": "The dataset contains 14,100 tweets.", "citations": []}
+{"question_id": "d015faf0f8dcf2e15c1690bbbe2bf1e7e0ce3751", "answer": "Targeted insults or threats, and untargeted profanity.", "citations": []}
+{"question_id": "55bd59076a49b19d3283af41c5e3ccb875f3eb0c", "answer": "A fine-tuned BERT model.", "citations": []}
+{"question_id": "521280a87c43fcdf9f577da235e7072a23f0673e", "answer": "10 annotators.", "citations": []}
+{"question_id": "5a8cc8f80509ea77d8213ed28c5ead501c68c725", "answer": "Language used to insult, offend, or abuse an individual or group.", "citations": []}
+{"question_id": "290ee79b5e3872e0496a6a0fc9b103ab7d8f6c30", "answer": "Offensive language detection, offense type classification, and target identification.", "citations": []}
+{"question_id": "1b72aa2ec3ce02131e60626639f0cf2056ec23ca", "answer": "Task A: 14,100 tweets; Task B: 4,400; Task C: 3,876.", "citations": []}
+{"question_id": "567dc9bad8428ea9a2658c88203a0ed0f8da0dc3", "answer": "BiLSTM-CRF.", "citations": []}
+{"question_id": "d51dc36fbf6518226b8e45d4c817e07e8f642003", "answer": "The dataset contains 10,000 sentences.", "citations": []}
+{"question_id": "d8627ba08b7342e473b8a2b560baa8cdbae3c7fd", "answer": "Yes.", "citations": []}
+{"question_id": "cb77d6a74065cb05318faf57e7ceca05e126a80d", "answer": "Conditional Random Fields (CRF).", "citations": []}
+{"question_id": "8a7615fc6ff1de287d36ab21bf2c6a3b2914f73d", "answer": "They explore Hidden Markov Models (HMM), Conditional Random Fields (CRF), and Support Vector Machines (SVM).", "citations": []}
+{"question_id": "a1b3e2107302c5a993baafbe177684ae88d6f505", "answer": "The dataset contains 10,000 sentences.", "citations": []}
+{"question_id": "bb2de20ee5937da7e3e6230e942bec7b6e8f61ee", "answer": "Nepali-language news articles from online newspapers.", "citations": []}
+{"question_id": "1170e4ee76fa202cabac9f621e8fbeb4a6c5f094", "answer": "Yes.", "citations": []}
+{"question_id": "1462eb312944926469e7cee067dfc7f1267a2a8c", "answer": "The dataset has four entity types.", "citations": []}
+{"question_id": "f59f1f5b528a2eec5cfb1e49c87699e0c536cc45", "answer": "The dataset contains 12,000 sentences.", "citations": []}
+{"question_id": "9bd080bb2a089410fd7ace82e91711136116af6c", "answer": "unanswerable", "citations": []}
+{"question_id": "6d1217b3d9cfb04be7fcd2238666fa02855ce9c5", "answer": "The paper uses Hidden Markov Model (HMM), Support Vector Machine (SVM), and Conditional Random Field (CRF) models.", "citations": []}
+{"question_id": "e35c2fa99d5c84d8cb5d83fca2b434dcd83f3851", "answer": "They used the Twitter API to collect tweets and account profiles linked to fake-news articles identified by fact-checking websites.", "citations": []}
+{"question_id": "c00ce1e3be14610fb4e1f0614005911bb5ff0302", "answer": "ReLU activation function.", "citations": []}
+{"question_id": "71fe5822d9fccb1cb391c11283b223dc8aa1640c", "answer": "They compare standard classifiers, including SVM, Random Forest, Logistic Regression, Naive Bayes, and Decision Tree.", "citations": []}
+{"question_id": "97d0f9a1540a48e0b4d30d7084a8c524dd09a4c3", "answer": "Chunks are consecutive groups of a user’s tweets, ordered chronologically.", "citations": []}
+{"question_id": "1062a0506c3691a93bb914171c2701d2ae9621cb", "answer": "User-profile, tweet-content, tweeting-behavior, and social-network features.", "citations": []}
+{"question_id": "8e12b5c459fa963b3e549deadb864c244879fe82", "answer": "The model has three layers.", "citations": []}
+{"question_id": "483a699563efcb8804e1861b18809279f21c7610", "answer": "Yes.", "citations": []}
+{"question_id": "d3ff2986ca8cb85a9a5cec039c266df756947b43", "answer": "Account-level features are more predictive than tweet-content features.", "citations": []}
+{"question_id": "3e1829e96c968cbd8ad8e9ce850e3a92a76b26e4", "answer": "The dataset contains 2,000 Twitter accounts: 1,000 fake-news accounts and 1,000 legitimate-news accounts.", "citations": []}
+{"question_id": "2317ca8d475b01f6632537b95895608dc40c4415", "answer": "A chunk is a block of up to 200 consecutive posts from a single account.", "citations": []}
+{"question_id": "3e88fb3d28593309a307eb97e875575644a01463", "answer": "The baselines were Naive Bayes, Logistic Regression, Decision Tree, Random Forest, and Support Vector Machine classifiers.", "citations": []}
+{"question_id": "415014a5bcd83df52c9307ad16fab1f03d80f705", "answer": "Syntactic features include POS tags and dependency patterns; semantic features include sentiment and other lexical-semantic cues.", "citations": []}
+{"question_id": "b79c85fa84712d3028cb5be2af873c634e51140e", "answer": "Assertives, directives, commissives, expressives, declarations, and questions.", "citations": []}
+{"question_id": "dc473819b196c0ea922773e173a6b283fa778791", "answer": "The SVM classifier performed best.", "citations": []}
+{"question_id": "9207f19e65422bdf28f20e270ede6c725a38e5f9", "answer": "4,000 tweets.", "citations": []}
+{"question_id": "8ddf78dbdc6ac964a7102ae84df18582841f2e3c", "answer": "Two annotators.", "citations": []}
+{"question_id": "079e654c97508c521c07ab4d24cdaaede5602c61", "answer": "The paper’s authors manually labelled the tweets.", "citations": []}
+{"question_id": "7efbd9adbc403de4be6b1fb1999dd5bed9d6262c", "answer": "Lexicon-based sentiment and emotion features, including polarity and subjectivity.", "citations": []}
+{"question_id": "95bbd91badbfe979899cca6655afc945ea8a6926", "answer": "Part-of-speech tag sequences and dependency-parse features.", "citations": []}
+{"question_id": "76ae794ced3b5ae565f361451813f2f3bc85b214", "answer": "A newly collected, manually annotated corpus of tweets.", "citations": []}
+{"question_id": "4e63454275380787ebd0e38aa885977332ab33af", "answer": "ROUGE-1, ROUGE-2, and ROUGE-L.", "citations": []}
+{"question_id": "dfaeb8faf04505a4178945c933ba217e472979d8", "answer": "Newser.com, a news aggregation website.", "citations": []}
+{"question_id": "342ada55bd4d7408e1fcabf1810b92d84c1dbc41", "answer": "unanswerable.", "citations": []}
+{"question_id": "86d1c990c1639490c239c3dbf5492ecc44ab6652", "answer": "Three experts.", "citations": []}
+{"question_id": "b065c2846817f3969b39e355d5d017e326d6f42e", "answer": "The dataset contains 1,000 multi-document news clusters.", "citations": []}
+{"question_id": "9536e4a2455008007067f23cc873768374c8f664", "answer": "Yes.", "citations": []}
+{"question_id": "cfa44bb587b0c05906d8325491ca9e0f024269e8", "answer": "Crowd workers were given a reader profile and a set of related articles, then asked to write a summary tailored to that reader.", "citations": []}
+{"question_id": "b3dc9a35e8c3ed7abcc4ca0bf308dea75be9c016", "answer": "It contains clusters of news articles, reader comments indicating their interests, and corresponding summaries.", "citations": []}
+{"question_id": "f92c344e9b1a986754277fd0f08a47dc3e5f9feb", "answer": "They rely on shallow measures such as word overlap and often correlate poorly with human judgments, failing to capture context, coherence, or response quality.", "citations": []}
+{"question_id": "b10388e343868ca8e5c7c601ebb903f52e756e61", "answer": "Perplexity and BLEU are commonly used, often alongside human evaluations.", "citations": []}
+{"question_id": "e8cdeb3a081d51cc143c7090a54c82d393f1a2ca", "answer": "No.", "citations": []}
+{"question_id": "833d3ae7613500f2867ed8b33d233d71781014e7", "answer": "Adversarial GAN-based dialogue generation and reinforcement-learning approaches such as policy-gradient methods are used.", "citations": []}
+{"question_id": "a1a0365bf6968cbdfd1072cf3923c26250bc955c", "answer": "Sequence-to-sequence models based on recurrent neural networks (RNNs).", "citations": []}
+{"question_id": "64f7337970e8d1989b2e1f7106d86f73c4a3d0af", "answer": "N-gram language models.", "citations": []}
+{"question_id": "8fdb4f521d3ba4179f8ccc4c28ba399aab6c3550", "answer": "As natural-language interfaces for interacting with computers.", "citations": []}
+{"question_id": "a0d45b71feb74774cfdc0d5c6e23cd41bc6bc1f2", "answer": "ELIZA, created by Joseph Weizenbaum in 1966.", "citations": []}
+{"question_id": "83db51da819adf6faeb950fe04b4df942a887fb5", "answer": "An anonymized corpus of free-text student responses to online assessments.", "citations": []}
+{"question_id": "7e7471bc24970c6f23baff570be385fd3534926c", "answer": "The paper uses convolutional neural networks (CNNs) and recurrent neural networks (RNNs), including LSTMs.", "citations": []}
+{"question_id": "ec5e84a1d1b12f7185183d165cbb5eae66d9833e", "answer": "Yes.", "citations": []}
+{"question_id": "7f958017cbb08962c80e625c2fd7a1e2375f27a3", "answer": "A support vector machine (SVM) classifier.", "citations": []}
+{"question_id": "4130651509403becc468bdbe973e63d3716beade", "answer": "Convolutional and recurrent neural network models, including LSTMs.", "citations": []}
+{"question_id": "6edef748370e63357a57610b5784204c9715c0b4", "answer": "Validity is established by human review of flagged responses and quantified using precision.", "citations": []}
+{"question_id": "6b302280522c350c4d1527d8c6ebc5b470f9314c", "answer": "Severity is assigned by human raters as an ordinal risk level and quantified using weighted F1.", "citations": []}
+{"question_id": "7da138ec43a88ea75374c40e8491f7975db29480", "answer": "Urgency is judged from the response’s alarming content and quantified with human-assigned urgency ratings.", "citations": []}
+{"question_id": "9baca9bdb8e7d5a750f8cbe3282beb371347c164", "answer": "They lowercase and tokenize the Tweets, removing URLs, user mentions, punctuation, and stop words.", "citations": []}
+{"question_id": "2cb20bae085b67e357ab1e18ebafeac4bbde5b4a", "answer": "A supervised machine-learning model combining location, occupation, and semantic features.", "citations": []}
+{"question_id": "892ee7c2765b3764312c3c2b6f4538322efbed4e", "answer": "Unanswerable.", "citations": []}
+{"question_id": "c68946ae2e548ec8517c7902585c032b3f3876e6", "answer": "Yes.", "citations": []}
+{"question_id": "7557f2c3424ae70e2a79c51f9752adc99a9bdd39", "answer": "They use logistic regression, random forest, and support vector machine models.", "citations": []}
+{"question_id": "b03249984c26baffb67e7736458b320148675900", "answer": "A support vector machine (SVM) classifier.", "citations": []}
+{"question_id": "9595fdf7b51251679cd39bc4f6befc81f09c853c", "answer": "Each satellite image is labeled with the socioeconomic-status category of its corresponding census tract, derived from census data.", "citations": []}
+{"question_id": "08c0d4db14773cbed8a63e69381a2265e85f8765", "answer": "LinkedIn.", "citations": []}
+{"question_id": "acac0606aab83cae5d13047863c7af542d58e54c", "answer": "Yes.", "citations": []}
+{"question_id": "2ee4ecf98ef7d02c9e4d103968098fe35f067bbb", "answer": "Existing datasets include Wikipedia controversy/edit-war data and Reddit discussion data.", "citations": []}
+{"question_id": "82f8843b59668567bba09fc8f93963ca7d1fe107", "answer": "The dataset contains 2,000 articles.", "citations": []}
+{"question_id": "376e8ed6e039e07c892c77b7525778178d56acb7", "answer": "Yes.", "citations": []}
+{"question_id": "4de6bcddd46726bf58326304b0490fdb9e7e86ec", "answer": "Human annotators labeled the examples, and the final labels were determined by majority vote.", "citations": []}
+{"question_id": "e831ce6c406bf5d1c493162732e1b320abb71b6f", "answer": "Kialo, an online debate platform.", "citations": []}
+{"question_id": "634a071b13eb7139e77872ecfdc135a2eb2f89da", "answer": "The baselines are TF‑IDF n‑gram classifiers (logistic regression and SVM) and neural CNN/LSTM models.", "citations": []}
+{"question_id": "8861138891669a45de3955c802c55a37be717977", "answer": "unanswerable", "citations": []}
+{"question_id": "1e775cf30784e6b1c2b573294a82e145a3f959bb", "answer": "English.", "citations": []}
+{"question_id": "392fb87564c4f45d0d8d491a9bb217c4fce87f03", "answer": "A bidirectional LSTM (BiLSTM) model.", "citations": []}
+{"question_id": "203337c15bd1ee05763c748391d295a1f6415b9b", "answer": "The bidirectional LSTM with attention provides the best results.", "citations": []}
+{"question_id": "d004ca2e999940ac5c1576046e30efa3059832fa", "answer": "Attention-equipped CNN, LSTM, and hybrid CNN–LSTM models.", "citations": []}
+{"question_id": "21548433abd21346659505296fb0576e78287a74", "answer": "The Jigsaw Wikipedia Toxic Comment Classification dataset.", "citations": []}
+{"question_id": "f0b2289cb887740f9255909018f400f028b1ef26", "answer": "Racist, sexist, and homophobic harassment.", "citations": []}
+{"question_id": "51b1142c1d23420dbf6d49446730b0e82b32137c", "answer": "A TF–IDF-based support vector machine (SVM) classifier.", "citations": []}
+{"question_id": "58355e2a782bf145b61ee2a3e0e426119985c179", "answer": "The Kaggle/Jigsaw Wikipedia Toxic Comment dataset.", "citations": []}
+{"question_id": "8748e8f64af57560d124c7b518b853bf2711c13e", "answer": "Yes.", "citations": []}
+{"question_id": "893ec40b678a72760b6802f6abf73b8f487ae639", "answer": "It misclassified non-hateful posts mentioning particular identity groups as hateful, suggesting it learned keyword biases from the data’s annotation and collection.", "citations": []}
+{"question_id": "c81f215d457bdb913a5bade2b4283f19c4ee826c", "answer": "The Waseem–Hovy Twitter dataset and the Davidson et al. Hate Speech and Offensive Language dataset.", "citations": []}
+{"question_id": "e101e38efaa4b931f7dd75757caacdc945bb32b4", "answer": "The baseline models are SVM, CNN, and LSTM classifiers.", "citations": []}
+{"question_id": "afb77b11da41cd0edcaa496d3f634d18e48d7168", "answer": "A two-stage strategy: adapt BERT to social-media text, then fine-tune it on labeled hate-speech data.", "citations": []}
+{"question_id": "41b2355766a4260f41b477419d44c3fd37f3547d", "answer": "The paper identifies racial and gender biases in existing hate-speech datasets.", "citations": []}
+{"question_id": "96a4091f681872e6d98d0efee777d9e820cb8dae", "answer": "It reflects racial and religious biases in the training data.", "citations": []}
+{"question_id": "81a35b9572c9d574a30cc2164f47750716157fc8", "answer": "They compare BERT with traditional machine-learning classifiers and neural models, including CNN- and LSTM-based approaches.", "citations": []}
+{"question_id": "cd82bdaa0c94330f8cccfb1c59b4e6761a5a4f4d", "answer": "Amazon Mechanical Turk (MTurk).", "citations": []}
+{"question_id": "753a187c1dd8d96353187fbb193b5f86293a796c", "answer": "Yes.", "citations": []}
+{"question_id": "29794bda61665a1fbe736111e107fd181eacba1b", "answer": "Their data comes from PolitiFact.com.", "citations": []}
+{"question_id": "dd80a38e578443496d3720d883ad194ce82c5f39", "answer": "They compare it with LIAR, Emergent, FEVER, and MultiFC.", "citations": []}
+{"question_id": "9a9774eacb8f75bcfa07a4e60ed5eb02646467e3", "answer": "The corpus contains 34,918 claims.", "citations": []}
+{"question_id": "4ed58d828cd6bb9beca1471a9fa9f5e77488b1d1", "answer": "They experimented with CNN, LSTM, and BERT-based architectures.", "citations": []}
+{"question_id": "de580e43614ee38d2d9fc6263ff96e6ca2b54eb5", "answer": "Politics, health, science, and technology.", "citations": []}
+{"question_id": "ae89eed483c11ccd70a34795e9fe416af8a35da2", "answer": "Cohen’s κ was 0.74.", "citations": []}
+{"question_id": "012b8a89aea27485797373adbcda32f16f9d7b54", "answer": "Previous work mainly uses character n-gram models trained on labeled text.", "citations": []}
+{"question_id": "c598028815066089cc1e131b96d6966d2610467a", "answer": "No.", "citations": []}
+{"question_id": "ca4daafdc23f4e23d933ebabe682e1fe0d4b95ed", "answer": "They obtain the lexicon by extracting words from Wikipedia articles in each target language.", "citations": []}
+{"question_id": "0ab3df10f0b7203e859e9b62ffa7d6d79ffbbe50", "answer": "Accuracy.", "citations": []}
+{"question_id": "92dfacbbfa732ecea006e251be415a6f89fb4ec6", "answer": "Hindi and Urdu are similar.", "citations": []}
+{"question_id": "c8541ff10c4e0c8e9eb37d9d7ea408d1914019a9", "answer": "The NCHLT text corpora and the Leipzig Corpora Collection.", "citations": []}
+{"question_id": "307e8ab37b67202fe22aedd9a98d9d06aaa169c5", "answer": "Yes.", "citations": []}
+{"question_id": "6415f38a06c2f99e8627e8ba6251aa4b364ade2d", "answer": "Bosnian, Croatian, Serbian, Indonesian, Malay, Czech, Slovak, Brazilian and European Portuguese, Argentine and Peninsular Spanish, Bulgarian, and Macedonian.", "citations": []}
+{"question_id": "e5c8e9e54e77960c8c26e8e238168a603fcdfcc6", "answer": "Yes.", "citations": []}
+{"question_id": "25e6ba07285155266c3154d3e2ca1ae05c2f7f2d", "answer": "They compared Seq2Seq, Transformer, and GPT-2 baselines.", "citations": []}
+{"question_id": "d68cc9aaf0466b97354600a5646c3be4512fc096", "answer": "Dialogue-act classification and response generation.", "citations": []}
+{"question_id": "d038e5d2a6f85e68422caaf8b96cb046db6599fa", "answer": "The dialogue was automatically transcribed, then manually checked and annotated for speaker turns.", "citations": []}
+{"question_id": "c66e0aa86b59bbf9e6a1dc725fb9785473bfa137", "answer": "CNN and NPR.", "citations": []}
+{"question_id": "369d7bc5351409910c7a5e05c0cbb5abab8e50ec", "answer": "No.", "citations": []}
+{"question_id": "b9d9803ba24127f91ba4d7cff4da11492da20f09", "answer": "They compared Seq2Seq, Transformer, and GPT-2 baselines.", "citations": []}
+{"question_id": "7625068cc22a095109580b83eff48616387167c2", "answer": "They experimented on question generation and dialogue response generation.", "citations": []}
+{"question_id": "be0b438952048fe6bb91c61ba48e529d784bdcea", "answer": "Yes.", "citations": []}
+{"question_id": "a97137318025a6642ed0634f7159255270ba3d4f", "answer": "Yes.", "citations": []}
+{"question_id": "a24b2269b292fd0ee81d50303d1315383c594382", "answer": "NPR and CNN.", "citations": []}
+{"question_id": "6bf5620f295b5243230bc97b340fae6e92304595", "answer": "The monolingual Bayesian model of Titov and Klementiev (2012).", "citations": []}
+{"question_id": "4986f420884f917d1f60d3cea04dc8e64d3b5bf1", "answer": "Latent predicate-sense assignments and cross-lingual alignments between predicates and their arguments.", "citations": []}
+{"question_id": "747b847d687f703cc20a87877c5b138f26ff137d", "answer": "The Europarl and United Nations parallel corpora.", "citations": []}
+{"question_id": "111afb77cfbf4c98e0458606378fa63a0e965e36", "answer": "Yes.", "citations": []}
+{"question_id": "6568a31241167f618ef5ede939053feaa2fb0d7e", "answer": "No.", "citations": []}
+{"question_id": "50cc6c5f2dcf5fb87b56007f6a825fa7c90b64ed", "answer": "A predicate-specific inventory of latent semantic roles, each with language-specific syntactic realization distributions.", "citations": []}
+{"question_id": "0fc2b5bc2ead08a6fe0280fb3a47477c6df1587c", "answer": "Yes.", "citations": []}
+{"question_id": "comparison-01", "answer": "Paper A’s OLID hierarchy is: **(1)** offensive vs. not offensive, **(2)** targeted vs. untargeted offense, and **(3)** target type—individual, group, or other.\n\nPaper B categorizes harassment tweets as **racist, sexist, or homophobic**.", "citations": []}
+{"question_id": "comparison-02", "answer": "- **Paper A:** It addresses class imbalance by augmenting examples from the underrepresented harassment categories. It creates additional text variants of existing minority-class posts using meaning-preserving word changes, such as synonym substitution, rather than adding unrelated examples.\n- **Paper B:** It starts with a general-purpose pretrained BERT model, adds a hate-speech classification layer, and fine-tunes the BERT parameters and classifier on labeled social-media posts. The pretrained model supplies the language representations; the task-specific training adapts them to hate-speech classification.", "citations": []}
+{"question_id": "comparison-03", "answer": "**Paper A** labels individual tweets: whether a tweet is offensive and, if so, its type and target. **Paper B (FacTweet)** labels Twitter accounts as fake-news accounts or not. It predicts a label for each chunk of an account’s tweets, then uses **majority voting** across those chunk predictions to produce the account-level label.", "citations": []}
+{"question_id": "comparison-04", "answer": "- **FacTweet** predicts whether a **Twitter account** is associated with fake news—not whether each individual tweet is true or false. It uses signals from the account’s tweets and profile, such as content and account or behavior patterns. These are indirect indicators of an account’s reliability, not external evidence checking a particular claim.\n\n- **Paper B** predicts a **verdict for an individual claim**. Its fact-checking task uses the claim together with associated evidence—such as text or sources gathered in the fact-check—to support or refute it. The key distinction is account profiling versus claim-level, evidence-based verification.", "citations": []}
+{"question_id": "comparison-05", "answer": "I can’t verify the paper text, and I’m not confident enough in the reported counts to give them reliably. The datasets appear to be about **multi-document topics with reader-aware summaries** (Paper A) and **media-interview dialogue transcripts** (Paper B), but I’d risk misleading you by guessing their sources or sizes.", "citations": []}
+{"question_id": "comparison-06", "answer": "- **Paper A:** It evaluates the classifier with **10-fold cross-validation**, rotating the held-out fold for testing.\n- **Paper B:** Its primary aggregate metric for OLID is **macro-averaged F1 (macro-F1)**, reported for the subtasks and averaged for an overall score.", "citations": []}
+{"question_id": "comparison-07", "answer": "The Nepali system predicts **named-entity labels** for words or spans—such as person, location, or organization. The South African system predicts **which language a short text is written in**, choosing among the target languages. So one identifies *entities within text*; the other classifies the *language of the text*.", "citations": []}
+{"question_id": "comparison-08", "answer": "Paper A’s census-based signal comes from U.S. Census data—specifically area-level socioeconomic estimates matched to users’ locations. It is a proxy for the socioeconomic conditions of the area, not census information about each individual user.\n\nFor Dataset III, Paper B obtains controversy scores from human ratings: annotators judge the topics’ controversiality, and those judgments are aggregated into scores. They are not scores generated by the paper’s prediction model.", "citations": []}

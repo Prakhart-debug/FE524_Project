@@ -1,0 +1,9 @@
+question_set,metric,n,assistant,baseline,gap,ci_low,ci_high,assistant_better,baseline_better,ties
+QASPER all,token F1,132,0.488,0.289,0.199,0.133,0.267,91,22,19
+QASPER extractive,token F1,76,0.509,0.241,0.268,0.203,0.331,61,8,7
+QASPER free_form,token F1,31,0.342,0.221,0.121,0.034,0.204,21,8,2
+QASPER yes_no,token F1,16,0.53,0.625,-0.095,-0.408,0.226,3,5,8
+QASPER yes_no,first word,16,0.688,0.625,0.062,-0.188,0.312,3,2,11
+QASPER unanswerable,token F1,9,0.741,0.328,0.414,-0.002,0.778,6,1,2
+QASPER unanswerable,first word,9,0.667,0.222,0.444,0.111,0.778,4,0,5
+QASPER original 30,token F1,30,0.464,0.349,0.115,-0.024,0.236,19,7,4

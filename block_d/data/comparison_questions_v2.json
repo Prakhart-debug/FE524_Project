@@ -1,0 +1,228 @@
+[
+  {
+    "question_id": "comparison-01",
+    "kind": "comparison",
+    "paper_ids": [
+      "1902.09666",
+      "1909.13104"
+    ],
+    "question": "Paper A: Predicting the Type and Target of Offensive Posts in Social Media\nPaper B: Attention-based method for categorizing different types of online harassment language\nQuestion: What are the three levels of the OLID annotation hierarchy in Paper A, and what three subcategories does Paper B use for harassment tweets?",
+    "reference_answers": [
+      "Paper A labels whether a tweet is offensive, the offense type, and the offense target. Paper B uses indirect, sexual, and physical harassment as the three harassment subcategories."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1902.09666",
+        "page": 2,
+        "text": "Section 2 gives the OLID hierarchy: offense presence, offense type, and offense target.",
+        "pdf_anchor": "its type (B), and its target (C)"
+      },
+      {
+        "paper_id": "1909.13104",
+        "page": 3,
+        "text": "Paper B lists indirect, sexual, and physical harassment.",
+        "pdf_anchor": "tweets are divided into three sub-categories"
+      }
+    ]
+  },
+  {
+    "question_id": "comparison-02",
+    "kind": "comparison",
+    "paper_ids": [
+      "1909.13104",
+      "1910.12574"
+    ],
+    "question": "Paper A: Attention-based method for categorizing different types of online harassment language\nPaper B: A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media\nQuestion: How does Paper A add examples for underrepresented classes, and how does Paper B initialize and adapt its language model for hate speech classification?",
+    "reference_answers": [
+      "Paper A back-translates indirect and physical harassment tweets from the training set through German, French, and Greek back to English. Paper B starts with pretrained BERT base parameters and fine-tunes on labeled datasets."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1909.13104",
+        "page": 4,
+        "text": "The class imbalance procedure back-translates indirect and physical harassment training tweets through German, French and Greek.",
+        "pdf_anchor": "indirect and physical harassment tweets of the train set"
+      },
+      {
+        "paper_id": "1910.12574",
+        "page": 5,
+        "text": "Section 3.1 initializes from pretrained BERT and fine-tunes on labeled datasets.",
+        "pdf_anchor": "model is initialized with the pre-trained parameters"
+      }
+    ]
+  },
+  {
+    "question_id": "comparison-03",
+    "kind": "comparison",
+    "paper_ids": [
+      "1902.09666",
+      "1910.06592"
+    ],
+    "question": "Paper A: Predicting the Type and Target of Offensive Posts in Social Media\nPaper B: FacTweet: Profiling Fake News Twitter Accounts\nQuestion: Which paper labels individual tweets, which labels accounts, and how does the account-level system combine chunk predictions?",
+    "reference_answers": [
+      "Paper A labels individual tweets. Paper B labels Twitter accounts by taking the majority class across the account's tweet chunks."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1902.09666",
+        "page": 2,
+        "text": "Section 2.1 defines offensive and not offensive as labels on tweets.",
+        "pdf_anchor": "Level A discriminates between the following types"
+      },
+      {
+        "paper_id": "1910.06592",
+        "page": 2,
+        "text": "FacTweet assigns the account the most frequent predicted class among its chunks.",
+        "pdf_anchor": "the majority class of the account’s chunks"
+      }
+    ]
+  },
+  {
+    "question_id": "comparison-04",
+    "kind": "comparison",
+    "paper_ids": [
+      "1910.06592",
+      "1911.01214"
+    ],
+    "question": "Paper A: FacTweet: Profiling Fake News Twitter Accounts\nPaper B: A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking\nQuestion: What is the unit whose factuality or verdict is predicted in each paper, and what evidence does each system use for that prediction?",
+    "reference_answers": [
+      "Paper A predicts factuality for Twitter accounts using chunks of their tweet timelines. Paper B predicts a verdict for individual claims using only the fine-grained evidence linked to each claim."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1910.06592",
+        "page": 2,
+        "text": "The input is the account's tweets arranged into chunks. Chunk labels determine the account label.",
+        "pdf_anchor": "Let t be a Twitter account that contains m tweets"
+      },
+      {
+        "paper_id": "1911.01214",
+        "page": 7,
+        "text": "The paper's experiments predict a claim's verdict given fine-grained evidence (FGE). Using the stance and sources of that evidence is left for future work.",
+        "pdf_anchor": "prediction of a claim’s verdict given FGE"
+      },
+      {
+        "paper_id": "1911.01214",
+        "page": 8,
+        "text": "Claim classification receives only the fine-grained evidence as input.",
+        "pdf_anchor": "we provide only the FGE"
+      }
+    ]
+  },
+  {
+    "question_id": "comparison-05",
+    "kind": "comparison",
+    "paper_ids": [
+      "1708.01065",
+      "2004.03090"
+    ],
+    "question": "Paper A: Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset\nPaper B: Interview: A Large-Scale Open-Source Corpus of Media Dialog\nQuestion: What source material is collected in each dataset, and how large is each in its own reported unit of topics or transcripts?",
+    "reference_answers": [
+      "Paper A combines news documents and reader comments for 45 topics. Paper B collects about 105,000 multiparty interview transcripts from seven NPR programs."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1708.01065",
+        "page": 5,
+        "text": "Section 3.2 describes topic-level news documents and reader comments.",
+        "pdf_anchor": "documents and reader comments under the topic"
+      },
+      {
+        "paper_id": "1708.01065",
+        "page": 6,
+        "text": "Section 3.3 gives the 45-topic count.",
+        "pdf_anchor": "The dataset contains 45 topics"
+      },
+      {
+        "paper_id": "2004.03090",
+        "page": 2,
+        "text": "Section 3 describes 105K multiparty transcripts from seven National Public Radio programs.",
+        "pdf_anchor": "interview transcripts for 7 programs on National"
+      }
+    ]
+  },
+  {
+    "question_id": "comparison-06",
+    "kind": "comparison",
+    "paper_ids": [
+      "1605.05156",
+      "1902.09666"
+    ],
+    "question": "Paper A: Tweet Acts: A Speech Act Classifier for Twitter\nPaper B: Predicting the Type and Target of Offensive Posts in Social Media\nQuestion: What cross-validation setup does Paper A describe for its classifier evaluation, and what primary aggregate metric does Paper B report for OLID?",
+    "reference_answers": [
+      "Paper A evaluates its speech act classifiers with 20-fold cross-validation. Paper B uses macro-averaged F1 as its main aggregate metric and also reports per-class and weighted scores."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1605.05156",
+        "page": 3,
+        "text": "The classifier evaluation uses 20-fold cross-validation.",
+        "pdf_anchor": "evaluated using 20-fold cross valida-"
+      },
+      {
+        "paper_id": "1902.09666",
+        "page": 4,
+        "text": "Section 4 reports macro F1 and additional per-class precision, recall, F1, and weighted averages.",
+        "pdf_anchor": "macro-averaged F1-score"
+      }
+    ]
+  },
+  {
+    "question_id": "comparison-07",
+    "kind": "comparison",
+    "paper_ids": [
+      "1908.05828",
+      "1911.07555"
+    ],
+    "question": "Paper A: Named Entity Recognition for Nepali Language\nPaper B: Short Text Language Identification for Under Resourced Languages\nQuestion: How do the prediction targets differ between the Nepali named entity system and the South African language identification system?",
+    "reference_answers": [
+      "Paper A labels named entities within Nepali text. Paper B identifies which of 11 official South African languages a short text is written in."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1908.05828",
+        "page": 1,
+        "text": "The paper addresses the recognition of named entities in Nepali text.",
+        "pdf_anchor": "Named Entity Recognition for Nepali Language"
+      },
+      {
+        "paper_id": "1908.05828",
+        "page": 8,
+        "text": "The results table breaks out entity categories for the two Nepali datasets.",
+        "pdf_anchor": "Entities"
+      },
+      {
+        "paper_id": "1911.07555",
+        "page": 1,
+        "text": "The paper evaluates language identification for short text across 11 official South African languages.",
+        "pdf_anchor": "algorithm is evaluated on short pieces of text for the 11 official South African"
+      }
+    ]
+  },
+  {
+    "question_id": "comparison-08",
+    "kind": "comparison",
+    "paper_ids": [
+      "1901.05389",
+      "1908.07491"
+    ],
+    "question": "Paper A: Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\nPaper B: Controversy in Context\nQuestion: Where does Paper A's census-based socioeconomic signal come from, and how does Paper B obtain the scores for Dataset III?",
+    "reference_answers": [
+      "Paper A uses French INSEE census-block income data associated with geolocated Twitter users. Paper B crowdsources judgments for Wikipedia concepts with edit-protected pages and normalizes the judgments to an integer scale from 0 to 10."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1901.05389",
+        "page": 3,
+        "text": "Section III.B applies INSEE income information at the IRIS census-block level to associate socioeconomic status with geolocated users.",
+        "pdf_anchor": "This dataset"
+      },
+      {
+        "paper_id": "1908.07491",
+        "page": 2,
+        "text": "Dataset III uses crowd judgments on concepts with edit-protected Wikipedia pages, producing integer scores from 0 through 10.",
+        "pdf_anchor": "an integer scale of 0 - 10"
+      }
+    ]
+  }
+]
