@@ -176,13 +176,14 @@ def api_ask():
 @app.get("/api/results")
 def api_results():
     if not os.path.exists("results_C_baseline_vs_assistant.csv"):
-        return jsonify({"summary": [], "rows": [], "total": 0, "pages": 0})
+        return jsonify({"summary": [], "grid": [], "rows": [], "total": 0, "pages": 0})
     with open("results_C_baseline_vs_assistant.csv", encoding="utf-8", newline="") as f:
         rows = list(csv.DictReader(f))
     summary = []
     if os.path.exists("results_C_summary.csv"):
         with open("results_C_summary.csv", encoding="utf-8", newline="") as f:
             summary = list(csv.DictReader(f))
+    grid = [[r["paper_id"], r["question"], r["assistant_f1"], r["baseline_f1"]] for r in rows]
     q = request.args.get("q", "").lower()
     answer_type = request.args.get("type", "")
     if q:
@@ -193,6 +194,7 @@ def api_results():
     size = 12
     return jsonify({
         "summary": summary,
+        "grid": grid,
         "total": len(rows),
         "pages": (len(rows) + size - 1) // size,
         "rows": rows[(page - 1) * size: page * size],

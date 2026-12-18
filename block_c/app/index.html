@@ -1,168 +1,350 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Margin: ask and compare 15 research papers</title>
-<link rel="stylesheet" href="app.css?v=3">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Margin</title>
+<meta name="description" content="Ask 15 research papers a question and check every answer against the page it came from.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%230D1B24'/%3E%3Cpath d='M10 7v18' stroke='%235AD1C2' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M14.5 11h9M14.5 21h6' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M14.5 16h11' stroke='%23FFDC5E' stroke-width='4.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Geist:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="app.css?v=30">
+<script>try { var t = localStorage.getItem("margin-theme2"); if (t === "dark" || t === "light") document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
-<header class="top">
-  <div class="brand">
-    <span class="brand-name">Margin</span>
-    <span class="brand-note" id="corpus-stat">Loading the collection</span>
-  </div>
-  <nav class="views" aria-label="Views">
-    <button type="button" data-view="home" aria-current="page">Overview</button>
-    <button type="button" data-view="ask">Ask</button>
-    <button type="button" data-view="compare">Compare</button>
-    <button type="button" data-view="results">Results</button>
-  </nav>
-</header>
 
-<main class="bench" data-view="home">
-  <section class="view view-home" id="view-home" aria-label="Overview">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 10.6 12 4l8 6.6V19a1 1 0 0 1-1 1h-4.6v-5.6H9.6V20H5a1 1 0 0 1-1-1z"/></symbol>
+    <symbol id="i-ask" viewBox="0 0 24 24"><path d="M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 16.5h-6.6L8 20v-3.5H5A1.5 1.5 0 0 1 3.5 15V6A1.5 1.5 0 0 1 5 4.5z"/><path d="M8 9h8M8 12.2h5"/></symbol>
+    <symbol id="i-library" viewBox="0 0 24 24"><path d="M4.5 4.5h4v15h-4zM8.5 4.5h4v15h-4z"/><path d="m15 7.2 3.3-.9 3.2 12-3.3.9z"/></symbol>
+    <symbol id="i-compare" viewBox="0 0 24 24"><path d="M4 5h6.5v14H4zM13.5 5H20v14h-6.5z"/><path d="M6.4 9h1.8M6.4 12h1.8M15.9 9h1.8M15.9 12h1.8"/></symbol>
+    <symbol id="i-results" viewBox="0 0 24 24"><path d="M4 20h16M7.5 20v-6M12 20V5M16.5 20v-9.5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m15.5 15.5 4.5 4.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19.5V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2" fill="currentColor"/></symbol>
+    <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 5h5v5M19 5l-8 8"/><path d="M11 6.5H6.5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V13"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4.5v11M7 11l5 5 5-5M5 19.5h14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.6 4.5L19 7.5"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.8"/><path d="M12 3v2.2M12 18.8V21M3 12h2.2M18.8 12H21M5.6 5.6l1.6 1.6M16.8 16.8l1.6 1.6M18.4 5.6l-1.6 1.6M7.2 16.8l-1.6 1.6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M19.5 14.2A8 8 0 0 1 9.8 4.5a8 8 0 1 0 9.7 9.7z"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M7 3.5h7l4.5 4.5v11.5a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-15a1 1 0 0 1 1-1z"/><path d="M14 3.5V8h4.5M9 12.5h6M9 16h4"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 7h11M9 12h11M9 17h11"/><path d="M4.5 7h.5M4.5 12h.5M4.5 17h.5"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="4.5" y="4.5" width="6" height="6" rx="1.2"/><rect x="13.5" y="4.5" width="6" height="6" rx="1.2"/><rect x="4.5" y="13.5" width="6" height="6" rx="1.2"/><rect x="13.5" y="13.5" width="6" height="6" rx="1.2"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="1.8"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></symbol>
+    <symbol id="i-scope" viewBox="0 0 24 24"><path d="M4 6.5h16M7 12h10M10 17.5h4"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V5M7 9.5l5-5 5 5M5 19.5h14"/></symbol>
+    <symbol id="i-think" viewBox="0 0 24 24"><circle cx="6.5" cy="12" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/><circle cx="17.5" cy="12" r="1.2" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<canvas id="backdrop" aria-hidden="true"></canvas>
+<a class="skip" href="#main">Skip to content</a>
+
+<aside class="sidebar" aria-label="Margin">
+  <a class="brand" href="#/home" aria-label="Margin, home">
+    <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true">
+      <rect width="32" height="32" rx="9" class="lm-bg"/>
+      <path d="M10 7v18" class="lm-rule"/>
+      <path d="M14.5 16h11" class="lm-hl"/>
+      <path d="M14.5 11h9M14.5 21h6" class="lm-line"/>
+    </svg>
+    <span class="brand-word">Margin</span>
+  </a>
+
+  <nav class="nav" id="nav" aria-label="Pages">
+    <span class="nav-pill" id="nav-pill" aria-hidden="true"></span>
+    <a href="#/home" data-route="home"><svg class="ic"><use href="#i-home"/></svg><span>Home</span></a>
+    <a href="#/ask" data-route="ask"><svg class="ic"><use href="#i-ask"/></svg><span>Ask</span></a>
+    <a href="#/library" data-route="library"><svg class="ic"><use href="#i-library"/></svg><span>Library</span><b class="nav-count" id="nav-selected" hidden></b></a>
+    <a href="#/compare" data-route="compare"><svg class="ic"><use href="#i-compare"/></svg><span>Compare</span></a>
+    <a href="#/results" data-route="results"><svg class="ic"><use href="#i-results"/></svg><span>Results</span></a>
+  </nav>
+
+  <div class="side-foot">
+    <p class="status" id="status"><i class="status-dot"></i><span id="status-text">Connecting to the server</span></p>
+    <div class="side-foot-row">
+      <span class="side-note">Press <kbd>/</kbd> to ask</span>
+      <button type="button" class="icon-btn" id="theme" aria-label="Switch to light theme"><svg class="ic"><use id="theme-icon" href="#i-sun"/></svg></button>
+    </div>
+  </div>
+</aside>
+
+<main id="main" tabindex="-1">
+
+  <!-- ============ HOME ============ -->
+  <section class="page page-home" id="page-home" aria-labelledby="home-h" hidden>
     <div class="hero">
       <div class="hero-copy">
-        <h1>Ask fifteen papers a question.</h1>
-        <p>An assistant that reads research papers for you: it extracts the key fields, searches the full text,
-          compares papers side by side, and shows the paper and page behind every answer.</p>
-        <div class="hero-actions">
-          <button type="button" class="primary on-dark" data-go="ask">Open the assistant</button>
-          <button type="button" class="ghost" data-go="results">See the results</button>
+        <h1 id="home-h" aria-label="Every answer points to its page."><span class="w" style="--i:0"><i>Every</i></span> <span class="w" style="--i:1"><i>answer</i></span> <span class="w" style="--i:2"><i>points</i></span> <span class="w" style="--i:3"><i>to</i></span> <span class="w" style="--i:4"><i>its</i></span> <span class="w" style="--i:5"><i>page.</i></span></h1>
+        <p class="lede">Margin reads 15 NLP research papers so you can question them. It searches the full text, compares papers side by side, and cites the paper and page behind each claim.</p>
+        <form class="askbar" id="home-ask" autocomplete="off">
+          <svg class="ic"><use href="#i-search"/></svg>
+          <input id="home-q" type="text" placeholder="Ask anything about the 15 papers" aria-label="Ask a question about the papers">
+          <kbd class="askbar-key" aria-hidden="true">/</kbd>
+          <button type="submit" class="send" aria-label="Ask this question"><svg class="ic"><use href="#i-up"/></svg></button>
+        </form>
+        <div class="examples" id="examples" aria-label="Example questions">
+          <button type="button" data-q="Which papers work on offensive language, hate speech or harassment?">Which papers work on hate speech?</button>
+          <button type="button" data-q="How does the FacTweet paper represent a Twitter account before classifying it?">How does FacTweet model an account?</button>
+          <button type="button" data-q="Which papers introduce a new dataset, and how large is each one?">Who built a new dataset?</button>
+          <button type="button" data-q="Compare the datasets and evaluation metrics of 1902.09666, 1909.13104 and 1910.12574.">Compare three papers on metrics</button>
         </div>
-        <p class="notice" id="file-notice" hidden>This page is open as a file, so the assistant cannot answer yet.
-          Run <code>python c4_app.py</code> and open http://127.0.0.1:5524 instead.</p>
       </div>
-      <div class="demo" id="demo" aria-label="Animated example of one question being answered">
-        <p class="demo-q"><span id="demo-q"></span><i class="caret"></i></p>
-        <ol class="calls demo-calls" id="demo-calls"></ol>
-        <div class="demo-a prose" id="demo-a"></div>
-      </div>
+
+      <figure class="stage3d" id="stage" aria-label="The 15 papers orbit as sheets. One passage at a time lights up and becomes a cited answer.">
+        <div class="stage-floor" aria-hidden="true"></div>
+        <div class="stage-orbits" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="stage-scale" aria-hidden="true"><div class="ring3d" id="ring3d"></div></div>
+        <figcaption class="note glass" id="stage-note">
+          <p class="note-kind"><i></i><span id="note-kind">Example answer</span></p>
+          <p class="note-q" id="note-q">How does FacTweet represent a Twitter account?</p>
+          <p class="note-a" id="note-a">As a chronologically ordered sequence of tweet chunks, not one flat profile. <button type="button" class="cite" data-paper="1910.06592" data-page="2">1910.06592 p.2</button></p>
+          <p class="note-foot">Citations here are real. Select one to read the page.</p>
+        </figcaption>
+      </figure>
     </div>
-    <dl class="figures" id="figures">
-      <div><dt data-count="15">15</dt><dd>papers from the QASPER dataset</dd></div>
-      <div><dt data-count="132">132</dt><dd>test questions with reference answers</dd></div>
-      <div><dt data-count="911">911</dt><dd>searchable passages</dd></div>
-      <div><dt data-count="0.49" data-decimals="2">0.49</dt><dd>answer F1 with tools, against 0.29 without</dd></div>
+
+    <dl class="ledger reveal" id="ledger">
+      <div><dt id="n-papers" data-to="15">15</dt><dd>papers from the QASPER dataset</dd></div>
+      <div><dt id="n-questions" data-to="132">132</dt><dd>test questions with reference answers</dd></div>
+      <div><dt id="n-passages" data-to="911">911</dt><dd>passages indexed for search</dd></div>
+      <div class="ledger-f1">
+        <dt><span id="n-f1a" data-to="0.49" data-dec="2">0.49</span><small>against <span id="n-f1b">0.29</span></small></dt>
+        <dd>answer F1 with tools, against the model alone</dd>
+        <div class="duo" aria-hidden="true"><i id="duo-a" style="--w:49%"></i><i id="duo-b" class="base" style="--w:29%"></i></div>
+      </div>
     </dl>
-    <div class="project">
-      <h2>How the project fits together</h2>
-      <p class="lede">Four blocks pass their output down the line. Each block is measured on its own.</p>
-      <div class="flow" aria-hidden="true"><i></i><i></i><i></i></div>
-      <div class="stages" id="stages">
-        <article class="stage"><span class="letter">A</span><h3>Data and extraction</h3>
-          <p>PDFs are parsed with PyMuPDF, then the model extracts 8 fields per paper as structured output.</p>
-          <div class="stage-data" id="block-a"><div class="wait-line"></div><div class="wait-line"></div></div></article>
-        <article class="stage"><span class="letter">B</span><h3>Chunking and retrieval</h3>
-          <p>Page text is cut into chunks, embedded and searched. Retrieval is scored with Precision@k and Recall@k.</p>
-          <div class="stage-data" id="block-b"><div class="wait-line"></div></div></article>
-        <article class="stage"><span class="letter">C</span><h3>Comparison and function calling</h3>
-          <p>The model chooses between 4 tools to answer and compare, and is tested against a baseline with no retrieval.</p>
-          <div class="stage-data"><button type="button" class="quiet" data-go="ask">Ask a question</button>
-            <button type="button" class="quiet" data-go="compare">Compare papers</button></div></article>
-        <article class="stage"><span class="letter">D</span><h3>Evaluation</h3>
-          <p>A question subset and cross-paper comparison questions with verified answers, scored for both systems.</p>
-          <div class="stage-data" id="block-d"><div class="wait-line"></div></div></article>
+
+    <section class="tools reveal" id="tools" aria-labelledby="tools-h">
+      <header class="section-head">
+        <h2 id="tools-h">Four tools, chosen by the model</h2>
+        <p>For every question the assistant decides which of these to call, and in what order. The previews below use the real library.</p>
+      </header>
+      <div class="tool-grid">
+        <article class="tool-card"><header><span class="tool-ic"><svg class="ic"><use href="#i-list"/></svg></span><div><h3>List the papers</h3><code>list_papers</code></div></header><div class="demo demo-list" id="demo-list" aria-hidden="true"></div><p>Sees what is in the library before choosing where to look.</p></article>
+        <article class="tool-card"><header><span class="tool-ic"><svg class="ic"><use href="#i-file"/></svg></span><div><h3>Read one paper's fields</h3><code>get_paper_info</code></div></header><div class="demo demo-info" id="demo-info" aria-hidden="true"></div><p>Pulls the 8 fields that Block A extracted from a paper.</p></article>
+        <article class="tool-card"><header><span class="tool-ic"><svg class="ic"><use href="#i-compare"/></svg></span><div><h3>Build a comparison</h3><code>compare_papers</code></div></header><div class="demo demo-cmp" id="demo-cmp" aria-hidden="true"></div><p>Lines up several papers on the fields you care about.</p></article>
+        <article class="tool-card"><header><span class="tool-ic"><svg class="ic"><use href="#i-search"/></svg></span><div><h3>Search the full text</h3><code>search_papers</code></div></header><div class="demo demo-search" id="demo-search" aria-hidden="true"></div><p>Finds the passages that answer the question, with their page.</p></article>
       </div>
-    </div>
+    </section>
+
+    <section class="pipeline reveal" aria-labelledby="pipe-h">
+      <header class="section-head">
+        <h2 id="pipe-h">One project, four blocks</h2>
+        <p>Each block hands its output to the next and is measured on its own.</p>
+      </header>
+      <ol class="stages">
+        <li class="stage">
+          <div class="stage-rail"><span class="stage-node">A</span><span class="stage-pass">8 fields per paper</span></div>
+          <h3>Data and extraction</h3>
+          <p>PDFs are parsed with PyMuPDF. The model then extracts 8 fields per paper as structured output.</p>
+          <div class="stage-data" id="block-a"><div class="sk sk-line"></div><div class="sk sk-line"></div><div class="sk sk-line"></div></div>
+        </li>
+        <li class="stage">
+          <div class="stage-rail"><span class="stage-node">B</span><span class="stage-pass">searchable passages</span></div>
+          <h3>Chunking and retrieval</h3>
+          <p>Page text is cut into passages, embedded and searched. Retrieval is scored with Precision@k and Recall@k.</p>
+          <div class="stage-data" id="block-b"><div class="sk sk-line"></div><div class="sk sk-line"></div></div>
+        </li>
+        <li class="stage is-here">
+          <div class="stage-rail"><span class="stage-node">C</span><span class="stage-pass">cited answers</span></div>
+          <h3>Comparison and function calling</h3>
+          <p>The model picks between 4 tools to answer and compare. It is tested against the same model with no tools.</p>
+          <div class="stage-data" id="block-c"><div class="sk sk-line"></div><div class="sk sk-line"></div></div>
+        </li>
+        <li class="stage">
+          <div class="stage-rail"><span class="stage-node">D</span></div>
+          <h3>Evaluation</h3>
+          <p>A question subset and cross-paper comparison questions with verified answers, scored for both systems.</p>
+          <div class="stage-data" id="block-d"><div class="sk sk-line"></div><div class="sk sk-line"></div></div>
+        </li>
+      </ol>
+    </section>
   </section>
 
-  <aside class="library" aria-label="Papers">
-    <label class="field">
-      <span>Find a paper</span>
-      <input id="paper-filter" type="search" placeholder="Title, author or dataset" autocomplete="off">
-    </label>
-    <ul id="paper-list" class="paper-list" aria-live="polite">
-      <li class="skeleton"></li><li class="skeleton"></li><li class="skeleton"></li>
-      <li class="skeleton"></li><li class="skeleton"></li><li class="skeleton"></li>
-    </ul>
-    <div class="library-foot">
-      <span id="selected-count">No papers selected</span>
-      <button type="button" class="quiet" id="clear-selected" hidden>Clear selection</button>
-    </div>
-  </aside>
-
-  <section class="view view-ask" id="view-ask" aria-label="Ask" hidden>
-    <div class="thread" id="thread">
-      <div class="empty" id="empty">
-        <h1>Ask fifteen papers a question.</h1>
-        <p>The assistant decides which tool to call: list the papers, read one paper's extracted fields,
-          build a comparison table, or search the full text. Every claim comes back with the paper and page it came from.</p>
+  <!-- ============ ASK ============ -->
+  <section class="page page-ask" id="page-ask" aria-labelledby="ask-h" hidden>
+    <div class="ask-main">
+    <div class="thread" id="thread" aria-live="polite">
+      <div class="ask-empty" id="ask-empty">
+        <h1 id="ask-h">What do you want to know?</h1>
+        <p class="lede">The assistant chooses its own tools: list the papers, read one paper's fields, build a comparison, or search the full text. You see each step as it happens.</p>
         <ul class="starters" id="starters">
-          <li><button type="button">Which papers work on offensive language, hate speech or harassment?</button></li>
-          <li><button type="button">Compare the datasets and evaluation metrics of 1902.09666, 1909.13104 and 1910.12574.</button></li>
-          <li><button type="button">How does the FacTweet paper represent a Twitter account before classifying it?</button></li>
-          <li><button type="button">Which papers introduce a new dataset, and how large is each one?</button></li>
+          <li><button type="button"><svg class="ic"><use href="#i-search"/></svg><span>How does the FacTweet paper represent a Twitter account before classifying it?</span></button></li>
+          <li><button type="button"><svg class="ic"><use href="#i-list"/></svg><span>Which papers work on offensive language, hate speech or harassment?</span></button></li>
+          <li><button type="button"><svg class="ic"><use href="#i-compare"/></svg><span>Compare the datasets and evaluation metrics of 1902.09666, 1909.13104 and 1910.12574.</span></button></li>
+          <li><button type="button"><svg class="ic"><use href="#i-file"/></svg><span>Which papers introduce a new dataset, and how large is each one?</span></button></li>
         </ul>
       </div>
     </div>
-    <form class="composer" id="composer">
-      <div class="scope" id="scope" hidden></div>
-      <textarea id="question" rows="2" placeholder="Ask about one paper, or across several" aria-label="Your question"></textarea>
+
+    <div class="dock">
+    <form class="composer glass" id="composer" autocomplete="off">
+      <textarea id="question" rows="1" placeholder="Ask about one paper, or across several" aria-label="Your question"></textarea>
       <div class="composer-row">
-        <label class="check">
+        <button type="button" class="chip-btn" id="scope-btn" aria-haspopup="dialog"><svg class="ic"><use href="#i-scope"/></svg><span id="scope-label">All 15 papers</span></button>
+        <label class="switch" title="Also answer with the same model and no tools, side by side">
           <input type="checkbox" id="with-baseline">
-          <span>Also answer without tools, to compare</span>
+          <span class="switch-track" aria-hidden="true"><i></i></span>
+          <span class="switch-text"><span class="switch-long">Compare with no tools</span><span class="switch-short">Compare, no tools</span></span>
         </label>
-        <button type="submit" class="primary" id="ask-button">Ask</button>
+        <button type="button" class="chip-btn" id="new-chat" aria-label="New thread" hidden><svg class="ic"><use href="#i-plus"/></svg><span>New thread</span></button>
+        <button type="submit" class="send" id="send" aria-label="Ask"><svg class="ic"><use id="send-icon" href="#i-up"/></svg></button>
       </div>
     </form>
+    </div>
+    </div>
+    <aside class="rail" id="rail" aria-label="Insight"></aside>
   </section>
 
-  <aside class="side" id="side" aria-label="Details">
-    <div class="side-tabs" role="tablist">
-      <button type="button" role="tab" data-side="trace" aria-selected="true">Tool calls</button>
-      <button type="button" role="tab" data-side="source" aria-selected="false">Source</button>
-      <button type="button" role="tab" data-side="paper" aria-selected="false">Paper</button>
+  <!-- ============ LIBRARY ============ -->
+  <section class="page page-library" id="page-library" aria-labelledby="lib-h" hidden>
+    <header class="page-head">
+      <div>
+        <h1 id="lib-h">Library</h1>
+        <p id="lib-sub">15 papers from the QASPER dataset, each with 8 extracted fields.</p>
+      </div>
+      <button type="button" class="btn" id="add-papers"><svg class="ic"><use href="#i-plus"/></svg>Add papers</button>
+    </header>
+    <div class="toolbar">
+      <label class="search">
+        <svg class="ic"><use href="#i-search"/></svg>
+        <input id="lib-search" type="search" placeholder="Search by title, author, dataset or method" aria-label="Search the library" autocomplete="off">
+      </label>
+      <div class="seg" role="group" aria-label="Layout">
+        <button type="button" data-layout="grid" aria-pressed="true" aria-label="Grid"><svg class="ic"><use href="#i-grid"/></svg></button>
+        <button type="button" data-layout="list" aria-pressed="false" aria-label="List"><svg class="ic"><use href="#i-list"/></svg></button>
+      </div>
     </div>
-    <div class="side-body" id="side-trace">
-      <p class="hint">When you ask a question, each function the model calls appears here, with its arguments and what came back.</p>
+    <div class="papers" id="papers" data-layout="grid">
+      <div class="sk sk-card"></div><div class="sk sk-card"></div><div class="sk sk-card"></div>
+      <div class="sk sk-card"></div><div class="sk sk-card"></div><div class="sk sk-card"></div>
     </div>
-    <div class="side-body" id="side-source" hidden>
-      <p class="hint">Select a highlighted citation in an answer to read the passage and open the PDF at that page.</p>
-    </div>
-    <div class="side-body" id="side-paper" hidden>
-      <p class="hint">Select a paper title in the list to see its extracted fields.</p>
-    </div>
-  </aside>
-
-  <section class="view view-compare" id="view-compare" aria-label="Compare" hidden>
-    <div class="view-head">
-      <h1>Compare papers side by side</h1>
-      <p>Tick two or more papers in the list, then choose the fields. The table is built from the extracted fields, with no model call.</p>
-    </div>
-    <div class="field-picks" id="field-picks"></div>
-    <div class="table-wrap" id="compare-table"></div>
-    <div class="actions">
-      <button type="button" class="primary" id="explain-compare" disabled>Ask the assistant to explain the differences</button>
-      <button type="button" id="export-compare" disabled>Download as CSV</button>
+    <div class="selbar glass" id="selbar" hidden>
+      <span id="selbar-count">0 selected</span>
+      <a class="btn btn-primary" href="#/ask">Ask about these</a>
+      <a class="btn" href="#/compare">Compare</a>
+      <button type="button" class="btn btn-quiet" id="selbar-clear">Clear</button>
     </div>
   </section>
 
-  <section class="view view-results" id="view-results" aria-label="Results" hidden>
-    <div class="view-head">
-      <h1>With tools against without retrieval</h1>
-      <p>Each QASPER question for these papers was answered twice: by the model alone, and by the assistant with its tools.
-        Scores are token F1 against the QASPER reference answers, from 0 to 1.</p>
+  <!-- ============ COMPARE ============ -->
+  <section class="page page-compare" id="page-compare" aria-labelledby="cmp-h" hidden>
+    <header class="page-head">
+      <div>
+        <h1 id="cmp-h">Compare</h1>
+        <p>Pick papers and fields. The table is built from the extracted fields, so it appears at once with no model call.</p>
+      </div>
+    </header>
+    <div class="compare">
+      <aside class="panel picker" aria-label="Papers to compare">
+        <div class="picker-head"><h2>Papers</h2><span id="cmp-count">0 of 15</span></div>
+        <ul class="checklist" id="cmp-papers"></ul>
+      </aside>
+      <div class="compare-main">
+        <div class="fieldbar" id="cmp-fields" role="group" aria-label="Fields to compare"></div>
+        <div class="panel overlap" id="cmp-overlap" hidden></div>
+        <div class="panel table-panel" id="cmp-table"></div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" id="cmp-explain" disabled>Ask the assistant to explain the differences</button>
+          <button type="button" class="btn" id="cmp-csv" disabled><svg class="ic"><use href="#i-download"/></svg>Download CSV</button>
+        </div>
+      </div>
     </div>
-    <div id="results-chart"></div>
-    <div class="filters">
-      <label class="field"><span>Find a question</span>
-        <input id="results-filter" type="search" placeholder="Words in the question, or a paper id" autocomplete="off"></label>
-      <label class="field"><span>Answer type</span>
-        <select id="results-type">
-          <option value="">All types</option>
-          <option value="extractive">Extractive</option>
-          <option value="free_form">Free form</option>
-          <option value="yes_no">Yes or no</option>
-          <option value="unanswerable">Unanswerable</option>
-        </select></label>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section class="page page-results" id="page-results" aria-labelledby="res-h" hidden>
+    <header class="page-head">
+      <div>
+        <h1 id="res-h">Results</h1>
+        <p>Each QASPER question for these papers was answered twice: once by the model alone, once by the assistant with its tools. Scores are token F1 against the reference answers, from 0 to 1.</p>
+      </div>
+    </header>
+    <div class="kpis" id="kpis"><div class="sk sk-card"></div><div class="sk sk-card"></div><div class="sk sk-card"></div><div class="sk sk-card"></div></div>
+    <div class="res-top">
+      <div class="panel donut-panel">
+        <div class="panel-head"><h2>Who scored higher</h2></div>
+        <div id="donut"><div class="sk sk-line"></div><div class="sk sk-line"></div><div class="sk sk-line"></div></div>
+      </div>
+      <div class="panel chart-panel">
+        <div class="panel-head"><h2>Mean F1 by answer type</h2>
+          <div class="legend"><span><i class="sw sw-a"></i>With tools</span><span><i class="sw sw-b"></i>Model alone</span></div></div>
+        <div class="chart" id="chart"><div class="sk sk-line"></div><div class="sk sk-line"></div><div class="sk sk-line"></div><div class="sk sk-line"></div></div>
+      </div>
     </div>
-    <div class="table-wrap" id="results-table"></div>
-    <div class="pager" id="results-pager"></div>
+    <div class="panel perpaper-panel">
+      <div class="panel-head"><h2>Mean F1 by paper</h2>
+        <div class="legend"><span><i class="sw sw-a"></i>With tools</span><span><i class="sw sw-b"></i>Model alone</span></div></div>
+      <p class="panel-sub">Each pair of bars is one paper. Select a pair to open that paper.</p>
+      <div class="perpaper" id="perpaper"><div class="sk sk-line"></div><div class="sk sk-line"></div></div>
+    </div>
+    <div class="panel strip-panel">
+      <div class="panel-head"><h2>Question by question</h2>
+        <div class="legend" id="strip-legend"></div></div>
+      <p class="panel-sub">One square per question, grouped by paper. Select a square to read both answers.</p>
+      <div class="strip" id="strip"><div class="sk sk-line"></div><div class="sk sk-line"></div></div>
+    </div>
+    <div class="panel table-panel">
+      <div class="res-filters">
+        <label class="search">
+          <svg class="ic"><use href="#i-search"/></svg>
+          <input id="res-search" type="search" placeholder="Words in the question, or a paper id" aria-label="Find a question" autocomplete="off">
+        </label>
+        <div class="seg seg-text" id="res-type" role="group" aria-label="Answer type">
+          <button type="button" data-type="" aria-pressed="true">All</button>
+          <button type="button" data-type="extractive" aria-pressed="false">Extractive</button>
+          <button type="button" data-type="free_form" aria-pressed="false">Free form</button>
+          <button type="button" data-type="yes_no" aria-pressed="false">Yes or no</button>
+          <button type="button" data-type="unanswerable" aria-pressed="false">Unanswerable</button>
+        </div>
+      </div>
+      <div id="res-table"></div>
+      <div class="pager" id="res-pager"></div>
+    </div>
   </section>
 </main>
-<script src="app.js?v=3" defer></script>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer glass" id="drawer" role="dialog" aria-modal="false" aria-labelledby="drawer-title" hidden>
+  <header class="drawer-head">
+    <div>
+      <p class="drawer-kind" id="drawer-kind"></p>
+      <h2 id="drawer-title"></h2>
+      <p class="drawer-sub" id="drawer-sub"></p>
+    </div>
+    <button type="button" class="icon-btn" id="drawer-close" aria-label="Close panel"><svg class="ic"><use href="#i-x"/></svg></button>
+  </header>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+
+<dialog class="modal" id="add-dialog" aria-labelledby="add-h">
+  <div class="modal-art" aria-hidden="true"><svg class="ic"><use href="#i-upload"/></svg></div>
+  <h2 id="add-h">Adding your own papers is planned</h2>
+  <p>Uploads are not built yet, so this button does not add anything today. Margin works on a fixed set of 15 papers from the QASPER dataset.</p>
+  <p>To join the library, a paper has to go through three steps that the project currently runs offline:</p>
+  <ol>
+    <li>Parse the PDF into page text.</li>
+    <li>Extract the 8 fields with the model.</li>
+    <li>Cut the text into passages and embed them for search.</li>
+  </ol>
+  <form method="dialog"><button class="btn btn-primary" autofocus>Close</button></form>
+</dialog>
+
+<dialog class="modal modal-scope" id="scope-dialog" aria-labelledby="scope-h">
+  <h2 id="scope-h">Limit the question to some papers</h2>
+  <p>Leave everything unticked to ask across all 15.</p>
+  <ul class="checklist" id="scope-papers"></ul>
+  <form method="dialog" class="modal-row"><button type="button" class="btn btn-quiet" id="scope-clear">Clear</button><button class="btn btn-primary">Done</button></form>
+</dialog>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script src="app.js?v=30" defer></script>
 </body>
 </html>
