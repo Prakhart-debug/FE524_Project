@@ -1,0 +1,23 @@
+{
+  "paper_id": "1908.05828",
+  "title": "Named Entity Recognition for Nepali Language",
+  "authors": [
+    "Oyesh Mann Singh",
+    "Ankur Padia",
+    "Anupam Joshi"
+  ],
+  "research_objective": "The paper develops a neural named entity recognizer for Nepali, a low-resource language for which the authors report no prior neural NER research. It also creates and releases annotated data to support Nepali NER research.",
+  "methodology": "The authors compare BiLSTM-based models, including variants with CNN-derived character- or grapheme-level representations, CRF layers, and POS features. They evaluate the models using pretrained word embeddings and train/test on two Nepali NER datasets.",
+  "datasets": [
+    "OurNepali",
+    "ILPRL",
+    "Nepali National Corpus"
+  ],
+  "evaluation_metrics": [
+    "Precision",
+    "Recall",
+    "F1 score"
+  ],
+  "key_results": "The best reported model, BiLSTM + CNN (grapheme-level), achieved an F1 score of 86.71 on the OurNepali test set; BiLSTM + CNN (grapheme-level) + POS achieved 83.08 on ILPRL. The authors report relative improvement of up to 10% over prior models and find that fastText skip-gram embeddings perform better than the other word embeddings tested.",
+  "limitations": "The authors state that more data is needed to improve results, noting that the OurNepali dataset is nearly ten times larger than ILPRL in entity count. They identify possible future improvements including initializing grapheme embeddings with fastText and testing methods such as BERT, ELMo, FLAIR, and cross-lingual or multilingual parameter sharing."
+}

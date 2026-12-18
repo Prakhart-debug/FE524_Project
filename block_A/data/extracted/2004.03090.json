@@ -1,0 +1,33 @@
+{
+  "paper_id": "2004.03090",
+  "title": "Interview: A Large-Scale Open-Source Corpus of Media Dialog",
+  "authors": [
+    "Bodhisattwa Prasad Majumder",
+    "Shuyang Li",
+    "Jianmo Ni",
+    "Julian McAuley"
+  ],
+  "research_objective": "The paper introduces a large-scale, open-access corpus of natural media dialog and investigates whether it better represents spoken conversation than written conversational proxies. It also studies how speaker-role annotations can improve role-conditioned response generation and speaker-change detection.",
+  "methodology": "The authors collect and annotate NPR interview transcripts, then evaluate fine-tuned GPT-2 and DialoGPT models for role-conditioned host response generation and a fine-tuned BERT classifier for role-change detection. They compare models with and without speaker-role information and assess zero-shot language modeling across conversational datasets.",
+  "datasets": [
+    "Interview",
+    "Interview 2P",
+    "DailyDialog",
+    "CALLHOME",
+    "Reddit"
+  ],
+  "evaluation_metrics": [
+    "BPE perplexity",
+    "BLEU-1",
+    "BLEU-4",
+    "number of generated words",
+    "question-asking rate",
+    "noun-phrase overlap (NPO)",
+    "host matching accuracy (HMA)",
+    "mean reciprocal rank (MRR)",
+    "F1",
+    "human Likert-scale preference"
+  ],
+  "key_results": "Fine-tuning on Interview achieved the best out-of-domain perplexity among the compared models on DailyDialog (32.85) and CALLHOME (51.40). Adding speaker information improved role-change detection from 63.2 to 66.1 F1; speaker-conditioned generation also achieved higher host matching accuracy and MRR, and human raters preferred it over speaker-agnostic generation in 62.5% of 150 comparisons.",
+  "limitations": "The authors state that none of the response-generation models could introduce novel information, unlike the gold responses. They also describe role-change detection as difficult, with the speaker-annotated classifier reaching 66.1 F1."
+}

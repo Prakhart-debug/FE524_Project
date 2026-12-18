@@ -1,0 +1,20 @@
+{
+  "paper_id": "1809.08899",
+  "title": "Neural network approach to classifying alarming student responses to online assessment",
+  "authors": [
+    "Christopher M. Ormerod",
+    "Amy E. Harris"
+  ],
+  "research_objective": "The paper aims to identify alarming or otherwise concerning student responses so they can be prioritized for human review. Given a fixed review capacity, the goal is to maximize the probability that an alert is flagged.",
+  "methodology": "The authors compare GRU and LSTM recurrent neural networks, including stacked, bidirectional, and attention variants, using word embeddings trained on student-response text. Models are evaluated with five-fold validation on 1,000 withheld alerts, measuring alerts detected at different population review rates.",
+  "datasets": [
+    "American Institutes for Research student-response corpus, including real student responses",
+    "Synthetic responses collected from Reddit and Teen Line",
+    "Threshold data: 200,014 representative responses, including unclassified generic test responses"
+  ],
+  "evaluation_metrics": [
+    "Percentage of held-out alerts flagged at fixed population review rates (0.1%, 0.3%, 0.5%, 1%, 2%, and 4%)"
+  ],
+  "key_results": "The bidirectional stacked LSTM with attention performed best, flagging 86.2%, 91.0%, 93.5%, 95.5%, 96.8%, and 98.7% of held-out alerts at review rates of 0.1%, 0.3%, 0.5%, 1%, 2%, and 4%, respectively. Across model comparisons, stacking provided the largest average improvement (14.98%), followed by using LSTMs instead of GRUs (8.05%), attention (4.15%), and bidirectionality (2.20%).",
+  "limitations": "The authors state that the reported results do not represent the state of the art, noting that aggregating model results produced better statistics and leaving that approach for future work. They also say it is unclear whether traditional sentiment analysis could provide additional useful information."
+}

@@ -1,0 +1,825 @@
+[
+  {
+    "question_id": "0fc2b5bc2ead08a6fe0280fb3a47477c6df1587c",
+    "kind": "qasper",
+    "paper_ids": [
+      "1603.01514"
+    ],
+    "question": "Do they improve on state-of-the-art semantic role induction?",
+    "reference_answers": [
+      "yes"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1603.01514",
+        "text": "In the first setting (Line 1), we train and test the monolingual model on the CoNLL data. We observe significant improvements in F1 score over the Baseline (Line 0) in both languages. Using the CoNLL 2009 dataset alone, titovcrosslingual report an F1 score of 80.9% (PU=86.8%, CO=75.7%) for German. Thus, our monolingual model outperforms their monolingual model in German. For English, they report an F1 score of 83.6% (PU=87.5%, CO=80.1%), but note that our English results are not directly comparable to theirs due to differences argument identification, as discussed in section SECREF25 . As their argument identification score is lower, perhaps their system is discarding “difficult” arguments which leads to a higher clustering score."
+      }
+    ],
+    "arxiv_id": "1603.01514",
+    "paper_title": "A Bayesian Model of Multilingual Unsupervised Semantic Role Induction"
+  },
+  {
+    "question_id": "079e654c97508c521c07ab4d24cdaaede5602c61",
+    "kind": "qasper",
+    "paper_ids": [
+      "1605.05156"
+    ],
+    "question": "who labelled the tweets?",
+    "reference_answers": [
+      "three undergraduate annotators ",
+      "three undergraduate annotators"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1605.05156",
+        "text": "We selected two topics for each of the three topic types described in the last section for a total of six topics (see Figure FIGREF2 for list of topics). We collected a few thousand tweets from the Twitter public API for each of these topics using topic-specific queries (e.g., #fergusonriots, #redsox, etc). We then asked three undergraduate annotators to independently annotate each of the tweets with one of the speech act categories described earlier. The kappa for the annotators was INLINEFORM0 . For training, we used the label that the majority of annotators agreed upon (7,563 total tweets)."
+      }
+    ],
+    "arxiv_id": "1605.05156",
+    "paper_title": "Tweet Acts: A Speech Act Classifier for Twitter"
+  },
+  {
+    "question_id": "4e63454275380787ebd0e38aa885977332ab33af",
+    "kind": "qasper",
+    "paper_ids": [
+      "1708.01065"
+    ],
+    "question": "what evaluation metrics were used?",
+    "reference_answers": [
+      "F-measures of ROUGE-1, ROUGE-2 and ROUGE-SU4",
+      "ROUGE",
+      "ROUGE-1, ROUGE-2 , ROUGE-SU4"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1708.01065",
+        "text": "The properties of our own dataset are depicted in Section SECREF28 . We use ROUGE score as our evaluation metric BIBREF16 with standard options. F-measures of ROUGE-1, ROUGE-2 and ROUGE-SU4 are reported."
+      },
+      {
+        "paper_id": "1708.01065",
+        "text": "Comparative Methods"
+      }
+    ],
+    "arxiv_id": "1708.01065",
+    "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset"
+  },
+  {
+    "question_id": "64f7337970e8d1989b2e1f7106d86f73c4a3d0af",
+    "kind": "qasper",
+    "paper_ids": [
+      "1803.08419"
+    ],
+    "question": "What type of statistical models were used initially?",
+    "reference_answers": [
+      "semi-continuous HMMs",
+      "The speech recognition was done using n-gram statistical model, The grammar rules used to identify bus stops were generated automatically from the schedule database, they trained a statistical language model on the artificial corpus"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1803.08419",
+        "text": "The speech recognition was done using n-gram statistical model which is then passed to a robust parser based on an extended Context Free Grammar allowing the system to skip unknown words and perform partial parsing. They wrote the grammar based on a combination of their own intuition and a small scale Wizard-of-Oz experiment they ran. The grammar rules used to identify bus stops were generated automatically from the schedule database. After this, they trained a statistical language model on the artificial corpus. In order to make the parsing grammar robust enough to parse fairly ungrammatical, yet understandable sentences, it was kept as general as possible. On making it public, they initially achieved a task success rate of 43.3% for the whole corpus and 43.6 when excluding sessions that did not contain any system-directed speech."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "After this they tried to increase the performance of the system (Raux et al, 2006 BIBREF10 ). They retrained their acoustic models by performing Baum-Welch optimization on the transcribed data (starting from their original models). Unfortunately, this only brought marginal improvement because the models (semi-continuous HMMs) and algorithms they were using were too simplistic for this task. They improved the turn-taking management abilities of the system by closely analysing the feedback they received. They added more specific strategies, aiming at dealing with problems like noisy environments, too loud or too long utterances, etc. They found that they were able to get a success rate of 79% for the complete dialogues (which was great)."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "Maxine Eskenazi and her team initially wanted to build spoken dialog system for the less general sections of the population, such as the elderly and non-native speakers of English. They came up with Let’s Go project (Raux et al, 2003 BIBREF8 ) that was designed to provide Pittsburgh area bus information. Later, this was opened to the general public (Raux et al, 2005 BIBREF9 ). Their work is important in terms of the techniques they used."
+      }
+    ],
+    "arxiv_id": "1803.08419",
+    "paper_title": "The Rapidly Changing Landscape of Conversational Agents"
+  },
+  {
+    "question_id": "4130651509403becc468bdbe973e63d3716beade",
+    "kind": "qasper",
+    "paper_ids": [
+      "1809.08899"
+    ],
+    "question": "What type of neural network models are used?",
+    "reference_answers": [
+      "Recurrent neural network"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1809.08899",
+        "text": "The second type of recurrent unit we consider is the LSTM, which appeared in the literature before the GRU and contains more parameters BIBREF18 . It was created to address the vanishing gradient problem and differs from the gated recurrent unit in that it has more parameters, hence, may be regarded as more powerful. ft = g (Wf xt + Uf ht-1 + bf),"
+      }
+    ],
+    "arxiv_id": "1809.08899",
+    "paper_title": "Neural network approach to classifying alarming student responses to online assessment"
+  },
+  {
+    "question_id": "08c0d4db14773cbed8a63e69381a2265e85f8765",
+    "kind": "qasper",
+    "paper_ids": [
+      "1901.05389"
+    ],
+    "question": "Where are the professional profiles crawled from?",
+    "reference_answers": [
+      "LinkedIn"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1901.05389",
+        "text": "As a second method to estimate SES, we took a sample of Twitter users who mentioned their LinkedIn BIBREF29 profile url in their tweets or Twitter profile. Using these pointers we collected professional profile descriptions from LinkedIn by relying on an automatic crawler mainly used in Search Engine Optimization (SEO) tasks BIBREF30 . We obtained INLINEFORM0 Twitter/LinkedIn users all associated with their job title, professional skills and profile description. Apart from the advantage of working with structured data, professional information extracted from LinkedIn is significantly more reliable than Twitter's due to the high degree of social scrutiny to which each profile is exposed BIBREF31 ."
+      }
+    ],
+    "arxiv_id": "1901.05389",
+    "paper_title": "Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter"
+  },
+  {
+    "question_id": "1b72aa2ec3ce02131e60626639f0cf2056ec23ca",
+    "kind": "qasper",
+    "paper_ids": [
+      "1902.09666"
+    ],
+    "question": "How long is the dataset for each step of hierarchy?",
+    "reference_answers": [
+      "Level A: 14100 Tweets\nLevel B: 4640 Tweets\nLevel C: 4089 Tweets"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1902.09666",
+        "text": "The data included in OLID has been collected from Twitter. We retrieved the data using the Twitter API by searching for keywords and constructions that are often included in offensive messages, such as `she is' or `to:BreitBartNews'. We carried out a first round of trial annotation of 300 instances with six experts. The goal of the trial annotation was to 1) evaluate the proposed tagset; 2) evaluate the data retrieval method; and 3) create a gold standard with instances that could be used as test questions in the training and test setting annotation which was carried out using crowdsourcing. The breakdown of keywords and their offensive content in the trial data of 300 tweets is shown in Table TABREF14 . We included a left (@NewYorker) and far-right (@BreitBartNews) news accounts because there tends to be political offense in the comments. One of the best offensive keywords was tweets that were flagged as not being safe by the Twitter `safe' filter (the `-' indicates `not safe'). The vast majority of content on Twitter is not offensive so we tried different strategies to keep a reasonable number of tweets in the offensive class amounting to around 30% of the dataset including excluding some keywords that were not high in offensive content such as `they are` and `to:NewYorker`. Although `he is' is lower in offensive content we kept it as a keyword to avoid gender bias. In addition to the keywords in the trial set, we searched for more political keywords which tend to be higher in offensive content, and sampled our dataset such that 50% of the the tweets come from political keywords and 50% come from non-political keywords. In addition to the keywords `gun control', and `to:BreitbartNews', political keywords used to collect these tweets are `MAGA', `antifa', `conservative' and `liberal'. We computed Fliess' INLINEFORM0 on the trial set for the five annotators on 21 of the tweets. INLINEFORM1 is .83 for Layer A (OFF vs NOT) indicating high agreement. As to normalization and anonymization, no user metadata or Twitter IDs have been stored, and URLs and Twitter mentions have been substituted to placeholders. We follow prior work in related areas (burnap2015cyber,davidson2017automated) and annotate our data using crowdsourcing using the platform Figure Eight. We ensure data quality by: 1) we only received annotations from individuals who were experienced in the platform; and 2) we used test questions to discard annotations of individuals who did not reach a certain threshold. Each instance in the dataset was annotated by multiple annotators and inter-annotator agreement has been calculated. We first acquired two annotations for each instance. In case of 100% agreement, we considered these as acceptable annotations, and in case of disagreement, we requested more annotations until the agreement was above 66%. After the crowdsourcing annotation, we used expert adjudication to guarantee the quality of the annotation. The breakdown of the data into training and testing for the labels from each level is shown in Table TABREF15 ."
+      }
+    ],
+    "arxiv_id": "1902.09666",
+    "paper_title": "Predicting the Type and Target of Offensive Posts in Social Media"
+  },
+  {
+    "question_id": "1462eb312944926469e7cee067dfc7f1267a2a8c",
+    "kind": "qasper",
+    "paper_ids": [
+      "1908.05828"
+    ],
+    "question": "How many different types of entities exist in the dataset?",
+    "reference_answers": [
+      "OurNepali contains 3 different types of entities, ILPRL contains 4 different types of entities",
+      "three"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1908.05828",
+        "text": "Table TABREF24 presents the total entities (PER, LOC, ORG and MISC) from both of the dataset used in our experiments. The dataset is divided into three parts with 64%, 16% and 20% of the total dataset into training set, development set and test set respectively."
+      },
+      {
+        "paper_id": "1908.05828",
+        "text": "Since, we there was no publicly available standard Nepali NER dataset and did not receive any dataset from the previous researchers, we had to create our own dataset. This dataset contains the sentences collected from daily newspaper of the year 2015-2016. This dataset has three major classes Person (PER), Location (LOC) and Organization (ORG). Pre-processing was performed on the text before creation of the dataset, for example all punctuations and numbers besides ',', '-', '|' and '.' were removed. Currently, the dataset is in standard CoNLL-2003 IO formatBIBREF25."
+      }
+    ],
+    "arxiv_id": "1908.05828",
+    "paper_title": "Named Entity Recognition for Nepali Language"
+  },
+  {
+    "question_id": "2ee4ecf98ef7d02c9e4d103968098fe35f067bbb",
+    "kind": "qasper",
+    "paper_ids": [
+      "1908.07491"
+    ],
+    "question": "what are the existing datasets for this task?",
+    "reference_answers": [
+      "480 concepts previously analyzed in BIBREF1, BIBREF4",
+      "Dataset I created and analyzed in BIBREF1, BIBREF4",
+      "Dataset I consists of 480 concepts previously analyzed in BIBREF1, BIBREF4. 240 are positive examples, titles from the Wikipedia list of controversial issues, and 240 are negative examples chosen at random and exclusive of the positives, Dataset II is based on a more recent version of the Wikipedia list of controversial issues (May 2017)., Dataset III is extracted from 3561 concepts whose Wikipedia pages are under edit protection, assuming that many of them are likely to be controversial. "
+    ],
+    "evidence": [
+      {
+        "paper_id": "1908.07491",
+        "text": "Dataset I consists of 480 concepts previously analyzed in BIBREF1, BIBREF4. 240 are positive examples, titles from the Wikipedia list of controversial issues, and 240 are negative examples chosen at random and exclusive of the positives. Over this dataset, we compare the methodology suggested here to those reported by BIBREF1, BIBREF4. As the latter report overall accuracy of their binary prediction, we convert our controversiality estimates to a binary classification by classifying the higher-scored half as controversial, and the lower half as non-controversial."
+      },
+      {
+        "paper_id": "1908.07491",
+        "text": "Dataset II is based on a more recent version of the Wikipedia list of controversial issues (May 2017). As positive examples we take, from this list, all concepts which appear more than 50 times in Wikipedia. This leaves 608 controversial Wikipedia concepts. For negative examples, we follow BIBREF1, BIBREF4 and select a like number of concepts at random. Here too, since each concept only has a binary label, we convert our estimation into a binary classification, and report accuracy."
+      },
+      {
+        "paper_id": "1908.07491",
+        "text": "Dataset III is extracted from 3561 concepts whose Wikipedia pages are under edit protection, assuming that many of them are likely to be controversial. They were then crowd-annotated, with 10 or more annotators per concept. The annotation instructions were: “Given a topic and its description on Wikipedia, mark if this is a topic that people are likely to argue about.”. Average pairwise kappa agreement on this task was 0.532. Annotations were normalized to controversiality scores on an integer scale of 0 - 10. We used this dataset for testing the models trained on Dataset I."
+      }
+    ],
+    "arxiv_id": "1908.07491",
+    "paper_title": "Controversy in Context"
+  },
+  {
+    "question_id": "1e775cf30784e6b1c2b573294a82e145a3f959bb",
+    "kind": "qasper",
+    "paper_ids": [
+      "1909.13104"
+    ],
+    "question": "What language(s) is/are represented in the dataset?",
+    "reference_answers": [
+      "english"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1909.13104",
+        "text": "As described before one crucial issue that we are trying to tackle in this work is that the given dataset is imbalanced. Particularly, there are only a few instances from indirect and physical harassment categories respectively in the train set, while there are much more in the validation and test sets for these categories. To tackle this issue we applying a back-translation method BIBREF13, where we translate indirect and physical harassment tweets of the train set from english to german, french and greek. After that, we translate them back to english in order to achieve data augmentation. These \"noisy\" data that have been translated back, increase the number of indirect and physical harassment tweets and boost significantly the performance of our models."
+      }
+    ],
+    "arxiv_id": "1909.13104",
+    "paper_title": "Attention-based method for categorizing different types of online harassment language"
+  },
+  {
+    "question_id": "1062a0506c3691a93bb914171c2701d2ae9621cb",
+    "kind": "qasper",
+    "paper_ids": [
+      "1910.06592"
+    ],
+    "question": "What features are extracted?",
+    "reference_answers": [
+      "Sentiment, Morality, Style, Words embeddings",
+      "15 emotion types, sentiment classes, positive and negative, care, harm, fairness, cheating, loyalty, betrayal, authority, subversion, sanctity, and degradation, count of question marks, exclamation marks, consecutive characters and letters, links, hashtags, users' mentions, uppercase ratio, tweet length, words embeddings"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1910.06592",
+        "text": "Features. We argue that different kinds of features like the sentiment of the text, morality, and other text-based features are critical to detect the nonfactual Twitter accounts by utilizing their occurrence during reporting the news in an account's timeline. We employ a rich set of features borrowed from previous works in fake news, bias, and rumors detection BIBREF0, BIBREF1, BIBREF8, BIBREF9."
+      },
+      {
+        "paper_id": "1910.06592",
+        "text": "[leftmargin=4mm]"
+      },
+      {
+        "paper_id": "1910.06592",
+        "text": "Emotion: We build an emotions vector using word occurrences of 15 emotion types from two available emotional lexicons. We use the NRC lexicon BIBREF10, which contains $\\sim $14K words labeled using the eight Plutchik's emotions BIBREF11. The other lexicon is SentiSense BIBREF12 which is a concept-based affective lexicon that attaches emotional meanings to concepts from the WordNet lexical database. It has $\\sim $5.5 words labeled with emotions from a set of 14 emotional categories We use the categories that do not exist in the NRC lexicon."
+      },
+      {
+        "paper_id": "1910.06592",
+        "text": "Sentiment: We extract the sentiment of the tweets by employing EffectWordNet BIBREF13, SenticNet BIBREF14, NRC BIBREF10, and subj_lexicon BIBREF15, where each has the two sentiment classes, positive and negative."
+      },
+      {
+        "paper_id": "1910.06592",
+        "text": "Morality: Features based on morality foundation theory BIBREF16 where words are labeled in one of the following 10 categories (care, harm, fairness, cheating, loyalty, betrayal, authority, subversion, sanctity, and degradation)."
+      },
+      {
+        "paper_id": "1910.06592",
+        "text": "Style: We use canonical stylistic features, such as the count of question marks, exclamation marks, consecutive characters and letters, links, hashtags, users' mentions. In addition, we extract the uppercase ratio and the tweet length."
+      },
+      {
+        "paper_id": "1910.06592",
+        "text": "Words embeddings: We extract words embeddings of the words of the tweet using $Glove\\-840B-300d$ BIBREF17 pretrained model. The tweet final representation is obtained by averaging its words embeddings."
+      }
+    ],
+    "arxiv_id": "1910.06592",
+    "paper_title": "FacTweet: Profiling Fake News Twitter Accounts"
+  },
+  {
+    "question_id": "41b2355766a4260f41b477419d44c3fd37f3547d",
+    "kind": "qasper",
+    "paper_ids": [
+      "1910.12574"
+    ],
+    "question": "What are the existing biases?",
+    "reference_answers": [
+      "systematic and substantial racial biases, biases from data collection, rules of annotation",
+      "sampling tweets from specific keywords create systematic and substancial racial biases in datasets"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1910.12574",
+        "text": "As one of the first attempts in neural network models, Djuric et al. BIBREF16 proposed a two-step method including a continuous bag of words model to extract paragraph2vec embeddings and a binary classifier trained along with the embeddings to distinguish between hate speech and clean content. Badjatiya et al. BIBREF0 investigated three deep learning architectures, FastText, CNN, and LSTM, in which they initialized the word embeddings with either random or GloVe embeddings. Gambäck et al. BIBREF6 proposed a hate speech classifier based on CNN model trained on different feature embeddings such as word embeddings and character $n$-grams. Zhang et al. BIBREF7 used a CNN+GRU (Gated Recurrent Unit network) neural network model initialized with pre-trained word2vec embeddings to capture both word/character combinations (e. g., $n$-grams, phrases) and word/character dependencies (order information). Waseem et al. BIBREF10 brought a new insight to hate speech and abusive language detection tasks by proposing a multi-task learning framework to deal with datasets across different annotation schemes, labels, or geographic and cultural influences from data sampling. Founta et al. BIBREF17 built a unified classification model that can efficiently handle different types of abusive language such as cyberbullying, hate, sarcasm, etc. using raw text and domain-specific metadata from Twitter. Furthermore, researchers have recently focused on the bias derived from the hate speech training datasets BIBREF18, BIBREF2, BIBREF19. Davidson et al. BIBREF2 showed that there were systematic and substantial racial biases in five benchmark Twitter datasets annotated for offensive language detection. Wiegand et al. BIBREF19 also found that classifiers trained on datasets containing more implicit abuse (tweets with some abusive words) are more affected by biases rather than once trained on datasets with a high proportion of explicit abuse samples (tweets containing sarcasm, jokes, etc.)."
+      },
+      {
+        "paper_id": "1910.12574",
+        "text": "By examining more samples and with respect to recently studies BIBREF2, BIBREF24, BIBREF19, it is clear that many errors are due to biases from data collection BIBREF19 and rules of annotation BIBREF24 and not the classifier itself. Since Waseem et al.BIBREF5 created a small ad-hoc set of keywords and Davidson et al.BIBREF9 used a large crowdsourced dictionary of keywords (Hatebase lexicon) to sample tweets for training, they included some biases in the collected data. Especially for Davidson-dataset, some tweets with specific language (written within the African American Vernacular English) and geographic restriction (United States of America) are oversampled such as tweets containing disparage words “nigga\", “faggot\", “coon\", or “queer\", result in high rates of misclassification. However, these misclassifications do not confirm the low performance of our classifier because annotators tended to annotate many samples containing disrespectful words as hate or offensive without any presumption about the social context of tweeters such as the speaker’s identity or dialect, whereas they were just offensive or even neither tweets. Tweets IDs 6, 8, and 10 are some samples containing offensive words and slurs which arenot hate or offensive in all cases and writers of them used this type of language in their daily communications. Given these pieces of evidence, by considering the content of tweets, we can see in tweets IDs 3, 4, and 9 that our BERT-based classifier can discriminate tweets in which neither and implicit hatred content exist. One explanation of this observation may be the pre-trained general knowledge that exists in our model. Since the pre-trained BERT model is trained on general corpora, it has learned general knowledge from normal textual data without any purposely hateful or offensive language. Therefore, despite the bias in the data, our model can differentiate hate and offensive samples accurately by leveraging knowledge-aware language understanding that it has and it can be the main reason for high misclassifications of hate samples as offensive (in reality they are more similar to offensive rather than hate by considering social context, geolocation, and dialect of tweeters)."
+      }
+    ],
+    "arxiv_id": "1910.12574",
+    "paper_title": "A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media"
+  },
+  {
+    "question_id": "29794bda61665a1fbe736111e107fd181eacba1b",
+    "kind": "qasper",
+    "paper_ids": [
+      "1911.01214"
+    ],
+    "question": "where does their data come from?",
+    "reference_answers": [
+      "Snopes",
+      "Snopes ",
+      "Snopes fact-checking website"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1911.01214",
+        "text": "Snopes is a large-scale fact-checking platform that employs human fact-checkers to validate claims. A simple fact-checking instance from the Snopes website is shown in Figure FIGREF14. At the top of the page, the claim and the verdict (rating) are given. The fact-checkers additionally provide a resolution (origin), which backs up the verdict. Evidence in the resolution, which we call evidence text snippets (ETSs), is marked with a yellow bar. As additional validation support, Snopes fact-checkers provide URLs for original documents (ODCs) from which the ETSs have been extracted or which provide additional information."
+      },
+      {
+        "paper_id": "1911.01214",
+        "text": "Our crawler extracts the claims, verdicts, ETSs, the resolution, as well as ODCs along with their URLs, thereby enriching the ETSs with useful contextual information. Snopes is almost entirely focused on claims made on English speaking websites. Our corpus therefore only features English fact-checking instances."
+      },
+      {
+        "paper_id": "1911.01214",
+        "text": "In order to address the drawbacks of existing datasets, we introduce a new corpus based on the Snopes fact-checking website. Our corpus consists of 6,422 validated claims with comprehensive annotations based on the data collected by Snopes fact-checkers and our crowd-workers. The corpus covers multiple domains, including discussion blogs, news, and social media, which are often found responsible for the creation and distribution of unreliable information. In addition to validated claims, the corpus comprises over 14k documents annotated with evidence on two granularity levels and with the stance of the evidence with respect to the claims. Our data allows training machine learning models for the four steps of the automated fact-checking process described above: document retrieval, evidence extraction, stance detection, and claim validation."
+      }
+    ],
+    "arxiv_id": "1911.01214",
+    "paper_title": "A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking"
+  },
+  {
+    "question_id": "012b8a89aea27485797373adbcda32f16f9d7b54",
+    "kind": "qasper",
+    "paper_ids": [
+      "1911.07555"
+    ],
+    "question": "What is the approach of previous work?",
+    "reference_answers": [
+      "'shallow' naive Bayes, SVM, hierarchical stacked classifiers, bidirectional recurrent neural networks",
+      "BIBREF11 that uses a character level n-gram language model, 'shallow' naive Bayes classifiers BIBREF12, BIBREF8, BIBREF13, BIBREF14, SVMs BIBREF15, BIBREF16 used an SVM with character n-gram, parts of speech tag features and some other engineered features, The winning approach for DSL 2015 used an ensemble naive Bayes classifier, The fasttext classifier BIBREF17, hierarchical stacked classifiers (including lexicons), bidirectional recurrent neural networks BIBREF23 or ensembles of recurrent neural networks BIBREF24"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1911.07555",
+        "text": "Existing NLP datasets, models and services BIBREF10 are available for South African languages. These include an LID algorithm BIBREF11 that uses a character level n-gram language model. Multiple papers have shown that 'shallow' naive Bayes classifiers BIBREF12, BIBREF8, BIBREF13, BIBREF14, SVMs BIBREF15 and similar models work very well for doing LID. The DSL 2017 paper BIBREF1, for example, gives an overview of the solutions of all of the teams that competed on the shared task and the winning approach BIBREF16 used an SVM with character n-gram, parts of speech tag features and some other engineered features. The winning approach for DSL 2015 used an ensemble naive Bayes classifier. The fasttext classifier BIBREF17 is perhaps one of the best known efficient 'shallow' text classifiers that have been used for LID ."
+      },
+      {
+        "paper_id": "1911.07555",
+        "text": "Multiple papers have proposed hierarchical stacked classifiers (including lexicons) that would for example first classify a piece of text by language group and then by exact language BIBREF18, BIBREF19, BIBREF8, BIBREF0. Some work has also been done on classifying surnames between Tshivenda, Xitsonga and Sepedi BIBREF20. Additionally, data augmentation BIBREF21 and adversarial training BIBREF22 approaches are potentially very useful to reduce the requirement for data."
+      },
+      {
+        "paper_id": "1911.07555",
+        "text": "Researchers have investigated deeper LID models like bidirectional recurrent neural networks BIBREF23 or ensembles of recurrent neural networks BIBREF24. The latter is reported to achieve 95.12% in the DSL 2015 shared task. In these models text features can include character and word n-grams as well as informative character and word-level features learnt BIBREF25 from the training data. The neural methods seem to work well in tasks where more training data is available."
+      }
+    ],
+    "arxiv_id": "1911.07555",
+    "paper_title": "Short Text Language Identification for Under Resourced Languages"
+  },
+  {
+    "question_id": "25e6ba07285155266c3154d3e2ca1ae05c2f7f2d",
+    "kind": "qasper",
+    "paper_ids": [
+      "2004.03090"
+    ],
+    "question": "Which baselines did they compare to?",
+    "reference_answers": [
+      "Fine tuned DIaloGPT and GPT2 on Interview without speaker information.",
+      "finetune (FT) DialoGPT and GPT2 on Interview without speaker information",
+      "two models (GPT2 and DialoGPT) on two datasets (DailyDialog and CALLHOME)"
+    ],
+    "evidence": [
+      {
+        "paper_id": "2004.03090",
+        "text": "These role-specific speaker IDs are modeled by a speaker embedding layer of the same dimensions as the transformer hidden state, injected into the transformer input layer. We fine-tune GPT2 (Speaker GPT2) and DialoGPT (Speaker DialoGPT) on our dataset with speaker embeddings. We also finetune (FT) DialoGPT and GPT2 on Interview without speaker information as strong speaker-agnostic baselines for host response generation."
+      },
+      {
+        "paper_id": "2004.03090",
+        "text": "To assess how well Interview represents open-domain dialog, we look to two datasets in widespread usage: DailyDialog BIBREF4, 13K short dialogs written to simulate simple conversations from daily life; and CALLHOME BIBREF11, transcriptions from 120 half-hour casual telephone conversations. We measure the language modeling performance of a pre-trained transformer model—117M-parameter GPT2 BIBREF27—both in its original form and versions fine-tuned (FT) on the training splits for Interview, DailyDialog, and CALLHOME. We evaluated the zero-shot performance of these models on the test splits of these datasets, with perplexities shown in tab:datasetcomparison."
+      },
+      {
+        "paper_id": "2004.03090",
+        "text": "While models fine-tuned on the training set performed best on each dataset as expected, we observe that 1) models trained on other datasets obtain relatively poor zero-shot performance on Interview; and 2) the model trained on Interview achieved the best out-of-domain performance on DailyDialog and CALLHOME by large margins. This suggests that language models trained on Interview can learn patterns characteristic of natural open-domain dialog in both simple daily conversation and informal long spoken exchanges. We also investigate DialoGPT, a model pre-trained on 147M Reddit threads as a proxy for dialog BIBREF22. Our results show that while Reddit threads can be used to emulate conversation, they may not resemble natural speech; DialoGPT posts by far the worst zero-shot modeling performance across all test datasets ($>$500 perplexity)—inferior to zero-shot GPT2. These experiments confirm that Interview, a dataset of real, complex conversations, is useful for modeling patterns in natural spoken dialog. We show statistics for Interview compared to other dialog datasets in tab:nprstats."
+      }
+    ],
+    "arxiv_id": "2004.03090",
+    "paper_title": "Interview: A Large-Scale Open-Source Corpus of Media Dialog"
+  },
+  {
+    "question_id": "111afb77cfbf4c98e0458606378fa63a0e965e36",
+    "kind": "qasper",
+    "paper_ids": [
+      "1603.01514"
+    ],
+    "question": "Overall, does having parallel data improve semantic role induction across multiple languages?",
+    "reference_answers": [
+      "no"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1603.01514",
+        "text": "We propose a Bayesian model of semantic role induction (SRI) that uses crosslingual latent variables to capture role alignments in parallel corpora. The crosslingual latent variables capture correlations between roles in different languages, and regularize the parameter estimates of the monolingual models. Because this is a joint Bayesian model of multilingual SRI, we can apply the same model to a variety of training scenarios just by changing the inference procedure appropriately. We evaluate monolingual SRI with a large unlabeled dataset, bilingual SRI with a parallel corpus, bilingual SRI with annotations available for the source language, and monolingual SRI with a small labeled dataset. Increasing the amount of monolingual unlabeled data significantly improves SRI in German but not in English. Adding word alignments in parallel sentences results in small, non significant improvements, even if there is some labeled data available in the source language. This difficulty in showing the usefulness of parallel corpora for SRI may be due to the current assumptions about role alignments, which mean that only a small percentage of roles are aligned. Further analyses reveals that annotating small amounts of data can easily outperform the performance gains obtained by adding large unlabeled dataset as well as adding parallel corpora."
+      }
+    ],
+    "arxiv_id": "1603.01514",
+    "paper_title": "A Bayesian Model of Multilingual Unsupervised Semantic Role Induction"
+  },
+  {
+    "question_id": "415014a5bcd83df52c9307ad16fab1f03d80f705",
+    "kind": "qasper",
+    "paper_ids": [
+      "1605.05156"
+    ],
+    "question": "What syntactic and semantic features are proposed?",
+    "reference_answers": [
+      "Opinion Words, Vulgar Words, Emoticons, Speech Act Verbs, N-grams, Punctuations, Twitter-specific Characters, Abbreviations, Dependency Sub-trees, Part-of-speech",
+      "Semantic Features : Opinion Words, Vulgar Words, Emoticons,  Speech Act Verbs,  N-grams.\nSyntactic Features: Punctuations, Twitter-specific Characters, Abbreviations, Dependency Sub-trees,  Part-of-speech."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1605.05156",
+        "text": "Semantic Features"
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Opinion Words: We used the \"Harvard General Inquirer\" lexicon BIBREF8 , which is a dataset used commonly in sentiment classification tasks, to identify 2442 strong, negative and positive opinion words (such as robust, terrible, untrustworthy, etc). The intuition here is that these opinion words tend to signal certain speech acts such as expressions and recommendations. One binary feature indicates whether any of these words appear in a tweet."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Vulgar Words: Similar to opinion words, vulgar words can either signal great emotions or an informality mostly seen in expressions than any other kind of speech act (least seen in assertions). We used an online collection of vulgar words to collect a total of 349 vulgar words. A binary feature indicates the appearance or lack thereof of any of these words."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Emoticons: Emoticons have become ubiquitous in online communication and so cannot be ignored. Like vulgar words, emoticons can also signal emotions or informality. We used an online collection of text-based emoticons to collect a total of 362 emoticons. A binary feature indicates the appearance or lack thereof of any of these emoticons."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Speech Act Verbs: There are certain verbs (such as ask, demand, promise, report, etc) that typically signal certain speech acts. Wierzbicka BIBREF9 has compiled a total of 229 English speech act verbs divided into 37 groups. Since this is a collection of verbs, it is crucially important to only consider the verbs in a tweet and not any other word class (since some of these words can appear in multiple part-of-speech categories). In order to do this, we used Owoputi et al.'s BIBREF10 Twitter part-of-speech tagger to identify all the verbs in a tweet, which were then stemmed using Porter Stemming BIBREF11 . The stemmed verbs were then compared to the 229 speech act verbs (which were also stemmed using Porter Stemming). Thus, we have 229 binary features coding the appearance or lack thereof of each of these verbs."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "N-grams: In addition to the verbs mentioned, there are certain phrases and non-verb words that can signal certain speech acts. For example, the phrase \"I think\" signals an expression, the phrase \"could you please\" signals a request and the phrase \"is it true\" signals a question. Similarly, the non-verb word \"should\" can signal a recommendation and \"why\" can signal a question."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Punctuations: Certain punctuations can be predictive of the speech act in a tweet. Specifically, the punctuation ? can signal a question or request while ! can signal an expression or recommendation. We have two binary features indicating the appearance or lack thereof of these symbols."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Twitter-specific Characters: There are certain Twitter-specific characters that can signal speech acts. These characters are #, @, and RT.The position of these characters is also important to consider since Twitter-specific characters used in the initial position of a tweet is more predictive than in other positions. Therefore, we have three additional binary features indicating whether these symbols appear in the initial position."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Abbreviations: Abbreviations are seen with great frequency in online communication. The use of abbreviations (such as b4 for before, jk for just kidding and irl for in real life) can signal informal speech which in turn can signal certain speech acts such as expression. We collected 944 such abbreviations from an online dictionary and Crystal's book on language used on the internet BIBREF12 . We have a binary future indicating the presence of any of the 944 abbreviations."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Dependency Sub-trees: Much can be gained from the inclusion of sophisticated syntactic features such as dependency sub-trees in our speech act classifier. We used Kong et al.'s BIBREF13 Twitter dependency parser for English (called the TweeboParser) to generate dependency trees for our tweets. Dependency trees capture the relationship between words in a sentence. Each node in a dependency tree is a word with edges between words capturing the relationship between the words (a word either modifies or is modified by other words). In contrast to other syntactic trees such as constituency trees, there is a one-to-one correspondence between words in a sentence and the nodes in the tree (so there are only as many nodes as there are words). Figure FIGREF8 shows the dependency tree of an example tweet."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Part-of-speech: Finally, we used the part-of-speech tags generated by the dependency tree parser to identify the use of adjectives and interjections (such as yikes, dang, etc). Interjections are mostly used to convey emotion and thus can signal expressions. Similarly adjectives can signal expressions or recommendations. We have two binary features indicating the usage of these two parts-of-speech."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "These words and phrases are called n-grams (an n-gram is a contiguous sequence of n words). Given the relatively short sentences on Twitter, we decided to only consider unigram, bigram and trigram phrases. We generated a list of all of the unigrams, bigrams and trigrams that appear at least five times in our tweets for a total of 6,738 n-grams. From that list we selected a total of 1,415 n-grams that were most predictive of the speech act of their corresponding tweets but did not contain topic-specific terms (such as Boston, Red Sox, etc). There is a binary feature for each of these sub-trees indicating their appearance."
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "Syntactic Features"
+      },
+      {
+        "paper_id": "1605.05156",
+        "text": "We extracted sub-trees of length one and two (the length refers to the number of edges) from each dependency tree. Overall we collected 5,484 sub-trees that appeared at least five times. We then used a filtering process identical to the one used for n-grams, resulting in 1,655 sub-trees. There is a binary feature for each of these sub-trees indicating their appearance."
+      }
+    ],
+    "arxiv_id": "1605.05156",
+    "paper_title": "Tweet Acts: A Speech Act Classifier for Twitter"
+  },
+  {
+    "question_id": "86d1c990c1639490c239c3dbf5492ecc44ab6652",
+    "kind": "qasper",
+    "paper_ids": [
+      "1708.01065"
+    ],
+    "question": "how many experts were there?",
+    "reference_answers": [
+      "Each topic is assigned to 4 experts",
+      "5"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1708.01065",
+        "text": "Each topic is assigned to 4 experts, who are major in journalism, to conduct the summary writing. The task of summary writing is divided into two phases, namely, aspect facet identification, and summary generation. For the aspect facet identification, the experts read and digested all the news documents and reader comments under the topic. Then for each aspect, the experts extracted the related facets from the news document. The summaries were generated based on the annotated aspect facets. When selecting facets, one consideration is those facets that are popular in both news documents and reader comments have higher priority. Next, the facets that are popular in news documents have the next priority. The generated summary should cover as many aspects as possible, and should be well-organized using complete sentences with a length restriction of 100 words."
+      },
+      {
+        "paper_id": "1708.01065",
+        "text": "After finishing the summary writing procedure, we employed another expert for scrutinizing the summaries. Each summary is checked from five linguistic quality perspectives: grammaticality, non-redundancy, referential clarity, focus, and coherence. Finally, all the model summaries are stored in XML files."
+      }
+    ],
+    "arxiv_id": "1708.01065",
+    "paper_title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset"
+  },
+  {
+    "question_id": "833d3ae7613500f2867ed8b33d233d71781014e7",
+    "kind": "qasper",
+    "paper_ids": [
+      "1803.08419"
+    ],
+    "question": "What GAN and RL approaches are used?",
+    "reference_answers": [
+      "adversarial training for open-domain dialogue generation , trust region actor-critic with experience replay , episodic natural actor-critic with experience replay, multi-turn dialogue agent, on-policy Monte Carlo method ",
+      "the authors proposed using adversarial training for open-domain dialogue generation such that the system is trained to produce sequences that are indistinguishable from human-generated dialogue utterances., The task is considered as a reinforcement learning problem where two systems get jointly trained: a generative model to produce response sequences, and a discriminator (similar to the human evaluator in the Turing test) that distinguishes between the human-generated dialogues and the machine-generated ones, The generative model defines the policy that generates a response given the dialog history and the discriminative model is a binary classifier that takes a sequence of dialog utterances as inputs and outputs whether the input is generated by the humans or machines.",
+      "authors proposed using adversarial training for open-domain dialogue generation such that the system is trained to produce sequences that are indistinguishable from human-generated, task is considered as a reinforcement learning problem where two systems get jointly trained: a generative model to produce response sequences, and a discriminator (similar to the human evaluator in the Turing test) that distinguishes between the human-generated dialogues and the machine-generated ones"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1803.08419",
+        "text": "Reinforcement Learning based models"
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "After exploring the neural methods in a lot of detail, the researchers have also begun exploring, in the current decade, how to use the reinforcement learning methods in the dialogue and personal agents."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "Initial reinforcement methods"
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "One of the first main papers that thought of using reinforcement learning for this came in 2005 by English et al BIBREF25 . They used an on-policy Monte Carlo method and the objective function they used was a linear combination of the solution quality (S) and the dialog length (L), taking the form: o(S,I) = INLINEFORM0 - INLINEFORM1 ."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "End-to-End Reinforcement Learning of Dialogue Agents for Information Access"
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "Let’s have a look at KB-InfoBot (by Dhingra et al, 2017 BIBREF26 ): a multi-turn dialogue agent which helps users search Knowledge Bases (KBs) without composing complicated queries. In this paper, they replace the symbolic queries (which break the differentiability of the system and prevent end-to-end training of neural dialogue agents) with an induced ‘soft’ posterior distribution over the KB that indicates which entities the user is interested in. Integrating the soft retrieval process with a reinforcement learner leads to higher task success rate and reward in both simulations and against real users."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "In the paper by Su et al, 2017 BIBREF27 , they proposed a sample-efficient actor-critic reinforcement learning with supervised data for dialogue management. Just for a heads up, actor-critic algorithms are the algorithms that have an actor stores the policy according to which the action is taken by the agent and a critic that critiques the actions chosen by the actor (that is, the rewards obtained after the action are sent to the critic using which it calculates value functions)."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "To speed up the learning process, they presented two sample-efficient neural networks algorithms: trust region actor-critic with experience replay (TRACER) and episodic natural actor-critic with experience replay (eNACER). Both models employ off-policy learning with experience replay to improve sample-efficiency. For TRACER, the trust region helps to control the learning step size and avoid catastrophic model changes. For eNACER, the natural gradient identifies the steepest ascent direction in policy space to speed up the convergence."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "In the paper by Li et al, 2017 BIBREF28 , the authors proposed using adversarial training for open-domain dialogue generation such that the system is trained to produce sequences that are indistinguishable from human-generated dialogue utterances. The task is considered as a reinforcement learning problem where two systems get jointly trained: a generative model to produce response sequences, and a discriminator (similar to the human evaluator in the Turing test) that distinguishes between the human-generated dialogues and the machine-generated ones. The generative model defines the policy that generates a response given the dialog history and the discriminative model is a binary classifier that takes a sequence of dialog utterances as inputs and outputs whether the input is generated by the humans or machines. The outputs from the discriminator are then used as rewards for the generative model pushing the system to generate dialogues that mostly resemble human dialogues."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "Recently, generative adversarial networks are being explored and how they can be used in the dialog agents. Although generative adversarial networks are a topic in itself to explore. However, the paper mentioned below used uses reinforcement learning along with generative adversarial network so we cover it here inside the reinforcement learning methods. They can be used by the applications to generate dialogues similar to humans."
+      },
+      {
+        "paper_id": "1803.08419",
+        "text": "The key idea of the system is to encourage the generator to generate utterances that are indistinguishable from human generated dialogues. The policy gradient methods are used to achieve such a goal, in which the score of current utterances being human-generated ones assigned by the discriminator is used as a reward for the generator, which is trained to maximize the expected reward of generated utterances using the REINFORCE algorithm."
+      }
+    ],
+    "arxiv_id": "1803.08419",
+    "paper_title": "The Rapidly Changing Landscape of Conversational Agents"
+  },
+  {
+    "question_id": "6b302280522c350c4d1527d8c6ebc5b470f9314c",
+    "kind": "qasper",
+    "paper_ids": [
+      "1809.08899"
+    ],
+    "question": "How is severity identified and what metric is used to quantify it?",
+    "reference_answers": [
+      "Severity is manually identified by a team of reviewers."
+    ],
+    "evidence": [
+      {
+        "paper_id": "1809.08899",
+        "text": "In our classification of alerts, with respect to how they are identified by the team of reviewers, we have two tiers of alerts, Tier A and Tier B. Tier A consists of true responses that are alarming and require urgent attention while Tier B consists of responses that are concerning in nature but require further review. For simplification, both types of responses are flagged as alerts are treated equivalently by the system. This means the classification we seek is binary. Table TABREF1 and Table TABREF2 outline certain subcategories of this classification in addition to some example responses."
+      }
+    ],
+    "arxiv_id": "1809.08899",
+    "paper_title": "Neural network approach to classifying alarming student responses to online assessment"
+  },
+  {
+    "question_id": "2cb20bae085b67e357ab1e18ebafeac4bbde5b4a",
+    "kind": "qasper",
+    "paper_ids": [
+      "1901.05389"
+    ],
+    "question": "What kind of inference model do they build to estimate socioeconomic status?",
+    "reference_answers": [
+      "XGBoost",
+      "XGBoost algorithm BIBREF43",
+      "XGBoost, an ensemble of gradient-based decision trees algorithm "
+    ],
+    "evidence": [
+      {
+        "paper_id": "1901.05389",
+        "text": "In order to assess the degree to which linguistic features can be used for discriminating users by their socioeconomic class, we trained with these feature sets different learning algorithms. Namely, we used the XGBoost algorithm BIBREF43 , an implementation of the gradient-boosted decision trees for this task. Training a decision tree learning algorithm involves the generation of a series of rules, split points or nodes ordered in a tree-like structure enabling the prediction of a target output value based on the values of the input features. More specifically, XGBoost, as an ensemble technique, is trained by sequentially adding a high number of individually weak but complementary classifiers to produce a robust estimator: each new model is built to be maximally correlated with the negative gradient of the loss function associated with the model assembly BIBREF44 . To evaluate the performance of this method we benchmarked it against more standard ensemble learning algorithms such as AdaBoost and Random Forest."
+      }
+    ],
+    "arxiv_id": "1901.05389",
+    "paper_title": "Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter"
+  },
+  {
+    "question_id": "290ee79b5e3872e0496a6a0fc9b103ab7d8f6c30",
+    "kind": "qasper",
+    "paper_ids": [
+      "1902.09666"
+    ],
+    "question": "What are the three layers of the annotation scheme?",
+    "reference_answers": [
+      "Level A: Offensive language Detection\n, Level B: Categorization of Offensive Language\n, Level C: Offensive Language Target Identification\n"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1902.09666",
+        "text": "In the OLID dataset, we use a hierarchical annotation model split into three levels to distinguish between whether language is offensive or not (A), and type (B) and target (C) of the offensive language. Each level is described in more detail in the following subsections and examples are shown in Table TABREF10 ."
+      },
+      {
+        "paper_id": "1902.09666",
+        "text": "Level A: Offensive language Detection"
+      },
+      {
+        "paper_id": "1902.09666",
+        "text": "Level A discriminates between offensive (OFF) and non-offensive (NOT) tweets."
+      },
+      {
+        "paper_id": "1902.09666",
+        "text": "Level B: Categorization of Offensive Language"
+      },
+      {
+        "paper_id": "1902.09666",
+        "text": "Level B categorizes the type of offense and two labels are used: targeted (TIN) and untargeted (INT) insults and threats."
+      },
+      {
+        "paper_id": "1902.09666",
+        "text": "Level C: Offensive Language Target Identification"
+      },
+      {
+        "paper_id": "1902.09666",
+        "text": "Level C categorizes the targets of insults and threats as individual (IND), group (GRP), and other (OTH)."
+      }
+    ],
+    "arxiv_id": "1902.09666",
+    "paper_title": "Predicting the Type and Target of Offensive Posts in Social Media"
+  },
+  {
+    "question_id": "567dc9bad8428ea9a2658c88203a0ed0f8da0dc3",
+    "kind": "qasper",
+    "paper_ids": [
+      "1908.05828"
+    ],
+    "question": "What is the best model?",
+    "reference_answers": [
+      "BiLSTM+CNN(grapheme-level) and BiLSTM+CNN(G)+POS "
+    ],
+    "evidence": [
+      {
+        "paper_id": "1908.05828",
+        "text": "We also present a neural architecture BiLSTM+CNN(grapheme-level) which turns out to be performing on par with BiLSTM+CNN(character-level) under the same configuration. We believe this will not only help Nepali language but also other languages falling under the umbrellas of Devanagari languages. Our model BiLSTM+CNN(grapheme-level) and BiLSTM+CNN(G)+POS outperforms all other model experimented in OurNepali and ILPRL dataset respectively."
+      }
+    ],
+    "arxiv_id": "1908.05828",
+    "paper_title": "Named Entity Recognition for Nepali Language"
+  },
+  {
+    "question_id": "376e8ed6e039e07c892c77b7525778178d56acb7",
+    "kind": "qasper",
+    "paper_ids": [
+      "1908.07491"
+    ],
+    "question": "did they crowdsource annotations?",
+    "reference_answers": [
+      "yes"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1908.07491",
+        "text": "Dataset III is extracted from 3561 concepts whose Wikipedia pages are under edit protection, assuming that many of them are likely to be controversial. They were then crowd-annotated, with 10 or more annotators per concept. The annotation instructions were: “Given a topic and its description on Wikipedia, mark if this is a topic that people are likely to argue about.”. Average pairwise kappa agreement on this task was 0.532. Annotations were normalized to controversiality scores on an integer scale of 0 - 10. We used this dataset for testing the models trained on Dataset I."
+      }
+    ],
+    "arxiv_id": "1908.07491",
+    "paper_title": "Controversy in Context"
+  },
+  {
+    "question_id": "203337c15bd1ee05763c748391d295a1f6415b9b",
+    "kind": "qasper",
+    "paper_ids": [
+      "1909.13104"
+    ],
+    "question": "Which variation provides the best results on this dataset?",
+    "reference_answers": [
+      "the model with multi-attention mechanism and a projected layer",
+      "Projected Layer"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1909.13104",
+        "text": "We have evaluated our models considering the F1 Score, which is the harmonic mean of precision and recall. We have run ten times the experiment for each model and considered the average F1 Score. The results are mentioned in Table TABREF11. Considering F1 Macro the models that include the multi-attention mechanism outperform the others and particularly the one with the Projected Layer has the highest performance. In three out of four pairs of models, the ones with the Projected Layer achieved better performance, so in most cases the addition of the Projected Layer had a significant enhancement."
+      }
+    ],
+    "arxiv_id": "1909.13104",
+    "paper_title": "Attention-based method for categorizing different types of online harassment language"
+  },
+  {
+    "question_id": "2317ca8d475b01f6632537b95895608dc40c4415",
+    "kind": "qasper",
+    "paper_ids": [
+      "1910.06592"
+    ],
+    "question": "How is a \"chunk of posts\" defined in this work?",
+    "reference_answers": [
+      "chunk consists of a sorted sequence of tweets labeled by the label of its corresponding account",
+      "sequence of $s$ tweets"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1910.06592",
+        "text": "The main obstacle for detecting suspicious Twitter accounts is due to the behavior of mixing some real news with the misleading ones. Consequently, we investigate ways to detect suspicious accounts by considering their tweets in groups (chunks). Our hypothesis is that suspicious accounts have a unique pattern in posting tweet sequences. Since their intention is to mislead, the way they transition from one set of tweets to the next has a hidden signature, biased by their intentions. Therefore, reading these tweets in chunks has the potential to improve the detection of the fake news accounts."
+      },
+      {
+        "paper_id": "1910.06592",
+        "text": "Given a news Twitter account, we read its tweets from the account's timeline. Then we sort the tweets by the posting date in ascending way and we split them into $N$ chunks. Each chunk consists of a sorted sequence of tweets labeled by the label of its corresponding account. We extract a set of features from each chunk and we feed them into a recurrent neural network to model the sequential flow of the chunks' tweets. We use an attention layer with dropout to attend over the most important tweets in each chunk. Finally, the representation is fed into a softmax layer to produce a probability distribution over the account types and thus predict the factuality of the accounts. Since we have many chunks for each account, the label for an account is obtained by taking the majority class of the account's chunks."
+      },
+      {
+        "paper_id": "1910.06592",
+        "text": "Input Representation. Let $t$ be a Twitter account that contains $m$ tweets. These tweets are sorted by date and split into a sequence of chunks $ck = \\langle ck_1, \\ldots , ck_n \\rangle $, where each $ck_i$ contains $s$ tweets. Each tweet in $ck_i$ is represented by a vector $v \\in {\\rm I\\!R}^d$ , where $v$ is the concatenation of a set of features' vectors, that is $v = \\langle f_1, \\ldots , f_n \\rangle $. Each feature vector $f_i$ is built by counting the presence of tweet's words in a set of lexical lists. The final representation of the tweet is built by averaging the single word vectors."
+      }
+    ],
+    "arxiv_id": "1910.06592",
+    "paper_title": "FacTweet: Profiling Fake News Twitter Accounts"
+  },
+  {
+    "question_id": "81a35b9572c9d574a30cc2164f47750716157fc8",
+    "kind": "qasper",
+    "paper_ids": [
+      "1910.12574"
+    ],
+    "question": "What existing approaches do they compare to?",
+    "reference_answers": [
+      "Waseem and Hovy BIBREF5, Davidson et al. BIBREF9, and Waseem et al. BIBREF10",
+      "Waseem and Hovy BIBREF5, Davidson et al. BIBREF9, Waseem et al. BIBREF10"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1910.12574",
+        "text": "As it is understandable from Tables TABREF16(classdistributionwaseem) and TABREF16(classdistributiondavidson), we are dealing with imbalance datasets with various classes’ distribution. Since hate speech and offensive languages are real phenomena, we did not perform oversampling or undersampling techniques to adjust the classes’ distribution and tried to supply the datasets as realistic as possible. We evaluate the effect of different fine-tuning strategies on the performance of our model. Table TABREF17 summarized the obtained results for fine-tuning strategies along with the official baselines. We use Waseem and Hovy BIBREF5, Davidson et al. BIBREF9, and Waseem et al. BIBREF10 as baselines and compare the results with our different fine-tuning strategies using pre-trained BERTbase model. The evaluation results are reported on the test dataset and on three different metrics: precision, recall, and weighted-average F1-score. We consider weighted-average F1-score as the most robust metric versus class imbalance, which gives insight into the performance of our proposed models. According to Table TABREF17, F1-scores of all BERT based fine-tuning strategies except BERT + nonlinear classifier on top of BERT are higher than the baselines. Using the pre-trained BERT model as initial embeddings and fine-tuning the model with a fully connected linear classifier (BERTbase) outperforms previous baselines yielding F1-score of 81% and 91% for datasets of Waseem and Davidson respectively. Inserting a CNN to pre-trained BERT model for fine-tuning on downstream task provides the best results as F1- score of 88% and 92% for datasets of Waseem and Davidson and it clearly exceeds the baselines. Intuitively, this makes sense that combining all pre-trained BERT layers with a CNN yields better results in which our model uses all the information included in different layers of pre-trained BERT during the fine-tuning phase. This information contains both syntactical and contextual features coming from lower layers to higher layers of BERT."
+      }
+    ],
+    "arxiv_id": "1910.12574",
+    "paper_title": "A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media"
+  },
+  {
+    "question_id": "4ed58d828cd6bb9beca1471a9fa9f5e77488b1d1",
+    "kind": "qasper",
+    "paper_ids": [
+      "1911.01214"
+    ],
+    "question": "which architectures did they experiment with?",
+    "reference_answers": [
+      "For stance detection they used MLP, for evidence extraction they used Tf-idf and BiLSTM, for claim validation they used MLP, BiLSTM and SVM",
+      "AtheneMLP, DecompAttent BIBREF20, USE+Attent"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1911.01214",
+        "text": "Experiments and error analysis ::: Stance detection ::: Models and Results"
+      },
+      {
+        "paper_id": "1911.01214",
+        "text": "We report the performance of the following models: AtheneMLP is a feature-based multi-layer perceptron BIBREF19, which has reached the second rank in the Fake News Challenge. DecompAttent BIBREF20 is a neural network with a relatively small number of parameters that uses decomposable attention, reaching good results on the Stanford Natural Language Inference task BIBREF21. USE+Attent is a model which uses the Universal Sentence Encoder (USE) BIBREF22 to extract representations for the sentences of the ETSs and the claim. For the classification of the stance, an attention mechanism and a MLP is used."
+      },
+      {
+        "paper_id": "1911.01214",
+        "text": "Experiments and error analysis ::: Evidence extraction ::: Models and Results"
+      },
+      {
+        "paper_id": "1911.01214",
+        "text": "To evaluate the performance of the models in the ranking setup, we measure the precision and recall on five highest ranked ETS sentences (precision @5 and recall @5), similar to the evaluation procedure used in the FEVER shared task. Table TABREF31 summarizes the performance of several models on our corpus. The rankingESIM BIBREF23 was the best performing model on the FEVER evidence extraction task. The Tf-Idf model BIBREF1 served as a baseline in the FEVER shared task. We also evaluate the performance of DecompAttent and a simple BiLSTM BIBREF24 architecture. To adjust the latter two models to the ranking problem setting, we used the hinge loss objective function with negative sampling as implemented in the rankingESIM model. As in the FEVER shared task, we consider the recall @5 as a metric for the evaluation of the systems."
+      },
+      {
+        "paper_id": "1911.01214",
+        "text": "Experiments and error analysis ::: Claim validation ::: Experiments"
+      },
+      {
+        "paper_id": "1911.01214",
+        "text": "For the claim validation, we consider models of different complexity: BertEmb is an MLP classifier which is based on BERT pre-trained embeddings BIBREF9; DecompAttent was used in the FEVER shared task as baseline; extendedESIM is an extended version of the ESIM model BIBREF23 reaching the third rank in the FEVER shared task; BiLSTM is a simple BiLSTM architecture; USE+MLP is the Universal Sentence Encoder combined with a MLP; SVM is an SVM classifier based on bag-of-words, unigrams, and topic models."
+      }
+    ],
+    "arxiv_id": "1911.01214",
+    "paper_title": "A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking"
+  },
+  {
+    "question_id": "0ab3df10f0b7203e859e9b62ffa7d6d79ffbbe50",
+    "kind": "qasper",
+    "paper_ids": [
+      "1911.07555"
+    ],
+    "question": "What evaluation metric is used?",
+    "reference_answers": [
+      "average classification accuracy",
+      "average classification accuracy, execution performance"
+    ],
+    "evidence": [
+      {
+        "paper_id": "1911.07555",
+        "text": "The average classification accuracy results are summarised in Table TABREF9. The accuracies reported are for classifying a piece of text by its specific language label. Classifying text only by language group or family is a much easier task as reported in BIBREF8."
+      },
+      {
+        "paper_id": "1911.07555",
+        "text": "The execution performance of some of the LID implementations are shown in Table TABREF10. Results were generated on an early 2015 13-inch Retina MacBook Pro with a 2.9 GHz CPU (Turbo Boosted to 3.4 GHz) and 8GB RAM. The C++ implementation in BIBREF17 is the fastest. The implementation in BIBREF8 makes use of un-hashed feature representations which causes it to be slower than the proposed sklearn implementation. The execution performance of BIBREF23 might improve by a factor of five to ten when executed on a GPU."
+      }
+    ],
+    "arxiv_id": "1911.07555",
+    "paper_title": "Short Text Language Identification for Under Resourced Languages"
+  },
+  {
+    "question_id": "369d7bc5351409910c7a5e05c0cbb5abab8e50ec",
+    "kind": "qasper",
+    "paper_ids": [
+      "2004.03090"
+    ],
+    "question": "Do the interviews fall under a specific news category? ",
+    "reference_answers": [
+      "no"
+    ],
+    "evidence": [
+      {
+        "paper_id": "2004.03090",
+        "text": "While models fine-tuned on the training set performed best on each dataset as expected, we observe that 1) models trained on other datasets obtain relatively poor zero-shot performance on Interview; and 2) the model trained on Interview achieved the best out-of-domain performance on DailyDialog and CALLHOME by large margins. This suggests that language models trained on Interview can learn patterns characteristic of natural open-domain dialog in both simple daily conversation and informal long spoken exchanges. We also investigate DialoGPT, a model pre-trained on 147M Reddit threads as a proxy for dialog BIBREF22. Our results show that while Reddit threads can be used to emulate conversation, they may not resemble natural speech; DialoGPT posts by far the worst zero-shot modeling performance across all test datasets ($>$500 perplexity)—inferior to zero-shot GPT2. These experiments confirm that Interview, a dataset of real, complex conversations, is useful for modeling patterns in natural spoken dialog. We show statistics for Interview compared to other dialog datasets in tab:nprstats."
+      }
+    ],
+    "arxiv_id": "2004.03090",
+    "paper_title": "Interview: A Large-Scale Open-Source Corpus of Media Dialog"
+  }
+]

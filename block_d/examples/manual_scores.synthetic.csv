@@ -1,0 +1,5 @@
+question_id,system,correctness,factual_support,citation_accuracy,comparison_accuracy,notes
+demo-qa-01,rag,1,1,1,,Identifies the exact metric
+demo-qa-01,baseline,0.5,0.5,,,Leaves out macro averaging
+demo-comparison-01,rag,1,1,1,1,Attributes both metrics correctly
+demo-comparison-01,baseline,0.5,0.5,,0.5,Only Paper B has the correct metric

@@ -1,0 +1,27 @@
+{
+  "paper_id": "1908.07491",
+  "title": "Controversy in Context",
+  "authors": [
+    "Benjamin Sznajder",
+    "Ariel Gera",
+    "Yonatan Bilu",
+    "Dafna Sheinwald",
+    "Ella Rabinovich",
+    "Ranit Aharonov",
+    "David Konopnicki",
+    "Noam Slonim"
+  ],
+  "research_objective": "The paper investigates whether the controversiality of a Wikipedia concept can be estimated from the sentence-level contexts in which it appears. It aims to provide a simple alternative to approaches that rely on complex Wikipedia metadata and edit-history features.",
+  "methodology": "The authors estimate controversiality using three context-based methods: nearest neighbors over pre-trained GloVe embeddings, a bag-of-words Naive Bayes classifier, and a bidirectional recurrent neural network. They test the methods with random 10-fold and leave-one-category-out validation, and apply models trained on Dataset I to the manually annotated Dataset III.",
+  "datasets": [
+    "Dataset I: 480 concepts, including 240 controversial concepts from Wikipedia’s list of controversial issues and 240 randomly selected non-controversial concepts.",
+    "Dataset II: 1,216 concepts—608 controversial concepts from the May 2017 Wikipedia list of controversial issues and 608 randomly selected non-controversial concepts.",
+    "Dataset III: 3,561 concepts with Wikipedia pages under edit protection, crowd-annotated for controversiality on a 0–10 scale."
+  ],
+  "evaluation_metrics": [
+    "Accuracy",
+    "Pearson correlation"
+  ],
+  "key_results": "In 10-fold validation, the context-based RNN achieved accuracies of 0.865 on Dataset I and 0.841 on Dataset II; the Naive Bayes model reached 0.856 on Dataset II. On Dataset III, Naive Bayes achieved a Pearson correlation of 0.651 and accuracy of 0.893, while the RNN achieved 0.596 correlation and 0.847 accuracy. The authors report that accuracy dropped only marginally in leave-one-category-out evaluation.",
+  "limitations": "The authors note that the methods can learn thematic signals that are not directly related to controversiality—for example, associations with religion—and that this may influence predictions. Accuracy decreases under leave-one-category-out evaluation, although the authors describe the drop as fairly small."
+}

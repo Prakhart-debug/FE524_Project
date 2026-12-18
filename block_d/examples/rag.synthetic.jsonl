@@ -1,0 +1,2 @@
+{"question_id":"demo-qa-01","answer":"Macro F1","citations":[{"paper_id":"synthetic_a","page":2}]}
+{"question_id":"demo-comparison-01","answer":"Paper A reported macro F1. Paper B reported accuracy.","citations":[{"paper_id":"synthetic_a","page":2},{"paper_id":"synthetic_b","page":3}]}

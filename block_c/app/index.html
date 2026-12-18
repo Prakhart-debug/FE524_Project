@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Margin: ask and compare 15 research papers</title>
+<link rel="stylesheet" href="app.css?v=3">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="brand-name">Margin</span>
+    <span class="brand-note" id="corpus-stat">Loading the collection</span>
+  </div>
+  <nav class="views" aria-label="Views">
+    <button type="button" data-view="home" aria-current="page">Overview</button>
+    <button type="button" data-view="ask">Ask</button>
+    <button type="button" data-view="compare">Compare</button>
+    <button type="button" data-view="results">Results</button>
+  </nav>
+</header>
+
+<main class="bench" data-view="home">
+  <section class="view view-home" id="view-home" aria-label="Overview">
+    <div class="hero">
+      <div class="hero-copy">
+        <h1>Ask fifteen papers a question.</h1>
+        <p>An assistant that reads research papers for you: it extracts the key fields, searches the full text,
+          compares papers side by side, and shows the paper and page behind every answer.</p>
+        <div class="hero-actions">
+          <button type="button" class="primary on-dark" data-go="ask">Open the assistant</button>
+          <button type="button" class="ghost" data-go="results">See the results</button>
+        </div>
+        <p class="notice" id="file-notice" hidden>This page is open as a file, so the assistant cannot answer yet.
+          Run <code>python c4_app.py</code> and open http://127.0.0.1:5524 instead.</p>
+      </div>
+      <div class="demo" id="demo" aria-label="Animated example of one question being answered">
+        <p class="demo-q"><span id="demo-q"></span><i class="caret"></i></p>
+        <ol class="calls demo-calls" id="demo-calls"></ol>
+        <div class="demo-a prose" id="demo-a"></div>
+      </div>
+    </div>
+    <dl class="figures" id="figures">
+      <div><dt data-count="15">15</dt><dd>papers from the QASPER dataset</dd></div>
+      <div><dt data-count="132">132</dt><dd>test questions with reference answers</dd></div>
+      <div><dt data-count="911">911</dt><dd>searchable passages</dd></div>
+      <div><dt data-count="0.49" data-decimals="2">0.49</dt><dd>answer F1 with tools, against 0.29 without</dd></div>
+    </dl>
+    <div class="project">
+      <h2>How the project fits together</h2>
+      <p class="lede">Four blocks pass their output down the line. Each block is measured on its own.</p>
+      <div class="flow" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="stages" id="stages">
+        <article class="stage"><span class="letter">A</span><h3>Data and extraction</h3>
+          <p>PDFs are parsed with PyMuPDF, then the model extracts 8 fields per paper as structured output.</p>
+          <div class="stage-data" id="block-a"><div class="wait-line"></div><div class="wait-line"></div></div></article>
+        <article class="stage"><span class="letter">B</span><h3>Chunking and retrieval</h3>
+          <p>Page text is cut into chunks, embedded and searched. Retrieval is scored with Precision@k and Recall@k.</p>
+          <div class="stage-data" id="block-b"><div class="wait-line"></div></div></article>
+        <article class="stage"><span class="letter">C</span><h3>Comparison and function calling</h3>
+          <p>The model chooses between 4 tools to answer and compare, and is tested against a baseline with no retrieval.</p>
+          <div class="stage-data"><button type="button" class="quiet" data-go="ask">Ask a question</button>
+            <button type="button" class="quiet" data-go="compare">Compare papers</button></div></article>
+        <article class="stage"><span class="letter">D</span><h3>Evaluation</h3>
+          <p>A question subset and cross-paper comparison questions with verified answers, scored for both systems.</p>
+          <div class="stage-data" id="block-d"><div class="wait-line"></div></div></article>
+      </div>
+    </div>
+  </section>
+
+  <aside class="library" aria-label="Papers">
+    <label class="field">
+      <span>Find a paper</span>
+      <input id="paper-filter" type="search" placeholder="Title, author or dataset" autocomplete="off">
+    </label>
+    <ul id="paper-list" class="paper-list" aria-live="polite">
+      <li class="skeleton"></li><li class="skeleton"></li><li class="skeleton"></li>
+      <li class="skeleton"></li><li class="skeleton"></li><li class="skeleton"></li>
+    </ul>
+    <div class="library-foot">
+      <span id="selected-count">No papers selected</span>
+      <button type="button" class="quiet" id="clear-selected" hidden>Clear selection</button>
+    </div>
+  </aside>
+
+  <section class="view view-ask" id="view-ask" aria-label="Ask" hidden>
+    <div class="thread" id="thread">
+      <div class="empty" id="empty">
+        <h1>Ask fifteen papers a question.</h1>
+        <p>The assistant decides which tool to call: list the papers, read one paper's extracted fields,
+          build a comparison table, or search the full text. Every claim comes back with the paper and page it came from.</p>
+        <ul class="starters" id="starters">
+          <li><button type="button">Which papers work on offensive language, hate speech or harassment?</button></li>
+          <li><button type="button">Compare the datasets and evaluation metrics of 1902.09666, 1909.13104 and 1910.12574.</button></li>
+          <li><button type="button">How does the FacTweet paper represent a Twitter account before classifying it?</button></li>
+          <li><button type="button">Which papers introduce a new dataset, and how large is each one?</button></li>
+        </ul>
+      </div>
+    </div>
+    <form class="composer" id="composer">
+      <div class="scope" id="scope" hidden></div>
+      <textarea id="question" rows="2" placeholder="Ask about one paper, or across several" aria-label="Your question"></textarea>
+      <div class="composer-row">
+        <label class="check">
+          <input type="checkbox" id="with-baseline">
+          <span>Also answer without tools, to compare</span>
+        </label>
+        <button type="submit" class="primary" id="ask-button">Ask</button>
+      </div>
+    </form>
+  </section>
+
+  <aside class="side" id="side" aria-label="Details">
+    <div class="side-tabs" role="tablist">
+      <button type="button" role="tab" data-side="trace" aria-selected="true">Tool calls</button>
+      <button type="button" role="tab" data-side="source" aria-selected="false">Source</button>
+      <button type="button" role="tab" data-side="paper" aria-selected="false">Paper</button>
+    </div>
+    <div class="side-body" id="side-trace">
+      <p class="hint">When you ask a question, each function the model calls appears here, with its arguments and what came back.</p>
+    </div>
+    <div class="side-body" id="side-source" hidden>
+      <p class="hint">Select a highlighted citation in an answer to read the passage and open the PDF at that page.</p>
+    </div>
+    <div class="side-body" id="side-paper" hidden>
+      <p class="hint">Select a paper title in the list to see its extracted fields.</p>
+    </div>
+  </aside>
+
+  <section class="view view-compare" id="view-compare" aria-label="Compare" hidden>
+    <div class="view-head">
+      <h1>Compare papers side by side</h1>
+      <p>Tick two or more papers in the list, then choose the fields. The table is built from the extracted fields, with no model call.</p>
+    </div>
+    <div class="field-picks" id="field-picks"></div>
+    <div class="table-wrap" id="compare-table"></div>
+    <div class="actions">
+      <button type="button" class="primary" id="explain-compare" disabled>Ask the assistant to explain the differences</button>
+      <button type="button" id="export-compare" disabled>Download as CSV</button>
+    </div>
+  </section>
+
+  <section class="view view-results" id="view-results" aria-label="Results" hidden>
+    <div class="view-head">
+      <h1>With tools against without retrieval</h1>
+      <p>Each QASPER question for these papers was answered twice: by the model alone, and by the assistant with its tools.
+        Scores are token F1 against the QASPER reference answers, from 0 to 1.</p>
+    </div>
+    <div id="results-chart"></div>
+    <div class="filters">
+      <label class="field"><span>Find a question</span>
+        <input id="results-filter" type="search" placeholder="Words in the question, or a paper id" autocomplete="off"></label>
+      <label class="field"><span>Answer type</span>
+        <select id="results-type">
+          <option value="">All types</option>
+          <option value="extractive">Extractive</option>
+          <option value="free_form">Free form</option>
+          <option value="yes_no">Yes or no</option>
+          <option value="unanswerable">Unanswerable</option>
+        </select></label>
+    </div>
+    <div class="table-wrap" id="results-table"></div>
+    <div class="pager" id="results-pager"></div>
+  </section>
+</main>
+<script src="app.js?v=3" defer></script>
+</body>
+</html>

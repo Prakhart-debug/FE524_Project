@@ -1,0 +1,21 @@
+{
+  "paper_id": "1603.01514",
+  "title": "A Bayesian Model of Multilingual Unsupervised Semantic Role Induction",
+  "authors": [
+    "Nikhil Garg",
+    "James Henderson"
+  ],
+  "research_objective": "The paper investigates whether parallel corpora and cross-lingual role correspondences can improve unsupervised semantic role induction, particularly when resources in the target language are limited.",
+  "methodology": "The authors extend a Bayesian monolingual semantic role induction model with cross-lingual latent variables (CLVs) that connect roles for aligned arguments across languages. They use collapsed Gibbs sampling to infer roles and CLVs, and compare monolingual, multilingual, and partially supervised training settings.",
+  "datasets": [
+    "CoNLL 2009 (English and German sections)",
+    "Europarl (English–German parallel corpus)"
+  ],
+  "evaluation_metrics": [
+    "Purity (PU)",
+    "Collocation (CO)",
+    "F1"
+  ],
+  "key_results": "Adding Europarl monolingual data improved German F1 from 82.24 to 82.70, while English remained at 79.56. Adding cross-lingual alignments produced small, non-significant gains: F1 rose from 79.56 to 79.59 for English and from 82.70 to 82.79 for German; the authors also report that limited labeled data can outperform gains from much more unlabeled or parallel data.",
+  "limitations": "The authors note that their role-alignment assumptions result in only a small proportion of arguments being aligned—8% for English and 17% for German—which may limit the benefit of parallel data. They identify more inclusive role-alignment models as future work."
+}

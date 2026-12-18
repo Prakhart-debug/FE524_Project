@@ -1,0 +1,27 @@
+{
+  "paper_id": "1901.05389",
+  "title": "Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter",
+  "authors": [
+    "Jacob Levy Abitbol",
+    "Márton Karsai",
+    "Eric Fleury"
+  ],
+  "research_objective": "The paper investigates how to infer the socioeconomic status (SES) of French Twitter users from online data, especially their linguistic and semantic features. It compares alternative ways to obtain SES labels using census, occupation, and home-environment information.",
+  "methodology": "The authors create three labeled user datasets using French census income assigned to inferred home locations, LinkedIn occupations matched to salary data, and expert SES annotations of home-area imagery. They extract Twitter profile, behavioral, lexical, and topic features and train binary SES classifiers, comparing XGBoost with AdaBoost and Random Forest.",
+  "datasets": [
+    "French Twitter corpus (90,369,215 tweets from 1.3 million users, collected August 2014–July 2015)",
+    "INSEE French census income data at IRIS census-block level",
+    "LinkedIn professional profiles matched with INSEE occupational salary data",
+    "Expert-annotated satellite and Google Street View images of home locations",
+    "UC Merced Land Use Dataset"
+  ],
+  "evaluation_metrics": [
+    "Area under the ROC curve (AUC)",
+    "Precision",
+    "Recall",
+    "F1-score",
+    "Accuracy"
+  ],
+  "key_results": "XGBoost achieved the strongest SES classification results, with AUCs of 0.70 for the census dataset, 0.798 (about 0.80) for the LinkedIn occupation dataset, and 0.605 (about 0.61) for the expert-annotated dataset. Topic patterns also differed by SES: politics, technology, and culture topics were associated with higher income, while slang, insults, and informal abbreviations were associated with lower income.",
+  "limitations": "The authors note uncertainty in inferred home locations and incomplete census coverage, including underrepresentation of rural areas. LinkedIn users and users who disclose their profiles may not represent the wider population, while expert image annotations are subjective and biased; the authors also identify noise in location estimates and low annotator agreement."
+}

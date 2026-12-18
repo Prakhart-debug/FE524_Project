@@ -1,0 +1,20 @@
+{
+  "paper_id": "1911.07555",
+  "title": "Short Text Language Identification for Under Resourced Languages",
+  "authors": [
+    "Bernardt Duvenhage"
+  ],
+  "research_objective": "The paper addresses language identification for short text, particularly for under-resourced South African languages that are similar to one another. It evaluates an approach on the 11 official South African languages and compares it with other language-identification methods.",
+  "methodology": "The proposed system combines a multinomial naive Bayes classifier using character n-grams and word unigram/bigram features with a hierarchical lexicon-based classifier. The lexicon predicts specific languages within the Nguni and Sotho groups, with its prediction used when confidence is high.",
+  "datasets": [
+    "NCHLT",
+    "DSL 2015",
+    "DSL 2017"
+  ],
+  "evaluation_metrics": [
+    "Classification accuracy",
+    "Requests per second"
+  ],
+  "key_results": "The stacked naive Bayes plus lexicon model achieved 96.12% accuracy on NCHLT, 99.34% on DSL 2015, and 98.70% on DSL 2017. Its reported throughput on NCHLT was 7.4 requests per second; the authors note that performance depends on lexicon support.",
+  "limitations": "The authors state that the approach’s accuracy depends on the support available in the lexicon, and that without a good lexicon a non-stacked naive Bayes classifier may perform better. The lexicon was built using vocabulary from both the training and test sets."
+}

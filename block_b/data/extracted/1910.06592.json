@@ -1,0 +1,20 @@
+{
+  "paper_id": "1910.06592",
+  "title": "FacTweet: Profiling Fake News Twitter Accounts",
+  "authors": [
+    "Bilal Ghanem",
+    "Simone Paolo Ponzetto",
+    "Paolo Rosso"
+  ],
+  "research_objective": "The paper aims to distinguish factual from non-factual Twitter news accounts, including accounts that mix real and misleading news. It investigates whether analyzing tweets in sequential chunks can improve account-level factuality detection.",
+  "methodology": "The authors split each account’s chronologically ordered timeline into tweet chunks and represent tweets using emotion, sentiment, morality, stylistic, and word-embedding features. An LSTM with an attention layer models the tweet sequence within chunks, and account predictions are obtained by majority vote across chunk predictions.",
+  "datasets": [
+    "Twitter account dataset collected for this study, based on previously annotated non-factual accounts and a list of trustworthy factual accounts"
+  ],
+  "evaluation_metrics": [
+    "Accuracy",
+    "Macro-F1"
+  ],
+  "key_results": "FacTweet achieved 0.74 accuracy and 0.565 macro-F1, the highest macro-F1 among the reported approaches. It slightly outperformed the chunk-level logistic-regression baseline (0.737 accuracy, 0.559 macro-F1); the ablation results indicated that word embeddings, style, and morality contributed most to performance.",
+  "limitations": "The authors do not explicitly state limitations. They identify finer-grained analysis of how features evolve across timelines, incorporating explicit temporal information, and extending the approach to multilingual settings as future work."
+}

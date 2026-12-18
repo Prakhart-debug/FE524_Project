@@ -1,0 +1,22 @@
+{
+  "paper_id": "1910.12574",
+  "title": "A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media",
+  "authors": [
+    "Marzieh Mozafari",
+    "Reza Farahbakhsh",
+    "Noël Crespi"
+  ],
+  "research_objective": "The paper investigates whether transfer learning from pre-trained BERT can improve hate speech detection, particularly when labeled data are limited. It also examines how different BERT layers and fine-tuning strategies affect classification performance and whether the model can reveal biases in the datasets.",
+  "methodology": "The authors fine-tune BERTbase on labeled tweets using four strategies: a linear classifier on the [CLS] representation, nonlinear layers, a Bi-LSTM over the final encoder outputs, and a CNN using outputs from all encoder layers. They evaluate the approaches on two Twitter datasets after preprocessing and use stratified train, validation, and test splits.",
+  "datasets": [
+    "Waseem dataset (merged Waseem and Hovy and Waseem datasets)",
+    "Davidson et al. dataset"
+  ],
+  "evaluation_metrics": [
+    "Precision",
+    "Recall",
+    "Weighted-average F1-score"
+  ],
+  "key_results": "The BERTbase + CNN strategy performed best among the proposed approaches, achieving 88% F1 on the Waseem dataset (89% precision, 87% recall) and 92% F1 on the Davidson dataset (92% precision, 92% recall). The authors report that these results exceed the cited baselines and that the model’s errors also reveal possible dataset collection and annotation biases.",
+  "limitations": "The authors note that the model struggles with implicit abuse and with context-dependent distinctions among hateful, offensive, and harmless content. They also report substantial dataset-related biases and misclassifications, including hate content classified as offensive in the Davidson dataset."
+}

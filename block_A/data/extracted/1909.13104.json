@@ -1,0 +1,20 @@
+{
+  "paper_id": "1909.13104",
+  "title": "Attention-based method for categorizing different types of online harassment language",
+  "authors": [
+    "Christos Karatsalos",
+    "Yannis Panagiotakis"
+  ],
+  "research_objective": "The paper aims to automatically classify tweets as harassment or non-harassment and, for harassment tweets, identify the type of harassment. It focuses on distinguishing categories such as indirect, sexual, and physical harassment.",
+  "methodology": "The authors use a GRU-based recurrent neural network with a classification-specific attention mechanism, comparing single-attention and multi-attention variants, with and without a projection layer. They address class imbalance by back-translating training tweets in the indirect and physical harassment categories from English to German, French, and Greek and back to English.",
+  "datasets": [
+    "Twitter dataset from the First Workshop on Categorizing Different Types of Online Harassment Languages in Social Media (train, validation, and test sets)"
+  ],
+  "evaluation_metrics": [
+    "F1 score",
+    "Macro-F1",
+    "AUC (used for early stopping)"
+  ],
+  "key_results": "The MultiProjectedAttentionRNN achieved the highest macro-F1, 0.470809. Its F1 scores were 0.714094 for sexual harassment, 0.355600 for indirect harassment, 0.126848 for physical harassment, and 0.686694 for harassment detection.",
+  "limitations": "The authors state that the dataset is imbalanced, with few indirect and physical harassment examples in the training set and different class distributions in the validation and test sets, which significantly impacts results."
+}

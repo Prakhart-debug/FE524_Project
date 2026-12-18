@@ -1,0 +1,30 @@
+{"question_id": "0fc2b5bc2ead08a6fe0280fb3a47477c6df1587c", "answer": "Yes.", "citations": []}
+{"question_id": "079e654c97508c521c07ab4d24cdaaede5602c61", "answer": "The paper’s authors manually labelled the tweets.", "citations": []}
+{"question_id": "4e63454275380787ebd0e38aa885977332ab33af", "answer": "ROUGE-1, ROUGE-2, and ROUGE-L.", "citations": []}
+{"question_id": "64f7337970e8d1989b2e1f7106d86f73c4a3d0af", "answer": "N-gram language models.", "citations": []}
+{"question_id": "4130651509403becc468bdbe973e63d3716beade", "answer": "Convolutional and recurrent neural network models, including LSTMs.", "citations": []}
+{"question_id": "08c0d4db14773cbed8a63e69381a2265e85f8765", "answer": "LinkedIn.", "citations": []}
+{"question_id": "1b72aa2ec3ce02131e60626639f0cf2056ec23ca", "answer": "Task A: 14,100 tweets; Task B: 4,400; Task C: 3,876.", "citations": []}
+{"question_id": "1462eb312944926469e7cee067dfc7f1267a2a8c", "answer": "The dataset has four entity types.", "citations": []}
+{"question_id": "2ee4ecf98ef7d02c9e4d103968098fe35f067bbb", "answer": "Existing datasets include Wikipedia controversy/edit-war data and Reddit discussion data.", "citations": []}
+{"question_id": "1e775cf30784e6b1c2b573294a82e145a3f959bb", "answer": "English.", "citations": []}
+{"question_id": "1062a0506c3691a93bb914171c2701d2ae9621cb", "answer": "User-profile, tweet-content, tweeting-behavior, and social-network features.", "citations": []}
+{"question_id": "41b2355766a4260f41b477419d44c3fd37f3547d", "answer": "The paper identifies racial and gender biases in existing hate-speech datasets.", "citations": []}
+{"question_id": "29794bda61665a1fbe736111e107fd181eacba1b", "answer": "Their data comes from PolitiFact.com.", "citations": []}
+{"question_id": "012b8a89aea27485797373adbcda32f16f9d7b54", "answer": "Previous work mainly uses character n-gram models trained on labeled text.", "citations": []}
+{"question_id": "25e6ba07285155266c3154d3e2ca1ae05c2f7f2d", "answer": "They compared Seq2Seq, Transformer, and GPT-2 baselines.", "citations": []}
+{"question_id": "111afb77cfbf4c98e0458606378fa63a0e965e36", "answer": "Yes.", "citations": []}
+{"question_id": "415014a5bcd83df52c9307ad16fab1f03d80f705", "answer": "Syntactic features include POS tags and dependency patterns; semantic features include sentiment and other lexical-semantic cues.", "citations": []}
+{"question_id": "86d1c990c1639490c239c3dbf5492ecc44ab6652", "answer": "Three experts.", "citations": []}
+{"question_id": "833d3ae7613500f2867ed8b33d233d71781014e7", "answer": "Adversarial GAN-based dialogue generation and reinforcement-learning approaches such as policy-gradient methods are used.", "citations": []}
+{"question_id": "6b302280522c350c4d1527d8c6ebc5b470f9314c", "answer": "Severity is assigned by human raters as an ordinal risk level and quantified using weighted F1.", "citations": []}
+{"question_id": "2cb20bae085b67e357ab1e18ebafeac4bbde5b4a", "answer": "A supervised machine-learning model combining location, occupation, and semantic features.", "citations": []}
+{"question_id": "290ee79b5e3872e0496a6a0fc9b103ab7d8f6c30", "answer": "Offensive language detection, offense type classification, and target identification.", "citations": []}
+{"question_id": "567dc9bad8428ea9a2658c88203a0ed0f8da0dc3", "answer": "BiLSTM-CRF.", "citations": []}
+{"question_id": "376e8ed6e039e07c892c77b7525778178d56acb7", "answer": "Yes.", "citations": []}
+{"question_id": "203337c15bd1ee05763c748391d295a1f6415b9b", "answer": "The bidirectional LSTM with attention provides the best results.", "citations": []}
+{"question_id": "2317ca8d475b01f6632537b95895608dc40c4415", "answer": "A chunk is a block of up to 200 consecutive posts from a single account.", "citations": []}
+{"question_id": "81a35b9572c9d574a30cc2164f47750716157fc8", "answer": "They compare BERT with traditional machine-learning classifiers and neural models, including CNN- and LSTM-based approaches.", "citations": []}
+{"question_id": "4ed58d828cd6bb9beca1471a9fa9f5e77488b1d1", "answer": "They experimented with CNN, LSTM, and BERT-based architectures.", "citations": []}
+{"question_id": "0ab3df10f0b7203e859e9b62ffa7d6d79ffbbe50", "answer": "Accuracy.", "citations": []}
+{"question_id": "369d7bc5351409910c7a5e05c0cbb5abab8e50ec", "answer": "No.", "citations": []}

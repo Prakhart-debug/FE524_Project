@@ -1,0 +1,19 @@
+{
+  "paper_id": "1605.05156",
+  "title": "Tweet Acts: A Speech Act Classifier for Twitter",
+  "authors": [
+    "Soroush Vosoughi",
+    "Deb Roy"
+  ],
+  "research_objective": "The paper aims to recognize the intended communicative acts of tweets, addressing the difficulty of applying conventional speech-act classification methods to noisy Twitter language. It treats recognition as a multi-class classification problem and investigates classifiers at Twitter-wide, topic-type, and topic-specific granularities.",
+  "methodology": "The authors created a six-category Twitter speech-act taxonomy and manually annotated tweets, using majority agreement among three annotators as labels. They trained standard classifiers on 3,313 binary semantic and syntactic features and evaluated them with 20-fold cross-validation; logistic regression was selected for the reported granularity comparisons.",
+  "datasets": [
+    "Manually annotated Twitter dataset of 7,563 tweets collected across six topics"
+  ],
+  "evaluation_metrics": [
+    "F1 score",
+    "Weighted average F1 score"
+  ],
+  "key_results": "Logistic regression achieved a weighted average F1 score of 0.70 for the Twitter-wide classifier. Average F1 was 0.74 for topic-specific classifiers and 0.71 for type-specific classifiers.",
+  "limitations": "not stated"
+}

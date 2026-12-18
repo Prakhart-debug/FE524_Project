@@ -1,0 +1,26 @@
+{
+  "paper_id": "1911.01214",
+  "title": "A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking",
+  "authors": [
+    "Andreas Hanselowski",
+    "Christian Stab",
+    "Claudia Schulz",
+    "Zile Li",
+    "Iryna Gurevych"
+  ],
+  "research_objective": "The paper addresses the lack of a substantially sized, high-quality, multi-domain corpus with annotations for the core tasks in automated fact-checking. It introduces a corpus intended to support document retrieval, evidence extraction, stance detection, and claim validation.",
+  "methodology": "The authors constructed a corpus from Snopes claims, verdicts, evidence text snippets, and linked original documents, then used crowd workers to annotate evidence stance and extract fine-grained evidence sentences. They evaluated existing feature-based and neural models on stance detection, evidence extraction, and claim validation.",
+  "datasets": [
+    "Snopes-based corpus"
+  ],
+  "evaluation_metrics": [
+    "Cohen’s Kappa",
+    "Macro precision",
+    "Macro recall",
+    "Macro F1",
+    "Precision@5",
+    "Recall@5"
+  ],
+  "key_results": "The corpus contains 6,422 claims, 16,509 evidence text snippets, 8,291 fine-grained evidence sets, and 14,296 original documents. AtheneMLP achieved the best stance-detection macro F1 (0.596); BiLSTM achieved the best evidence-extraction Recall@5 (0.637), while Tf-Idf achieved the best Precision@5 (0.627); BertEmb was reported as the best claim-validation model, with macro F1 of 0.485.",
+  "limitations": "The experiments do not cover document retrieval or identifying evidence text snippets in original documents, and evaluate the tasks independently rather than as an end-to-end pipeline. The corpus contains only English fact-checking instances, and the authors note that its heterogeneous data and evidence from unreliable sources make claim validation challenging."
+}

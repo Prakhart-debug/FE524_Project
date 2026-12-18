@@ -1,0 +1,13 @@
+rule,chunker,k,precision,recall
+words,fixed,1,0.363,0.247
+words,fixed,3,0.333,0.479
+words,fixed,5,0.306,0.617
+words,section,1,0.355,0.227
+words,section,3,0.29,0.443
+words,section,5,0.281,0.621
+bigrams,fixed,1,0.218,0.134
+bigrams,fixed,3,0.188,0.3
+bigrams,fixed,5,0.171,0.421
+bigrams,section,1,0.226,0.118
+bigrams,section,3,0.156,0.238
+bigrams,section,5,0.156,0.408

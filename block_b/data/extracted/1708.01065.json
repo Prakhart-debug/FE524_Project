@@ -1,0 +1,21 @@
+{
+  "paper_id": "1708.01065",
+  "title": "Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset",
+  "authors": [
+    "Piji Li",
+    "Lidong Bing",
+    "Wai Lam"
+  ],
+  "research_objective": "The paper addresses reader-aware multi-document summarization (RA-MDS), which aims to generate summaries by jointly considering news documents and reader comments. It also introduces a dataset for evaluating this task.",
+  "methodology": "The authors extend a variational auto-encoder-based summarization framework, RAVAESum, to jointly model news sentences and reader comments, using estimated comment weights to reduce the effect of noisy comments. They use joint reconstruction to estimate sentence salience and a phrase-based integer linear programming method to construct summaries.",
+  "datasets": [
+    "The new RA-MDS dataset (45 topics)"
+  ],
+  "evaluation_metrics": [
+    "ROUGE-1",
+    "ROUGE-2",
+    "ROUGE-SU4"
+  ],
+  "key_results": "RAVAESum achieved ROUGE-1/ROUGE-2/ROUGE-SU4 scores of 0.443/0.171/0.196, outperforming RA-Sparse (0.442/0.157/0.188) and the other comparison methods; the improvement over RA-Sparse was reported as significant (p < 0.05). Including comments also significantly outperformed the no-comment variant, which scored 0.437/0.162/0.189.",
+  "limitations": "not stated"
+}

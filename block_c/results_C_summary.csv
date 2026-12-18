@@ -1,0 +1,6 @@
+answer_type,n_questions,baseline_mean_f1,assistant_mean_f1,assistant_cites_right_paper
+all,132,0.289,0.488,0.947
+extractive,76,0.241,0.51,1.0
+free_form,31,0.221,0.342,1.0
+yes_no,16,0.625,0.53,0.812
+unanswerable,9,0.328,0.741,0.556

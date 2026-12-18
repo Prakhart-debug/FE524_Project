@@ -1,0 +1,11 @@
+system,kind,metric,mean,n_scored,n_questions,n_answered
+rag,qasper,exact_match,0.1,30,30,30
+rag,qasper,token_f1,0.4406,30,30,30
+rag,qasper,correctness,,0,30,30
+rag,qasper,factual_support,,0,30,30
+rag,qasper,citation_accuracy,,0,30,30
+baseline,qasper,exact_match,0.1667,30,30,30
+baseline,qasper,token_f1,0.3395,30,30,30
+baseline,qasper,correctness,,0,30,30
+baseline,qasper,factual_support,,0,30,30
+baseline,qasper,citation_accuracy,,0,30,30

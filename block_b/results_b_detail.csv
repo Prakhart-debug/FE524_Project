@@ -1,0 +1,1489 @@
+paper_id,question,chunker,rule,k,precision,recall
+1902.09666,What models are used in the experiment?,fixed,words,1,0.0,0.0
+1902.09666,What models are used in the experiment?,fixed,words,3,0.0,0.0
+1902.09666,What models are used in the experiment?,fixed,words,5,0.0,0.0
+1902.09666,What models are used in the experiment?,fixed,bigrams,1,0.0,0.0
+1902.09666,What models are used in the experiment?,fixed,bigrams,3,0.0,0.0
+1902.09666,What models are used in the experiment?,fixed,bigrams,5,0.0,0.0
+1902.09666,What models are used in the experiment?,section,words,1,1.0,1.0
+1902.09666,What models are used in the experiment?,section,words,3,0.3333333333333333,1.0
+1902.09666,What models are used in the experiment?,section,words,5,0.2,1.0
+1902.09666,What models are used in the experiment?,section,bigrams,1,0.0,0.0
+1902.09666,What models are used in the experiment?,section,bigrams,3,0.0,0.0
+1902.09666,What models are used in the experiment?,section,bigrams,5,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,fixed,words,1,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,fixed,words,3,0.3333333333333333,1.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,fixed,words,5,0.2,1.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,fixed,bigrams,1,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,fixed,bigrams,3,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,fixed,bigrams,5,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,section,words,1,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,section,words,3,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,section,words,5,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,section,bigrams,1,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,section,bigrams,3,0.0,0.0
+1902.09666,What are the differences between this dataset and pre-existing ones?,section,bigrams,5,0.0,0.0
+1902.09666,In what language are the tweets?,fixed,words,1,1.0,1.0
+1902.09666,In what language are the tweets?,fixed,words,3,0.3333333333333333,1.0
+1902.09666,In what language are the tweets?,fixed,words,5,0.2,1.0
+1902.09666,In what language are the tweets?,fixed,bigrams,1,1.0,1.0
+1902.09666,In what language are the tweets?,fixed,bigrams,3,0.3333333333333333,1.0
+1902.09666,In what language are the tweets?,fixed,bigrams,5,0.2,1.0
+1902.09666,In what language are the tweets?,section,words,1,1.0,1.0
+1902.09666,In what language are the tweets?,section,words,3,0.6666666666666666,1.0
+1902.09666,In what language are the tweets?,section,words,5,0.4,1.0
+1902.09666,In what language are the tweets?,section,bigrams,1,0.0,0.0
+1902.09666,In what language are the tweets?,section,bigrams,3,0.3333333333333333,1.0
+1902.09666,In what language are the tweets?,section,bigrams,5,0.2,1.0
+1902.09666,What is the size of the new dataset?,fixed,words,1,0.0,0.0
+1902.09666,What is the size of the new dataset?,fixed,words,3,0.0,0.0
+1902.09666,What is the size of the new dataset?,fixed,words,5,0.0,0.0
+1902.09666,What is the size of the new dataset?,fixed,bigrams,1,0.0,0.0
+1902.09666,What is the size of the new dataset?,fixed,bigrams,3,0.0,0.0
+1902.09666,What is the size of the new dataset?,fixed,bigrams,5,0.0,0.0
+1902.09666,What is the size of the new dataset?,section,words,1,0.0,0.0
+1902.09666,What is the size of the new dataset?,section,words,3,0.0,0.0
+1902.09666,What is the size of the new dataset?,section,words,5,0.0,0.0
+1902.09666,What is the size of the new dataset?,section,bigrams,1,0.0,0.0
+1902.09666,What is the size of the new dataset?,section,bigrams,3,0.0,0.0
+1902.09666,What is the size of the new dataset?,section,bigrams,5,0.0,0.0
+1902.09666,What kinds of offensive content are explored?,fixed,words,1,0.0,0.0
+1902.09666,What kinds of offensive content are explored?,fixed,words,3,0.6666666666666666,0.2222222222222222
+1902.09666,What kinds of offensive content are explored?,fixed,words,5,0.8,0.4444444444444444
+1902.09666,What kinds of offensive content are explored?,fixed,bigrams,1,0.0,0.0
+1902.09666,What kinds of offensive content are explored?,fixed,bigrams,3,0.0,0.0
+1902.09666,What kinds of offensive content are explored?,fixed,bigrams,5,0.2,0.1111111111111111
+1902.09666,What kinds of offensive content are explored?,section,words,1,1.0,0.2222222222222222
+1902.09666,What kinds of offensive content are explored?,section,words,3,1.0,0.7777777777777778
+1902.09666,What kinds of offensive content are explored?,section,words,5,0.8,0.7777777777777778
+1902.09666,What kinds of offensive content are explored?,section,bigrams,1,0.0,0.0
+1902.09666,What kinds of offensive content are explored?,section,bigrams,3,0.3333333333333333,0.3333333333333333
+1902.09666,What kinds of offensive content are explored?,section,bigrams,5,0.2,0.3333333333333333
+1902.09666,What is the best performing model?,fixed,words,1,0.0,0.0
+1902.09666,What is the best performing model?,fixed,words,3,0.6666666666666666,1.0
+1902.09666,What is the best performing model?,fixed,words,5,0.4,1.0
+1902.09666,What is the best performing model?,fixed,bigrams,1,0.0,0.0
+1902.09666,What is the best performing model?,fixed,bigrams,3,0.0,0.0
+1902.09666,What is the best performing model?,fixed,bigrams,5,0.0,0.0
+1902.09666,What is the best performing model?,section,words,1,0.0,0.0
+1902.09666,What is the best performing model?,section,words,3,0.6666666666666666,1.0
+1902.09666,What is the best performing model?,section,words,5,0.6,1.0
+1902.09666,What is the best performing model?,section,bigrams,1,0.0,0.0
+1902.09666,What is the best performing model?,section,bigrams,3,0.0,0.0
+1902.09666,What is the best performing model?,section,bigrams,5,0.2,0.5
+1902.09666,How many annotators participated?,fixed,words,1,0.0,0.0
+1902.09666,How many annotators participated?,fixed,words,3,0.0,0.0
+1902.09666,How many annotators participated?,fixed,words,5,0.0,0.0
+1902.09666,How many annotators participated?,fixed,bigrams,1,0.0,0.0
+1902.09666,How many annotators participated?,fixed,bigrams,3,0.0,0.0
+1902.09666,How many annotators participated?,fixed,bigrams,5,0.0,0.0
+1902.09666,How many annotators participated?,section,words,1,0.0,0.0
+1902.09666,How many annotators participated?,section,words,3,0.0,0.0
+1902.09666,How many annotators participated?,section,words,5,0.0,0.0
+1902.09666,How many annotators participated?,section,bigrams,1,0.0,0.0
+1902.09666,How many annotators participated?,section,bigrams,3,0.0,0.0
+1902.09666,How many annotators participated?,section,bigrams,5,0.0,0.0
+1902.09666,What is the definition of offensive language?,fixed,words,1,0.0,0.0
+1902.09666,What is the definition of offensive language?,fixed,words,3,0.3333333333333333,1.0
+1902.09666,What is the definition of offensive language?,fixed,words,5,0.2,1.0
+1902.09666,What is the definition of offensive language?,fixed,bigrams,1,0.0,0.0
+1902.09666,What is the definition of offensive language?,fixed,bigrams,3,0.0,0.0
+1902.09666,What is the definition of offensive language?,fixed,bigrams,5,0.0,0.0
+1902.09666,What is the definition of offensive language?,section,words,1,1.0,1.0
+1902.09666,What is the definition of offensive language?,section,words,3,0.3333333333333333,1.0
+1902.09666,What is the definition of offensive language?,section,words,5,0.2,1.0
+1902.09666,What is the definition of offensive language?,section,bigrams,1,0.0,0.0
+1902.09666,What is the definition of offensive language?,section,bigrams,3,0.0,0.0
+1902.09666,What is the definition of offensive language?,section,bigrams,5,0.0,0.0
+1902.09666,What are the three layers of the annotation scheme?,fixed,words,1,1.0,0.2857142857142857
+1902.09666,What are the three layers of the annotation scheme?,fixed,words,3,1.0,1.0
+1902.09666,What are the three layers of the annotation scheme?,fixed,words,5,1.0,1.0
+1902.09666,What are the three layers of the annotation scheme?,fixed,bigrams,1,0.0,0.0
+1902.09666,What are the three layers of the annotation scheme?,fixed,bigrams,3,0.3333333333333333,0.42857142857142855
+1902.09666,What are the three layers of the annotation scheme?,fixed,bigrams,5,0.4,0.5714285714285714
+1902.09666,What are the three layers of the annotation scheme?,section,words,1,1.0,1.0
+1902.09666,What are the three layers of the annotation scheme?,section,words,3,1.0,1.0
+1902.09666,What are the three layers of the annotation scheme?,section,words,5,1.0,1.0
+1902.09666,What are the three layers of the annotation scheme?,section,bigrams,1,1.0,0.42857142857142855
+1902.09666,What are the three layers of the annotation scheme?,section,bigrams,3,0.6666666666666666,0.7142857142857143
+1902.09666,What are the three layers of the annotation scheme?,section,bigrams,5,0.4,0.7142857142857143
+1902.09666,How long is the dataset for each step of hierarchy?,fixed,words,1,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,fixed,words,3,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,fixed,words,5,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,fixed,bigrams,1,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,fixed,bigrams,3,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,fixed,bigrams,5,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,section,words,1,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,section,words,3,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,section,words,5,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,section,bigrams,1,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,section,bigrams,3,0.0,0.0
+1902.09666,How long is the dataset for each step of hierarchy?,section,bigrams,5,0.0,0.0
+1908.05828,What is the best model?,fixed,words,1,0.0,0.0
+1908.05828,What is the best model?,fixed,words,3,0.3333333333333333,1.0
+1908.05828,What is the best model?,fixed,words,5,0.2,1.0
+1908.05828,What is the best model?,fixed,bigrams,1,0.0,0.0
+1908.05828,What is the best model?,fixed,bigrams,3,0.3333333333333333,1.0
+1908.05828,What is the best model?,fixed,bigrams,5,0.2,1.0
+1908.05828,What is the best model?,section,words,1,0.0,0.0
+1908.05828,What is the best model?,section,words,3,0.6666666666666666,1.0
+1908.05828,What is the best model?,section,words,5,0.4,1.0
+1908.05828,What is the best model?,section,bigrams,1,0.0,0.0
+1908.05828,What is the best model?,section,bigrams,3,0.3333333333333333,1.0
+1908.05828,What is the best model?,section,bigrams,5,0.2,1.0
+1908.05828,How many sentences does the dataset contain?,fixed,words,1,0.0,0.0
+1908.05828,How many sentences does the dataset contain?,fixed,words,3,0.0,0.0
+1908.05828,How many sentences does the dataset contain?,fixed,words,5,0.2,1.0
+1908.05828,How many sentences does the dataset contain?,fixed,bigrams,1,0.0,0.0
+1908.05828,How many sentences does the dataset contain?,fixed,bigrams,3,0.0,0.0
+1908.05828,How many sentences does the dataset contain?,fixed,bigrams,5,0.0,0.0
+1908.05828,How many sentences does the dataset contain?,section,words,1,0.0,0.0
+1908.05828,How many sentences does the dataset contain?,section,words,3,0.3333333333333333,1.0
+1908.05828,How many sentences does the dataset contain?,section,words,5,0.2,1.0
+1908.05828,How many sentences does the dataset contain?,section,bigrams,1,0.0,0.0
+1908.05828,How many sentences does the dataset contain?,section,bigrams,3,0.0,0.0
+1908.05828,How many sentences does the dataset contain?,section,bigrams,5,0.0,0.0
+1908.05828,What is the baseline?,fixed,words,1,0.0,0.0
+1908.05828,What is the baseline?,fixed,words,3,0.0,0.0
+1908.05828,What is the baseline?,fixed,words,5,0.0,0.0
+1908.05828,What is the baseline?,fixed,bigrams,1,0.0,0.0
+1908.05828,What is the baseline?,fixed,bigrams,3,0.0,0.0
+1908.05828,What is the baseline?,fixed,bigrams,5,0.0,0.0
+1908.05828,What is the baseline?,section,words,1,0.0,0.0
+1908.05828,What is the baseline?,section,words,3,0.0,0.0
+1908.05828,What is the baseline?,section,words,5,0.0,0.0
+1908.05828,What is the baseline?,section,bigrams,1,0.0,0.0
+1908.05828,What is the baseline?,section,bigrams,3,0.0,0.0
+1908.05828,What is the baseline?,section,bigrams,5,0.0,0.0
+1908.05828,Which machine learning models do they explore?,fixed,words,1,0.0,0.0
+1908.05828,Which machine learning models do they explore?,fixed,words,3,0.3333333333333333,0.5
+1908.05828,Which machine learning models do they explore?,fixed,words,5,0.2,0.5
+1908.05828,Which machine learning models do they explore?,fixed,bigrams,1,0.0,0.0
+1908.05828,Which machine learning models do they explore?,fixed,bigrams,3,0.0,0.0
+1908.05828,Which machine learning models do they explore?,fixed,bigrams,5,0.0,0.0
+1908.05828,Which machine learning models do they explore?,section,words,1,0.0,0.0
+1908.05828,Which machine learning models do they explore?,section,words,3,0.3333333333333333,0.5
+1908.05828,Which machine learning models do they explore?,section,words,5,0.2,0.5
+1908.05828,Which machine learning models do they explore?,section,bigrams,1,0.0,0.0
+1908.05828,Which machine learning models do they explore?,section,bigrams,3,0.0,0.0
+1908.05828,Which machine learning models do they explore?,section,bigrams,5,0.0,0.0
+1908.05828,What is the size of the dataset?,fixed,words,1,1.0,0.5
+1908.05828,What is the size of the dataset?,fixed,words,3,1.0,0.75
+1908.05828,What is the size of the dataset?,fixed,words,5,1.0,0.75
+1908.05828,What is the size of the dataset?,fixed,bigrams,1,0.0,0.0
+1908.05828,What is the size of the dataset?,fixed,bigrams,3,0.3333333333333333,0.25
+1908.05828,What is the size of the dataset?,fixed,bigrams,5,0.4,0.5
+1908.05828,What is the size of the dataset?,section,words,1,1.0,0.5
+1908.05828,What is the size of the dataset?,section,words,3,0.6666666666666666,0.5
+1908.05828,What is the size of the dataset?,section,words,5,0.8,1.0
+1908.05828,What is the size of the dataset?,section,bigrams,1,0.0,0.0
+1908.05828,What is the size of the dataset?,section,bigrams,3,0.0,0.0
+1908.05828,What is the size of the dataset?,section,bigrams,5,0.4,0.5
+1908.05828,What is the source of their dataset?,fixed,words,1,1.0,1.0
+1908.05828,What is the source of their dataset?,fixed,words,3,0.3333333333333333,1.0
+1908.05828,What is the source of their dataset?,fixed,words,5,0.2,1.0
+1908.05828,What is the source of their dataset?,fixed,bigrams,1,1.0,1.0
+1908.05828,What is the source of their dataset?,fixed,bigrams,3,0.3333333333333333,1.0
+1908.05828,What is the source of their dataset?,fixed,bigrams,5,0.2,1.0
+1908.05828,What is the source of their dataset?,section,words,1,0.0,0.0
+1908.05828,What is the source of their dataset?,section,words,3,0.3333333333333333,1.0
+1908.05828,What is the source of their dataset?,section,words,5,0.2,1.0
+1908.05828,What is the source of their dataset?,section,bigrams,1,0.0,0.0
+1908.05828,What is the source of their dataset?,section,bigrams,3,0.3333333333333333,1.0
+1908.05828,What is the source of their dataset?,section,bigrams,5,0.2,1.0
+1908.05828,How many different types of entities exist in the dataset?,fixed,words,1,0.0,0.0
+1908.05828,How many different types of entities exist in the dataset?,fixed,words,3,0.0,0.0
+1908.05828,How many different types of entities exist in the dataset?,fixed,words,5,0.2,0.5
+1908.05828,How many different types of entities exist in the dataset?,fixed,bigrams,1,0.0,0.0
+1908.05828,How many different types of entities exist in the dataset?,fixed,bigrams,3,0.0,0.0
+1908.05828,How many different types of entities exist in the dataset?,fixed,bigrams,5,0.2,0.5
+1908.05828,How many different types of entities exist in the dataset?,section,words,1,0.0,0.0
+1908.05828,How many different types of entities exist in the dataset?,section,words,3,0.3333333333333333,0.5
+1908.05828,How many different types of entities exist in the dataset?,section,words,5,0.2,0.5
+1908.05828,How many different types of entities exist in the dataset?,section,bigrams,1,0.0,0.0
+1908.05828,How many different types of entities exist in the dataset?,section,bigrams,3,0.0,0.0
+1908.05828,How many different types of entities exist in the dataset?,section,bigrams,5,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,fixed,words,1,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,fixed,words,3,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,fixed,words,5,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,fixed,bigrams,1,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,fixed,bigrams,3,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,fixed,bigrams,5,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,section,words,1,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,section,words,3,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,section,words,5,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,section,bigrams,1,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,section,bigrams,3,0.0,0.0
+1908.05828,How big is the new Nepali NER dataset?,section,bigrams,5,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,fixed,words,1,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,fixed,words,3,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,fixed,words,5,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,fixed,bigrams,1,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,fixed,bigrams,3,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,fixed,bigrams,5,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,section,words,1,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,section,words,3,0.3333333333333333,1.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,section,words,5,0.4,1.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,section,bigrams,1,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,section,bigrams,3,0.0,0.0
+1908.05828,What is the performance improvement of the grapheme-level representation model over the character-level model?,section,bigrams,5,0.2,1.0
+1908.05828,Which models are used to solve NER for Nepali?,fixed,words,1,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,fixed,words,3,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,fixed,words,5,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,fixed,bigrams,1,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,fixed,bigrams,3,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,fixed,bigrams,5,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,section,words,1,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,section,words,3,0.3333333333333333,1.0
+1908.05828,Which models are used to solve NER for Nepali?,section,words,5,0.2,1.0
+1908.05828,Which models are used to solve NER for Nepali?,section,bigrams,1,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,section,bigrams,3,0.0,0.0
+1908.05828,Which models are used to solve NER for Nepali?,section,bigrams,5,0.0,0.0
+1910.06592,How did they obtain the dataset?,fixed,words,1,1.0,1.0
+1910.06592,How did they obtain the dataset?,fixed,words,3,0.3333333333333333,1.0
+1910.06592,How did they obtain the dataset?,fixed,words,5,0.2,1.0
+1910.06592,How did they obtain the dataset?,fixed,bigrams,1,1.0,1.0
+1910.06592,How did they obtain the dataset?,fixed,bigrams,3,0.3333333333333333,1.0
+1910.06592,How did they obtain the dataset?,fixed,bigrams,5,0.2,1.0
+1910.06592,How did they obtain the dataset?,section,words,1,1.0,1.0
+1910.06592,How did they obtain the dataset?,section,words,3,0.6666666666666666,1.0
+1910.06592,How did they obtain the dataset?,section,words,5,0.4,1.0
+1910.06592,How did they obtain the dataset?,section,bigrams,1,0.0,0.0
+1910.06592,How did they obtain the dataset?,section,bigrams,3,0.0,0.0
+1910.06592,How did they obtain the dataset?,section,bigrams,5,0.0,0.0
+1910.06592,What activation function do they use in their model?,fixed,words,1,1.0,1.0
+1910.06592,What activation function do they use in their model?,fixed,words,3,0.3333333333333333,1.0
+1910.06592,What activation function do they use in their model?,fixed,words,5,0.2,1.0
+1910.06592,What activation function do they use in their model?,fixed,bigrams,1,1.0,1.0
+1910.06592,What activation function do they use in their model?,fixed,bigrams,3,0.3333333333333333,1.0
+1910.06592,What activation function do they use in their model?,fixed,bigrams,5,0.2,1.0
+1910.06592,What activation function do they use in their model?,section,words,1,0.0,0.0
+1910.06592,What activation function do they use in their model?,section,words,3,0.3333333333333333,1.0
+1910.06592,What activation function do they use in their model?,section,words,5,0.2,1.0
+1910.06592,What activation function do they use in their model?,section,bigrams,1,0.0,0.0
+1910.06592,What activation function do they use in their model?,section,bigrams,3,0.3333333333333333,1.0
+1910.06592,What activation function do they use in their model?,section,bigrams,5,0.2,1.0
+1910.06592,What baselines do they compare to?,fixed,words,1,1.0,0.5
+1910.06592,What baselines do they compare to?,fixed,words,3,1.0,0.625
+1910.06592,What baselines do they compare to?,fixed,words,5,1.0,0.875
+1910.06592,What baselines do they compare to?,fixed,bigrams,1,0.0,0.0
+1910.06592,What baselines do they compare to?,fixed,bigrams,3,0.3333333333333333,0.25
+1910.06592,What baselines do they compare to?,fixed,bigrams,5,0.4,0.625
+1910.06592,What baselines do they compare to?,section,words,1,0.0,0.0
+1910.06592,What baselines do they compare to?,section,words,3,0.6666666666666666,0.75
+1910.06592,What baselines do they compare to?,section,words,5,0.4,0.75
+1910.06592,What baselines do they compare to?,section,bigrams,1,0.0,0.0
+1910.06592,What baselines do they compare to?,section,bigrams,3,0.3333333333333333,0.625
+1910.06592,What baselines do they compare to?,section,bigrams,5,0.2,0.625
+1910.06592,How are chunks defined?,fixed,words,1,1.0,0.6666666666666666
+1910.06592,How are chunks defined?,fixed,words,3,0.6666666666666666,1.0
+1910.06592,How are chunks defined?,fixed,words,5,0.6,1.0
+1910.06592,How are chunks defined?,fixed,bigrams,1,1.0,0.3333333333333333
+1910.06592,How are chunks defined?,fixed,bigrams,3,0.6666666666666666,0.6666666666666666
+1910.06592,How are chunks defined?,fixed,bigrams,5,0.4,0.6666666666666666
+1910.06592,How are chunks defined?,section,words,1,1.0,0.3333333333333333
+1910.06592,How are chunks defined?,section,words,3,0.3333333333333333,0.3333333333333333
+1910.06592,How are chunks defined?,section,words,5,0.4,1.0
+1910.06592,How are chunks defined?,section,bigrams,1,1.0,0.3333333333333333
+1910.06592,How are chunks defined?,section,bigrams,3,0.3333333333333333,0.3333333333333333
+1910.06592,How are chunks defined?,section,bigrams,5,0.4,1.0
+1910.06592,What features are extracted?,fixed,words,1,1.0,0.42857142857142855
+1910.06592,What features are extracted?,fixed,words,3,0.6666666666666666,0.8571428571428571
+1910.06592,What features are extracted?,fixed,words,5,0.6,0.8571428571428571
+1910.06592,What features are extracted?,fixed,bigrams,1,1.0,0.14285714285714285
+1910.06592,What features are extracted?,fixed,bigrams,3,0.6666666666666666,0.5714285714285714
+1910.06592,What features are extracted?,fixed,bigrams,5,0.6,0.8571428571428571
+1910.06592,What features are extracted?,section,words,1,1.0,0.14285714285714285
+1910.06592,What features are extracted?,section,words,3,0.6666666666666666,0.8571428571428571
+1910.06592,What features are extracted?,section,words,5,0.4,0.8571428571428571
+1910.06592,What features are extracted?,section,bigrams,1,1.0,0.14285714285714285
+1910.06592,What features are extracted?,section,bigrams,3,0.6666666666666666,0.8571428571428571
+1910.06592,What features are extracted?,section,bigrams,5,0.4,0.8571428571428571
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,fixed,words,1,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,fixed,words,3,0.3333333333333333,1.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,fixed,words,5,0.2,1.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,fixed,bigrams,1,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,fixed,bigrams,3,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,fixed,bigrams,5,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,section,words,1,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,section,words,3,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,section,words,5,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,section,bigrams,1,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,section,bigrams,3,0.0,0.0
+1910.06592,Was the approach used in this work to detect fake news fully supervised?,section,bigrams,5,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",fixed,words,1,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",fixed,words,3,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",fixed,words,5,0.2,1.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",fixed,bigrams,1,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",fixed,bigrams,3,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",fixed,bigrams,5,0.2,1.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",section,words,1,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",section,words,3,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",section,words,5,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",section,bigrams,1,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",section,bigrams,3,0.0,0.0
+1910.06592,"Based on this paper, what is the more predictive set of features to detect fake news?",section,bigrams,5,0.0,0.0
+1910.06592,How big is the dataset used in this work?,fixed,words,1,1.0,1.0
+1910.06592,How big is the dataset used in this work?,fixed,words,3,0.3333333333333333,1.0
+1910.06592,How big is the dataset used in this work?,fixed,words,5,0.2,1.0
+1910.06592,How big is the dataset used in this work?,fixed,bigrams,1,1.0,1.0
+1910.06592,How big is the dataset used in this work?,fixed,bigrams,3,0.3333333333333333,1.0
+1910.06592,How big is the dataset used in this work?,fixed,bigrams,5,0.2,1.0
+1910.06592,How big is the dataset used in this work?,section,words,1,1.0,1.0
+1910.06592,How big is the dataset used in this work?,section,words,3,0.3333333333333333,1.0
+1910.06592,How big is the dataset used in this work?,section,words,5,0.4,1.0
+1910.06592,How big is the dataset used in this work?,section,bigrams,1,0.0,0.0
+1910.06592,How big is the dataset used in this work?,section,bigrams,3,0.0,0.0
+1910.06592,How big is the dataset used in this work?,section,bigrams,5,0.0,0.0
+1910.06592,"How is a ""chunk of posts"" defined in this work?",fixed,words,1,1.0,0.3333333333333333
+1910.06592,"How is a ""chunk of posts"" defined in this work?",fixed,words,3,0.6666666666666666,1.0
+1910.06592,"How is a ""chunk of posts"" defined in this work?",fixed,words,5,0.6,1.0
+1910.06592,"How is a ""chunk of posts"" defined in this work?",fixed,bigrams,1,1.0,0.3333333333333333
+1910.06592,"How is a ""chunk of posts"" defined in this work?",fixed,bigrams,3,0.6666666666666666,0.6666666666666666
+1910.06592,"How is a ""chunk of posts"" defined in this work?",fixed,bigrams,5,0.4,0.6666666666666666
+1910.06592,"How is a ""chunk of posts"" defined in this work?",section,words,1,1.0,0.3333333333333333
+1910.06592,"How is a ""chunk of posts"" defined in this work?",section,words,3,0.3333333333333333,0.3333333333333333
+1910.06592,"How is a ""chunk of posts"" defined in this work?",section,words,5,0.4,1.0
+1910.06592,"How is a ""chunk of posts"" defined in this work?",section,bigrams,1,1.0,0.3333333333333333
+1910.06592,"How is a ""chunk of posts"" defined in this work?",section,bigrams,3,0.3333333333333333,0.3333333333333333
+1910.06592,"How is a ""chunk of posts"" defined in this work?",section,bigrams,5,0.4,1.0
+1910.06592,What baselines were used in this work?,fixed,words,1,1.0,0.5
+1910.06592,What baselines were used in this work?,fixed,words,3,1.0,0.75
+1910.06592,What baselines were used in this work?,fixed,words,5,0.8,0.875
+1910.06592,What baselines were used in this work?,fixed,bigrams,1,0.0,0.0
+1910.06592,What baselines were used in this work?,fixed,bigrams,3,0.6666666666666666,0.625
+1910.06592,What baselines were used in this work?,fixed,bigrams,5,0.4,0.625
+1910.06592,What baselines were used in this work?,section,words,1,0.0,0.0
+1910.06592,What baselines were used in this work?,section,words,3,0.3333333333333333,0.25
+1910.06592,What baselines were used in this work?,section,words,5,0.4,0.75
+1910.06592,What baselines were used in this work?,section,bigrams,1,0.0,0.0
+1910.06592,What baselines were used in this work?,section,bigrams,3,0.0,0.0
+1910.06592,What baselines were used in this work?,section,bigrams,5,0.2,0.625
+1605.05156,What syntactic and semantic features are proposed?,fixed,words,1,1.0,0.14285714285714285
+1605.05156,What syntactic and semantic features are proposed?,fixed,words,3,1.0,0.21428571428571427
+1605.05156,What syntactic and semantic features are proposed?,fixed,words,5,1.0,0.7857142857142857
+1605.05156,What syntactic and semantic features are proposed?,fixed,bigrams,1,1.0,0.14285714285714285
+1605.05156,What syntactic and semantic features are proposed?,fixed,bigrams,3,1.0,0.14285714285714285
+1605.05156,What syntactic and semantic features are proposed?,fixed,bigrams,5,1.0,0.35714285714285715
+1605.05156,What syntactic and semantic features are proposed?,section,words,1,1.0,0.14285714285714285
+1605.05156,What syntactic and semantic features are proposed?,section,words,3,1.0,0.8571428571428571
+1605.05156,What syntactic and semantic features are proposed?,section,words,5,0.8,0.9285714285714286
+1605.05156,What syntactic and semantic features are proposed?,section,bigrams,1,1.0,0.14285714285714285
+1605.05156,What syntactic and semantic features are proposed?,section,bigrams,3,1.0,0.42857142857142855
+1605.05156,What syntactic and semantic features are proposed?,section,bigrams,5,0.8,0.5
+1605.05156,Which six speech acts are included in the taxonomy?,fixed,words,1,1.0,1.0
+1605.05156,Which six speech acts are included in the taxonomy?,fixed,words,3,0.6666666666666666,1.0
+1605.05156,Which six speech acts are included in the taxonomy?,fixed,words,5,0.4,1.0
+1605.05156,Which six speech acts are included in the taxonomy?,fixed,bigrams,1,1.0,1.0
+1605.05156,Which six speech acts are included in the taxonomy?,fixed,bigrams,3,0.3333333333333333,1.0
+1605.05156,Which six speech acts are included in the taxonomy?,fixed,bigrams,5,0.2,1.0
+1605.05156,Which six speech acts are included in the taxonomy?,section,words,1,0.0,0.0
+1605.05156,Which six speech acts are included in the taxonomy?,section,words,3,0.0,0.0
+1605.05156,Which six speech acts are included in the taxonomy?,section,words,5,0.2,1.0
+1605.05156,Which six speech acts are included in the taxonomy?,section,bigrams,1,0.0,0.0
+1605.05156,Which six speech acts are included in the taxonomy?,section,bigrams,3,0.0,0.0
+1605.05156,Which six speech acts are included in the taxonomy?,section,bigrams,5,0.2,1.0
+1605.05156,what classifier had better performance?,fixed,words,1,1.0,0.5
+1605.05156,what classifier had better performance?,fixed,words,3,1.0,1.0
+1605.05156,what classifier had better performance?,fixed,words,5,0.8,1.0
+1605.05156,what classifier had better performance?,fixed,bigrams,1,0.0,0.0
+1605.05156,what classifier had better performance?,fixed,bigrams,3,0.3333333333333333,0.5
+1605.05156,what classifier had better performance?,fixed,bigrams,5,0.2,0.5
+1605.05156,what classifier had better performance?,section,words,1,1.0,0.5
+1605.05156,what classifier had better performance?,section,words,3,0.6666666666666666,1.0
+1605.05156,what classifier had better performance?,section,words,5,0.6,1.0
+1605.05156,what classifier had better performance?,section,bigrams,1,0.0,0.0
+1605.05156,what classifier had better performance?,section,bigrams,3,0.0,0.0
+1605.05156,what classifier had better performance?,section,bigrams,5,0.0,0.0
+1605.05156,how many tweets were labeled?,fixed,words,1,0.0,0.0
+1605.05156,how many tweets were labeled?,fixed,words,3,0.3333333333333333,1.0
+1605.05156,how many tweets were labeled?,fixed,words,5,0.4,1.0
+1605.05156,how many tweets were labeled?,fixed,bigrams,1,0.0,0.0
+1605.05156,how many tweets were labeled?,fixed,bigrams,3,0.3333333333333333,1.0
+1605.05156,how many tweets were labeled?,fixed,bigrams,5,0.2,1.0
+1605.05156,how many tweets were labeled?,section,words,1,1.0,1.0
+1605.05156,how many tweets were labeled?,section,words,3,0.3333333333333333,1.0
+1605.05156,how many tweets were labeled?,section,words,5,0.2,1.0
+1605.05156,how many tweets were labeled?,section,bigrams,1,1.0,1.0
+1605.05156,how many tweets were labeled?,section,bigrams,3,0.3333333333333333,1.0
+1605.05156,how many tweets were labeled?,section,bigrams,5,0.2,1.0
+1605.05156,how many annotators were there?,fixed,words,1,0.0,0.0
+1605.05156,how many annotators were there?,fixed,words,3,0.3333333333333333,1.0
+1605.05156,how many annotators were there?,fixed,words,5,0.2,1.0
+1605.05156,how many annotators were there?,fixed,bigrams,1,0.0,0.0
+1605.05156,how many annotators were there?,fixed,bigrams,3,0.3333333333333333,1.0
+1605.05156,how many annotators were there?,fixed,bigrams,5,0.2,1.0
+1605.05156,how many annotators were there?,section,words,1,1.0,1.0
+1605.05156,how many annotators were there?,section,words,3,0.3333333333333333,1.0
+1605.05156,how many annotators were there?,section,words,5,0.2,1.0
+1605.05156,how many annotators were there?,section,bigrams,1,1.0,1.0
+1605.05156,how many annotators were there?,section,bigrams,3,0.3333333333333333,1.0
+1605.05156,how many annotators were there?,section,bigrams,5,0.2,1.0
+1605.05156,who labelled the tweets?,fixed,words,1,0.0,0.0
+1605.05156,who labelled the tweets?,fixed,words,3,0.0,0.0
+1605.05156,who labelled the tweets?,fixed,words,5,0.0,0.0
+1605.05156,who labelled the tweets?,fixed,bigrams,1,0.0,0.0
+1605.05156,who labelled the tweets?,fixed,bigrams,3,0.0,0.0
+1605.05156,who labelled the tweets?,fixed,bigrams,5,0.0,0.0
+1605.05156,who labelled the tweets?,section,words,1,0.0,0.0
+1605.05156,who labelled the tweets?,section,words,3,0.0,0.0
+1605.05156,who labelled the tweets?,section,words,5,0.0,0.0
+1605.05156,who labelled the tweets?,section,bigrams,1,0.0,0.0
+1605.05156,who labelled the tweets?,section,bigrams,3,0.0,0.0
+1605.05156,who labelled the tweets?,section,bigrams,5,0.0,0.0
+1605.05156,what are the proposed semantic features?,fixed,words,1,1.0,0.375
+1605.05156,what are the proposed semantic features?,fixed,words,3,1.0,0.375
+1605.05156,what are the proposed semantic features?,fixed,words,5,1.0,0.875
+1605.05156,what are the proposed semantic features?,fixed,bigrams,1,1.0,0.25
+1605.05156,what are the proposed semantic features?,fixed,bigrams,3,0.6666666666666666,0.25
+1605.05156,what are the proposed semantic features?,fixed,bigrams,5,0.4,0.25
+1605.05156,what are the proposed semantic features?,section,words,1,1.0,0.125
+1605.05156,what are the proposed semantic features?,section,words,3,0.6666666666666666,0.5
+1605.05156,what are the proposed semantic features?,section,words,5,0.8,0.625
+1605.05156,what are the proposed semantic features?,section,bigrams,1,1.0,0.125
+1605.05156,what are the proposed semantic features?,section,bigrams,3,0.6666666666666666,0.25
+1605.05156,what are the proposed semantic features?,section,bigrams,5,0.6,0.375
+1605.05156,what syntactic features are proposed?,fixed,words,1,1.0,0.1111111111111111
+1605.05156,what syntactic features are proposed?,fixed,words,3,1.0,0.6666666666666666
+1605.05156,what syntactic features are proposed?,fixed,words,5,1.0,0.7777777777777778
+1605.05156,what syntactic features are proposed?,fixed,bigrams,1,1.0,0.1111111111111111
+1605.05156,what syntactic features are proposed?,fixed,bigrams,3,1.0,0.4444444444444444
+1605.05156,what syntactic features are proposed?,fixed,bigrams,5,1.0,0.5555555555555556
+1605.05156,what syntactic features are proposed?,section,words,1,1.0,0.1111111111111111
+1605.05156,what syntactic features are proposed?,section,words,3,1.0,0.7777777777777778
+1605.05156,what syntactic features are proposed?,section,words,5,1.0,0.8888888888888888
+1605.05156,what syntactic features are proposed?,section,bigrams,1,1.0,0.1111111111111111
+1605.05156,what syntactic features are proposed?,section,bigrams,3,1.0,0.4444444444444444
+1605.05156,what syntactic features are proposed?,section,bigrams,5,0.8,0.7777777777777778
+1605.05156,what datasets were used?,fixed,words,1,0.0,0.0
+1605.05156,what datasets were used?,fixed,words,3,0.6666666666666666,0.8571428571428571
+1605.05156,what datasets were used?,fixed,words,5,0.4,0.8571428571428571
+1605.05156,what datasets were used?,fixed,bigrams,1,0.0,0.0
+1605.05156,what datasets were used?,fixed,bigrams,3,0.6666666666666666,0.7142857142857143
+1605.05156,what datasets were used?,fixed,bigrams,5,0.4,0.7142857142857143
+1605.05156,what datasets were used?,section,words,1,0.0,0.0
+1605.05156,what datasets were used?,section,words,3,0.3333333333333333,0.2857142857142857
+1605.05156,what datasets were used?,section,words,5,0.4,0.7142857142857143
+1605.05156,what datasets were used?,section,bigrams,1,0.0,0.0
+1605.05156,what datasets were used?,section,bigrams,3,0.0,0.0
+1605.05156,what datasets were used?,section,bigrams,5,0.2,0.42857142857142855
+1708.01065,what evaluation metrics were used?,fixed,words,1,1.0,0.5
+1708.01065,what evaluation metrics were used?,fixed,words,3,1.0,1.0
+1708.01065,what evaluation metrics were used?,fixed,words,5,1.0,1.0
+1708.01065,what evaluation metrics were used?,fixed,bigrams,1,0.0,0.0
+1708.01065,what evaluation metrics were used?,fixed,bigrams,3,0.3333333333333333,1.0
+1708.01065,what evaluation metrics were used?,fixed,bigrams,5,0.2,1.0
+1708.01065,what evaluation metrics were used?,section,words,1,1.0,0.5
+1708.01065,what evaluation metrics were used?,section,words,3,1.0,1.0
+1708.01065,what evaluation metrics were used?,section,words,5,0.8,1.0
+1708.01065,what evaluation metrics were used?,section,bigrams,1,1.0,0.5
+1708.01065,what evaluation metrics were used?,section,bigrams,3,0.3333333333333333,0.5
+1708.01065,what evaluation metrics were used?,section,bigrams,5,0.4,1.0
+1708.01065,what is the source of their dataset?,fixed,words,1,0.0,0.0
+1708.01065,what is the source of their dataset?,fixed,words,3,0.0,0.0
+1708.01065,what is the source of their dataset?,fixed,words,5,0.2,1.0
+1708.01065,what is the source of their dataset?,fixed,bigrams,1,0.0,0.0
+1708.01065,what is the source of their dataset?,fixed,bigrams,3,0.0,0.0
+1708.01065,what is the source of their dataset?,fixed,bigrams,5,0.2,1.0
+1708.01065,what is the source of their dataset?,section,words,1,0.0,0.0
+1708.01065,what is the source of their dataset?,section,words,3,0.0,0.0
+1708.01065,what is the source of their dataset?,section,words,5,0.0,0.0
+1708.01065,what is the source of their dataset?,section,bigrams,1,0.0,0.0
+1708.01065,what is the source of their dataset?,section,bigrams,3,0.0,0.0
+1708.01065,what is the source of their dataset?,section,bigrams,5,0.0,0.0
+1708.01065,how many experts were there?,fixed,words,1,1.0,0.5
+1708.01065,how many experts were there?,fixed,words,3,0.3333333333333333,0.5
+1708.01065,how many experts were there?,fixed,words,5,0.2,0.5
+1708.01065,how many experts were there?,fixed,bigrams,1,0.0,0.0
+1708.01065,how many experts were there?,fixed,bigrams,3,0.0,0.0
+1708.01065,how many experts were there?,fixed,bigrams,5,0.0,0.0
+1708.01065,how many experts were there?,section,words,1,1.0,0.5
+1708.01065,how many experts were there?,section,words,3,0.3333333333333333,0.5
+1708.01065,how many experts were there?,section,words,5,0.2,0.5
+1708.01065,how many experts were there?,section,bigrams,1,0.0,0.0
+1708.01065,how many experts were there?,section,bigrams,3,0.0,0.0
+1708.01065,how many experts were there?,section,bigrams,5,0.0,0.0
+1708.01065,what is the size of the data collected?,fixed,words,1,0.0,0.0
+1708.01065,what is the size of the data collected?,fixed,words,3,0.3333333333333333,1.0
+1708.01065,what is the size of the data collected?,fixed,words,5,0.4,1.0
+1708.01065,what is the size of the data collected?,fixed,bigrams,1,0.0,0.0
+1708.01065,what is the size of the data collected?,fixed,bigrams,3,0.3333333333333333,1.0
+1708.01065,what is the size of the data collected?,fixed,bigrams,5,0.2,1.0
+1708.01065,what is the size of the data collected?,section,words,1,0.0,0.0
+1708.01065,what is the size of the data collected?,section,words,3,0.0,0.0
+1708.01065,what is the size of the data collected?,section,words,5,0.2,1.0
+1708.01065,what is the size of the data collected?,section,bigrams,1,0.0,0.0
+1708.01065,what is the size of the data collected?,section,bigrams,3,0.0,0.0
+1708.01065,what is the size of the data collected?,section,bigrams,5,0.2,1.0
+1708.01065,did they use a crowdsourcing platform?,fixed,words,1,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,fixed,words,3,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,fixed,words,5,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,fixed,bigrams,1,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,fixed,bigrams,3,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,fixed,bigrams,5,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,section,words,1,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,section,words,3,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,section,words,5,0.2,1.0
+1708.01065,did they use a crowdsourcing platform?,section,bigrams,1,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,section,bigrams,3,0.0,0.0
+1708.01065,did they use a crowdsourcing platform?,section,bigrams,5,0.0,0.0
+1708.01065,how was annotation conducted?,fixed,words,1,0.0,0.0
+1708.01065,how was annotation conducted?,fixed,words,3,0.3333333333333333,0.5
+1708.01065,how was annotation conducted?,fixed,words,5,0.2,0.5
+1708.01065,how was annotation conducted?,fixed,bigrams,1,0.0,0.0
+1708.01065,how was annotation conducted?,fixed,bigrams,3,0.0,0.0
+1708.01065,how was annotation conducted?,fixed,bigrams,5,0.0,0.0
+1708.01065,how was annotation conducted?,section,words,1,0.0,0.0
+1708.01065,how was annotation conducted?,section,words,3,0.3333333333333333,1.0
+1708.01065,how was annotation conducted?,section,words,5,0.6,1.0
+1708.01065,how was annotation conducted?,section,bigrams,1,0.0,0.0
+1708.01065,how was annotation conducted?,section,bigrams,3,0.0,0.0
+1708.01065,how was annotation conducted?,section,bigrams,5,0.0,0.0
+1708.01065,what does their dataset contain?,fixed,words,1,0.0,0.0
+1708.01065,what does their dataset contain?,fixed,words,3,0.3333333333333333,1.0
+1708.01065,what does their dataset contain?,fixed,words,5,0.2,1.0
+1708.01065,what does their dataset contain?,fixed,bigrams,1,0.0,0.0
+1708.01065,what does their dataset contain?,fixed,bigrams,3,0.3333333333333333,1.0
+1708.01065,what does their dataset contain?,fixed,bigrams,5,0.2,1.0
+1708.01065,what does their dataset contain?,section,words,1,0.0,0.0
+1708.01065,what does their dataset contain?,section,words,3,0.3333333333333333,1.0
+1708.01065,what does their dataset contain?,section,words,5,0.2,1.0
+1708.01065,what does their dataset contain?,section,bigrams,1,0.0,0.0
+1708.01065,what does their dataset contain?,section,bigrams,3,0.3333333333333333,1.0
+1708.01065,what does their dataset contain?,section,bigrams,5,0.2,1.0
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,fixed,words,1,1.0,0.5
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,fixed,words,3,1.0,0.75
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,fixed,words,5,0.8,0.75
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,fixed,bigrams,1,1.0,0.25
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,fixed,bigrams,3,1.0,0.75
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,fixed,bigrams,5,0.8,0.75
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,section,words,1,1.0,0.5
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,section,words,3,0.6666666666666666,0.75
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,section,words,5,0.4,0.75
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,section,bigrams,1,1.0,0.5
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,section,bigrams,3,0.6666666666666666,0.75
+1803.08419,What are the limitations of the currently used quantitative metrics? e.g. why are they not 'good'?,section,bigrams,5,0.4,0.75
+1803.08419,What metrics are typically used to compare models?,fixed,words,1,1.0,0.5
+1803.08419,What metrics are typically used to compare models?,fixed,words,3,0.6666666666666666,0.5
+1803.08419,What metrics are typically used to compare models?,fixed,words,5,0.4,0.5
+1803.08419,What metrics are typically used to compare models?,fixed,bigrams,1,0.0,0.0
+1803.08419,What metrics are typically used to compare models?,fixed,bigrams,3,0.3333333333333333,0.5
+1803.08419,What metrics are typically used to compare models?,fixed,bigrams,5,0.2,0.5
+1803.08419,What metrics are typically used to compare models?,section,words,1,1.0,0.5
+1803.08419,What metrics are typically used to compare models?,section,words,3,0.3333333333333333,0.5
+1803.08419,What metrics are typically used to compare models?,section,words,5,0.4,1.0
+1803.08419,What metrics are typically used to compare models?,section,bigrams,1,1.0,0.5
+1803.08419,What metrics are typically used to compare models?,section,bigrams,3,0.3333333333333333,0.5
+1803.08419,What metrics are typically used to compare models?,section,bigrams,5,0.4,1.0
+1803.08419,Is there a benchmark to compare the different approaches?,fixed,words,1,1.0,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,fixed,words,3,0.6666666666666666,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,fixed,words,5,0.4,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,fixed,bigrams,1,0.0,0.0
+1803.08419,Is there a benchmark to compare the different approaches?,fixed,bigrams,3,0.3333333333333333,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,fixed,bigrams,5,0.2,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,section,words,1,1.0,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,section,words,3,0.3333333333333333,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,section,words,5,0.2,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,section,bigrams,1,1.0,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,section,bigrams,3,0.3333333333333333,0.5
+1803.08419,Is there a benchmark to compare the different approaches?,section,bigrams,5,0.2,0.5
+1803.08419,What GAN and RL approaches are used?,fixed,words,1,1.0,0.6363636363636364
+1803.08419,What GAN and RL approaches are used?,fixed,words,3,0.6666666666666666,0.6363636363636364
+1803.08419,What GAN and RL approaches are used?,fixed,words,5,0.8,0.7272727272727273
+1803.08419,What GAN and RL approaches are used?,fixed,bigrams,1,1.0,0.18181818181818182
+1803.08419,What GAN and RL approaches are used?,fixed,bigrams,3,0.3333333333333333,0.18181818181818182
+1803.08419,What GAN and RL approaches are used?,fixed,bigrams,5,0.6,0.6363636363636364
+1803.08419,What GAN and RL approaches are used?,section,words,1,1.0,0.5454545454545454
+1803.08419,What GAN and RL approaches are used?,section,words,3,1.0,0.8181818181818182
+1803.08419,What GAN and RL approaches are used?,section,words,5,1.0,0.8181818181818182
+1803.08419,What GAN and RL approaches are used?,section,bigrams,1,1.0,0.18181818181818182
+1803.08419,What GAN and RL approaches are used?,section,bigrams,3,1.0,0.45454545454545453
+1803.08419,What GAN and RL approaches are used?,section,bigrams,5,0.8,0.6363636363636364
+1803.08419,What type of neural models are used?,fixed,words,1,1.0,0.75
+1803.08419,What type of neural models are used?,fixed,words,3,1.0,1.0
+1803.08419,What type of neural models are used?,fixed,words,5,0.8,1.0
+1803.08419,What type of neural models are used?,fixed,bigrams,1,1.0,0.75
+1803.08419,What type of neural models are used?,fixed,bigrams,3,0.6666666666666666,1.0
+1803.08419,What type of neural models are used?,fixed,bigrams,5,0.4,1.0
+1803.08419,What type of neural models are used?,section,words,1,0.0,0.0
+1803.08419,What type of neural models are used?,section,words,3,0.3333333333333333,0.5
+1803.08419,What type of neural models are used?,section,words,5,0.6,0.75
+1803.08419,What type of neural models are used?,section,bigrams,1,0.0,0.0
+1803.08419,What type of neural models are used?,section,bigrams,3,0.0,0.0
+1803.08419,What type of neural models are used?,section,bigrams,5,0.4,0.75
+1803.08419,What type of statistical models were used initially?,fixed,words,1,0.0,0.0
+1803.08419,What type of statistical models were used initially?,fixed,words,3,0.0,0.0
+1803.08419,What type of statistical models were used initially?,fixed,words,5,0.0,0.0
+1803.08419,What type of statistical models were used initially?,fixed,bigrams,1,0.0,0.0
+1803.08419,What type of statistical models were used initially?,fixed,bigrams,3,0.0,0.0
+1803.08419,What type of statistical models were used initially?,fixed,bigrams,5,0.0,0.0
+1803.08419,What type of statistical models were used initially?,section,words,1,0.0,0.0
+1803.08419,What type of statistical models were used initially?,section,words,3,0.3333333333333333,0.3333333333333333
+1803.08419,What type of statistical models were used initially?,section,words,5,0.4,1.0
+1803.08419,What type of statistical models were used initially?,section,bigrams,1,0.0,0.0
+1803.08419,What type of statistical models were used initially?,section,bigrams,3,0.3333333333333333,0.3333333333333333
+1803.08419,What type of statistical models were used initially?,section,bigrams,5,0.4,1.0
+1803.08419,What was the proposed use of conversational agents in pioneering work?,fixed,words,1,1.0,0.25
+1803.08419,What was the proposed use of conversational agents in pioneering work?,fixed,words,3,0.6666666666666666,0.25
+1803.08419,What was the proposed use of conversational agents in pioneering work?,fixed,words,5,0.8,0.5
+1803.08419,What was the proposed use of conversational agents in pioneering work?,fixed,bigrams,1,0.0,0.0
+1803.08419,What was the proposed use of conversational agents in pioneering work?,fixed,bigrams,3,0.3333333333333333,0.25
+1803.08419,What was the proposed use of conversational agents in pioneering work?,fixed,bigrams,5,0.4,0.5
+1803.08419,What was the proposed use of conversational agents in pioneering work?,section,words,1,1.0,0.25
+1803.08419,What was the proposed use of conversational agents in pioneering work?,section,words,3,1.0,0.75
+1803.08419,What was the proposed use of conversational agents in pioneering work?,section,words,5,0.8,1.0
+1803.08419,What was the proposed use of conversational agents in pioneering work?,section,bigrams,1,0.0,0.0
+1803.08419,What was the proposed use of conversational agents in pioneering work?,section,bigrams,3,0.3333333333333333,0.5
+1803.08419,What was the proposed use of conversational agents in pioneering work?,section,bigrams,5,0.4,0.75
+1803.08419,What work pioneered the field of conversational agents?,fixed,words,1,0.0,0.0
+1803.08419,What work pioneered the field of conversational agents?,fixed,words,3,0.6666666666666666,0.5
+1803.08419,What work pioneered the field of conversational agents?,fixed,words,5,0.8,1.0
+1803.08419,What work pioneered the field of conversational agents?,fixed,bigrams,1,0.0,0.0
+1803.08419,What work pioneered the field of conversational agents?,fixed,bigrams,3,0.0,0.0
+1803.08419,What work pioneered the field of conversational agents?,fixed,bigrams,5,0.4,1.0
+1803.08419,What work pioneered the field of conversational agents?,section,words,1,1.0,0.5
+1803.08419,What work pioneered the field of conversational agents?,section,words,3,1.0,1.0
+1803.08419,What work pioneered the field of conversational agents?,section,words,5,0.8,1.0
+1803.08419,What work pioneered the field of conversational agents?,section,bigrams,1,0.0,0.0
+1803.08419,What work pioneered the field of conversational agents?,section,bigrams,3,0.3333333333333333,1.0
+1803.08419,What work pioneered the field of conversational agents?,section,bigrams,5,0.2,1.0
+1809.08899,what dataset is used?,fixed,words,1,0.0,0.0
+1809.08899,what dataset is used?,fixed,words,3,0.3333333333333333,0.25
+1809.08899,what dataset is used?,fixed,words,5,0.4,0.5
+1809.08899,what dataset is used?,fixed,bigrams,1,0.0,0.0
+1809.08899,what dataset is used?,fixed,bigrams,3,0.3333333333333333,0.25
+1809.08899,what dataset is used?,fixed,bigrams,5,0.4,0.5
+1809.08899,what dataset is used?,section,words,1,0.0,0.0
+1809.08899,what dataset is used?,section,words,3,0.3333333333333333,0.5
+1809.08899,what dataset is used?,section,words,5,0.4,0.5
+1809.08899,what dataset is used?,section,bigrams,1,0.0,0.0
+1809.08899,what dataset is used?,section,bigrams,3,0.3333333333333333,0.25
+1809.08899,what dataset is used?,section,bigrams,5,0.4,0.5
+1809.08899,Do they report results only on English data?,fixed,words,1,0.0,0.0
+1809.08899,Do they report results only on English data?,fixed,words,3,0.0,0.0
+1809.08899,Do they report results only on English data?,fixed,words,5,0.0,0.0
+1809.08899,Do they report results only on English data?,fixed,bigrams,1,0.0,0.0
+1809.08899,Do they report results only on English data?,fixed,bigrams,3,0.0,0.0
+1809.08899,Do they report results only on English data?,fixed,bigrams,5,0.0,0.0
+1809.08899,Do they report results only on English data?,section,words,1,1.0,1.0
+1809.08899,Do they report results only on English data?,section,words,3,0.3333333333333333,1.0
+1809.08899,Do they report results only on English data?,section,words,5,0.4,1.0
+1809.08899,Do they report results only on English data?,section,bigrams,1,0.0,0.0
+1809.08899,Do they report results only on English data?,section,bigrams,3,0.0,0.0
+1809.08899,Do they report results only on English data?,section,bigrams,5,0.2,1.0
+1809.08899,What baseline model is used?,fixed,words,1,1.0,1.0
+1809.08899,What baseline model is used?,fixed,words,3,0.6666666666666666,1.0
+1809.08899,What baseline model is used?,fixed,words,5,0.4,1.0
+1809.08899,What baseline model is used?,fixed,bigrams,1,1.0,1.0
+1809.08899,What baseline model is used?,fixed,bigrams,3,0.6666666666666666,1.0
+1809.08899,What baseline model is used?,fixed,bigrams,5,0.4,1.0
+1809.08899,What baseline model is used?,section,words,1,1.0,1.0
+1809.08899,What baseline model is used?,section,words,3,0.3333333333333333,1.0
+1809.08899,What baseline model is used?,section,words,5,0.2,1.0
+1809.08899,What baseline model is used?,section,bigrams,1,1.0,1.0
+1809.08899,What baseline model is used?,section,bigrams,3,0.3333333333333333,1.0
+1809.08899,What baseline model is used?,section,bigrams,5,0.2,1.0
+1809.08899,What type of neural network models are used?,fixed,words,1,1.0,1.0
+1809.08899,What type of neural network models are used?,fixed,words,3,0.3333333333333333,1.0
+1809.08899,What type of neural network models are used?,fixed,words,5,0.2,1.0
+1809.08899,What type of neural network models are used?,fixed,bigrams,1,0.0,0.0
+1809.08899,What type of neural network models are used?,fixed,bigrams,3,0.0,0.0
+1809.08899,What type of neural network models are used?,fixed,bigrams,5,0.0,0.0
+1809.08899,What type of neural network models are used?,section,words,1,0.0,0.0
+1809.08899,What type of neural network models are used?,section,words,3,0.3333333333333333,1.0
+1809.08899,What type of neural network models are used?,section,words,5,0.2,1.0
+1809.08899,What type of neural network models are used?,section,bigrams,1,0.0,0.0
+1809.08899,What type of neural network models are used?,section,bigrams,3,0.0,0.0
+1809.08899,What type of neural network models are used?,section,bigrams,5,0.0,0.0
+1809.08899,How is validity identified and what metric is used to quantify it?,fixed,words,1,0.0,0.0
+1809.08899,How is validity identified and what metric is used to quantify it?,fixed,words,3,0.3333333333333333,1.0
+1809.08899,How is validity identified and what metric is used to quantify it?,fixed,words,5,0.2,1.0
+1809.08899,How is validity identified and what metric is used to quantify it?,fixed,bigrams,1,0.0,0.0
+1809.08899,How is validity identified and what metric is used to quantify it?,fixed,bigrams,3,0.0,0.0
+1809.08899,How is validity identified and what metric is used to quantify it?,fixed,bigrams,5,0.0,0.0
+1809.08899,How is validity identified and what metric is used to quantify it?,section,words,1,1.0,1.0
+1809.08899,How is validity identified and what metric is used to quantify it?,section,words,3,0.3333333333333333,1.0
+1809.08899,How is validity identified and what metric is used to quantify it?,section,words,5,0.2,1.0
+1809.08899,How is validity identified and what metric is used to quantify it?,section,bigrams,1,1.0,1.0
+1809.08899,How is validity identified and what metric is used to quantify it?,section,bigrams,3,0.3333333333333333,1.0
+1809.08899,How is validity identified and what metric is used to quantify it?,section,bigrams,5,0.2,1.0
+1809.08899,How is severity identified and what metric is used to quantify it?,fixed,words,1,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,fixed,words,3,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,fixed,words,5,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,fixed,bigrams,1,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,fixed,bigrams,3,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,fixed,bigrams,5,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,section,words,1,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,section,words,3,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,section,words,5,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,section,bigrams,1,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,section,bigrams,3,0.0,0.0
+1809.08899,How is severity identified and what metric is used to quantify it?,section,bigrams,5,0.0,0.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,fixed,words,1,0.0,0.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,fixed,words,3,0.0,0.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,fixed,words,5,0.2,1.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,fixed,bigrams,1,0.0,0.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,fixed,bigrams,3,0.0,0.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,fixed,bigrams,5,0.2,1.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,section,words,1,0.0,0.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,section,words,3,0.3333333333333333,1.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,section,words,5,0.2,1.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,section,bigrams,1,0.0,0.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,section,bigrams,3,0.3333333333333333,1.0
+1809.08899,How is urgency identified and what metric is used to quantify it?,section,bigrams,5,0.2,1.0
+1901.05389,How do they preprocess Tweets?,fixed,words,1,0.0,0.0
+1901.05389,How do they preprocess Tweets?,fixed,words,3,0.0,0.0
+1901.05389,How do they preprocess Tweets?,fixed,words,5,0.0,0.0
+1901.05389,How do they preprocess Tweets?,fixed,bigrams,1,0.0,0.0
+1901.05389,How do they preprocess Tweets?,fixed,bigrams,3,0.0,0.0
+1901.05389,How do they preprocess Tweets?,fixed,bigrams,5,0.0,0.0
+1901.05389,How do they preprocess Tweets?,section,words,1,0.0,0.0
+1901.05389,How do they preprocess Tweets?,section,words,3,0.0,0.0
+1901.05389,How do they preprocess Tweets?,section,words,5,0.0,0.0
+1901.05389,How do they preprocess Tweets?,section,bigrams,1,0.0,0.0
+1901.05389,How do they preprocess Tweets?,section,bigrams,3,0.0,0.0
+1901.05389,How do they preprocess Tweets?,section,bigrams,5,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,fixed,words,1,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,fixed,words,3,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,fixed,words,5,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,fixed,bigrams,1,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,fixed,bigrams,3,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,fixed,bigrams,5,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,section,words,1,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,section,words,3,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,section,words,5,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,section,bigrams,1,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,section,bigrams,3,0.0,0.0
+1901.05389,What kind of inference model do they build to estimate socioeconomic status?,section,bigrams,5,0.0,0.0
+1901.05389,How much data do they gather in total?,fixed,words,1,0.0,0.0
+1901.05389,How much data do they gather in total?,fixed,words,3,0.0,0.0
+1901.05389,How much data do they gather in total?,fixed,words,5,0.0,0.0
+1901.05389,How much data do they gather in total?,fixed,bigrams,1,0.0,0.0
+1901.05389,How much data do they gather in total?,fixed,bigrams,3,0.0,0.0
+1901.05389,How much data do they gather in total?,fixed,bigrams,5,0.0,0.0
+1901.05389,How much data do they gather in total?,section,words,1,0.0,0.0
+1901.05389,How much data do they gather in total?,section,words,3,0.0,0.0
+1901.05389,How much data do they gather in total?,section,words,5,0.0,0.0
+1901.05389,How much data do they gather in total?,section,bigrams,1,0.0,0.0
+1901.05389,How much data do they gather in total?,section,bigrams,3,0.0,0.0
+1901.05389,How much data do they gather in total?,section,bigrams,5,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,fixed,words,1,1.0,0.25
+1901.05389,Do they analyze features which help indicate socioeconomic status?,fixed,words,3,0.3333333333333333,0.25
+1901.05389,Do they analyze features which help indicate socioeconomic status?,fixed,words,5,0.2,0.25
+1901.05389,Do they analyze features which help indicate socioeconomic status?,fixed,bigrams,1,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,fixed,bigrams,3,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,fixed,bigrams,5,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,section,words,1,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,section,words,3,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,section,words,5,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,section,bigrams,1,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,section,bigrams,3,0.0,0.0
+1901.05389,Do they analyze features which help indicate socioeconomic status?,section,bigrams,5,0.0,0.0
+1901.05389,What inference models are used?,fixed,words,1,0.0,0.0
+1901.05389,What inference models are used?,fixed,words,3,0.0,0.0
+1901.05389,What inference models are used?,fixed,words,5,0.0,0.0
+1901.05389,What inference models are used?,fixed,bigrams,1,0.0,0.0
+1901.05389,What inference models are used?,fixed,bigrams,3,0.0,0.0
+1901.05389,What inference models are used?,fixed,bigrams,5,0.0,0.0
+1901.05389,What inference models are used?,section,words,1,0.0,0.0
+1901.05389,What inference models are used?,section,words,3,0.0,0.0
+1901.05389,What inference models are used?,section,words,5,0.0,0.0
+1901.05389,What inference models are used?,section,bigrams,1,0.0,0.0
+1901.05389,What inference models are used?,section,bigrams,3,0.0,0.0
+1901.05389,What inference models are used?,section,bigrams,5,0.0,0.0
+1901.05389,What baseline model is used?,fixed,words,1,0.0,0.0
+1901.05389,What baseline model is used?,fixed,words,3,0.0,0.0
+1901.05389,What baseline model is used?,fixed,words,5,0.0,0.0
+1901.05389,What baseline model is used?,fixed,bigrams,1,0.0,0.0
+1901.05389,What baseline model is used?,fixed,bigrams,3,0.0,0.0
+1901.05389,What baseline model is used?,fixed,bigrams,5,0.0,0.0
+1901.05389,What baseline model is used?,section,words,1,0.0,0.0
+1901.05389,What baseline model is used?,section,words,3,0.0,0.0
+1901.05389,What baseline model is used?,section,words,5,0.0,0.0
+1901.05389,What baseline model is used?,section,bigrams,1,0.0,0.0
+1901.05389,What baseline model is used?,section,bigrams,3,0.0,0.0
+1901.05389,What baseline model is used?,section,bigrams,5,0.0,0.0
+1901.05389,How is the remotely sensed data annotated?,fixed,words,1,0.0,0.0
+1901.05389,How is the remotely sensed data annotated?,fixed,words,3,0.3333333333333333,1.0
+1901.05389,How is the remotely sensed data annotated?,fixed,words,5,0.4,1.0
+1901.05389,How is the remotely sensed data annotated?,fixed,bigrams,1,0.0,0.0
+1901.05389,How is the remotely sensed data annotated?,fixed,bigrams,3,0.0,0.0
+1901.05389,How is the remotely sensed data annotated?,fixed,bigrams,5,0.2,1.0
+1901.05389,How is the remotely sensed data annotated?,section,words,1,0.0,0.0
+1901.05389,How is the remotely sensed data annotated?,section,words,3,0.3333333333333333,1.0
+1901.05389,How is the remotely sensed data annotated?,section,words,5,0.4,1.0
+1901.05389,How is the remotely sensed data annotated?,section,bigrams,1,0.0,0.0
+1901.05389,How is the remotely sensed data annotated?,section,bigrams,3,0.0,0.0
+1901.05389,How is the remotely sensed data annotated?,section,bigrams,5,0.2,1.0
+1901.05389,Where are the professional profiles crawled from?,fixed,words,1,1.0,1.0
+1901.05389,Where are the professional profiles crawled from?,fixed,words,3,0.6666666666666666,1.0
+1901.05389,Where are the professional profiles crawled from?,fixed,words,5,0.4,1.0
+1901.05389,Where are the professional profiles crawled from?,fixed,bigrams,1,1.0,1.0
+1901.05389,Where are the professional profiles crawled from?,fixed,bigrams,3,0.3333333333333333,1.0
+1901.05389,Where are the professional profiles crawled from?,fixed,bigrams,5,0.2,1.0
+1901.05389,Where are the professional profiles crawled from?,section,words,1,1.0,1.0
+1901.05389,Where are the professional profiles crawled from?,section,words,3,0.6666666666666666,1.0
+1901.05389,Where are the professional profiles crawled from?,section,words,5,0.4,1.0
+1901.05389,Where are the professional profiles crawled from?,section,bigrams,1,1.0,1.0
+1901.05389,Where are the professional profiles crawled from?,section,bigrams,3,0.3333333333333333,1.0
+1901.05389,Where are the professional profiles crawled from?,section,bigrams,5,0.2,1.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,fixed,words,1,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,fixed,words,3,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,fixed,words,5,0.2,1.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,fixed,bigrams,1,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,fixed,bigrams,3,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,fixed,bigrams,5,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,section,words,1,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,section,words,3,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,section,words,5,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,section,bigrams,1,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,section,bigrams,3,0.0,0.0
+1908.07491,is this the first dataset with a grading scaling rather than binary?,section,bigrams,5,0.0,0.0
+1908.07491,what are the existing datasets for this task?,fixed,words,1,0.0,0.0
+1908.07491,what are the existing datasets for this task?,fixed,words,3,0.3333333333333333,0.6666666666666666
+1908.07491,what are the existing datasets for this task?,fixed,words,5,0.2,0.6666666666666666
+1908.07491,what are the existing datasets for this task?,fixed,bigrams,1,0.0,0.0
+1908.07491,what are the existing datasets for this task?,fixed,bigrams,3,0.3333333333333333,0.3333333333333333
+1908.07491,what are the existing datasets for this task?,fixed,bigrams,5,0.2,0.3333333333333333
+1908.07491,what are the existing datasets for this task?,section,words,1,0.0,0.0
+1908.07491,what are the existing datasets for this task?,section,words,3,0.0,0.0
+1908.07491,what are the existing datasets for this task?,section,words,5,0.2,0.6666666666666666
+1908.07491,what are the existing datasets for this task?,section,bigrams,1,0.0,0.0
+1908.07491,what are the existing datasets for this task?,section,bigrams,3,0.0,0.0
+1908.07491,what are the existing datasets for this task?,section,bigrams,5,0.2,0.3333333333333333
+1908.07491,what is the size of the introduced dataset?,fixed,words,1,1.0,0.25
+1908.07491,what is the size of the introduced dataset?,fixed,words,3,1.0,0.25
+1908.07491,what is the size of the introduced dataset?,fixed,words,5,1.0,0.75
+1908.07491,what is the size of the introduced dataset?,fixed,bigrams,1,1.0,0.25
+1908.07491,what is the size of the introduced dataset?,fixed,bigrams,3,0.3333333333333333,0.25
+1908.07491,what is the size of the introduced dataset?,fixed,bigrams,5,0.6,0.5
+1908.07491,what is the size of the introduced dataset?,section,words,1,1.0,0.25
+1908.07491,what is the size of the introduced dataset?,section,words,3,1.0,0.5
+1908.07491,what is the size of the introduced dataset?,section,words,5,1.0,0.5
+1908.07491,what is the size of the introduced dataset?,section,bigrams,1,1.0,0.25
+1908.07491,what is the size of the introduced dataset?,section,bigrams,3,0.3333333333333333,0.25
+1908.07491,what is the size of the introduced dataset?,section,bigrams,5,0.2,0.25
+1908.07491,did they crowdsource annotations?,fixed,words,1,1.0,1.0
+1908.07491,did they crowdsource annotations?,fixed,words,3,0.3333333333333333,1.0
+1908.07491,did they crowdsource annotations?,fixed,words,5,0.2,1.0
+1908.07491,did they crowdsource annotations?,fixed,bigrams,1,1.0,1.0
+1908.07491,did they crowdsource annotations?,fixed,bigrams,3,0.3333333333333333,1.0
+1908.07491,did they crowdsource annotations?,fixed,bigrams,5,0.2,1.0
+1908.07491,did they crowdsource annotations?,section,words,1,0.0,0.0
+1908.07491,did they crowdsource annotations?,section,words,3,0.0,0.0
+1908.07491,did they crowdsource annotations?,section,words,5,0.0,0.0
+1908.07491,did they crowdsource annotations?,section,bigrams,1,0.0,0.0
+1908.07491,did they crowdsource annotations?,section,bigrams,3,0.0,0.0
+1908.07491,did they crowdsource annotations?,section,bigrams,5,0.0,0.0
+1908.07491,how was labeling done?,fixed,words,1,0.0,0.0
+1908.07491,how was labeling done?,fixed,words,3,0.0,0.0
+1908.07491,how was labeling done?,fixed,words,5,0.2,0.5
+1908.07491,how was labeling done?,fixed,bigrams,1,0.0,0.0
+1908.07491,how was labeling done?,fixed,bigrams,3,0.0,0.0
+1908.07491,how was labeling done?,fixed,bigrams,5,0.2,0.5
+1908.07491,how was labeling done?,section,words,1,0.0,0.0
+1908.07491,how was labeling done?,section,words,3,0.0,0.0
+1908.07491,how was labeling done?,section,words,5,0.0,0.0
+1908.07491,how was labeling done?,section,bigrams,1,0.0,0.0
+1908.07491,how was labeling done?,section,bigrams,3,0.0,0.0
+1908.07491,how was labeling done?,section,bigrams,5,0.0,0.0
+1908.07491,where does their dataset come from?,fixed,words,1,0.0,0.0
+1908.07491,where does their dataset come from?,fixed,words,3,0.0,0.0
+1908.07491,where does their dataset come from?,fixed,words,5,0.2,0.6666666666666666
+1908.07491,where does their dataset come from?,fixed,bigrams,1,0.0,0.0
+1908.07491,where does their dataset come from?,fixed,bigrams,3,0.0,0.0
+1908.07491,where does their dataset come from?,fixed,bigrams,5,0.2,0.3333333333333333
+1908.07491,where does their dataset come from?,section,words,1,0.0,0.0
+1908.07491,where does their dataset come from?,section,words,3,0.0,0.0
+1908.07491,where does their dataset come from?,section,words,5,0.2,0.6666666666666666
+1908.07491,where does their dataset come from?,section,bigrams,1,0.0,0.0
+1908.07491,where does their dataset come from?,section,bigrams,3,0.0,0.0
+1908.07491,where does their dataset come from?,section,bigrams,5,0.2,0.3333333333333333
+1908.07491,what are the baselines?,fixed,words,1,0.0,0.0
+1908.07491,what are the baselines?,fixed,words,3,0.3333333333333333,0.25
+1908.07491,what are the baselines?,fixed,words,5,0.2,0.25
+1908.07491,what are the baselines?,fixed,bigrams,1,0.0,0.0
+1908.07491,what are the baselines?,fixed,bigrams,3,0.0,0.0
+1908.07491,what are the baselines?,fixed,bigrams,5,0.0,0.0
+1908.07491,what are the baselines?,section,words,1,1.0,0.5
+1908.07491,what are the baselines?,section,words,3,0.3333333333333333,0.5
+1908.07491,what are the baselines?,section,words,5,0.2,0.5
+1908.07491,what are the baselines?,section,bigrams,1,1.0,0.25
+1908.07491,what are the baselines?,section,bigrams,3,0.3333333333333333,0.25
+1908.07491,what are the baselines?,section,bigrams,5,0.2,0.25
+1908.07491,what tools did they use?,fixed,words,1,0.0,0.0
+1908.07491,what tools did they use?,fixed,words,3,0.0,0.0
+1908.07491,what tools did they use?,fixed,words,5,0.0,0.0
+1908.07491,what tools did they use?,fixed,bigrams,1,0.0,0.0
+1908.07491,what tools did they use?,fixed,bigrams,3,0.0,0.0
+1908.07491,what tools did they use?,fixed,bigrams,5,0.0,0.0
+1908.07491,what tools did they use?,section,words,1,0.0,0.0
+1908.07491,what tools did they use?,section,words,3,0.0,0.0
+1908.07491,what tools did they use?,section,words,5,0.0,0.0
+1908.07491,what tools did they use?,section,bigrams,1,0.0,0.0
+1908.07491,what tools did they use?,section,bigrams,3,0.0,0.0
+1908.07491,what tools did they use?,section,bigrams,5,0.0,0.0
+1909.13104,What language(s) is/are represented in the dataset?,fixed,words,1,0.0,0.0
+1909.13104,What language(s) is/are represented in the dataset?,fixed,words,3,0.3333333333333333,1.0
+1909.13104,What language(s) is/are represented in the dataset?,fixed,words,5,0.2,1.0
+1909.13104,What language(s) is/are represented in the dataset?,fixed,bigrams,1,0.0,0.0
+1909.13104,What language(s) is/are represented in the dataset?,fixed,bigrams,3,0.3333333333333333,1.0
+1909.13104,What language(s) is/are represented in the dataset?,fixed,bigrams,5,0.2,1.0
+1909.13104,What language(s) is/are represented in the dataset?,section,words,1,0.0,0.0
+1909.13104,What language(s) is/are represented in the dataset?,section,words,3,0.0,0.0
+1909.13104,What language(s) is/are represented in the dataset?,section,words,5,0.2,1.0
+1909.13104,What language(s) is/are represented in the dataset?,section,bigrams,1,0.0,0.0
+1909.13104,What language(s) is/are represented in the dataset?,section,bigrams,3,0.0,0.0
+1909.13104,What language(s) is/are represented in the dataset?,section,bigrams,5,0.2,1.0
+1909.13104,What baseline model is used?,fixed,words,1,0.0,0.0
+1909.13104,What baseline model is used?,fixed,words,3,0.6666666666666666,1.0
+1909.13104,What baseline model is used?,fixed,words,5,0.4,1.0
+1909.13104,What baseline model is used?,fixed,bigrams,1,0.0,0.0
+1909.13104,What baseline model is used?,fixed,bigrams,3,0.3333333333333333,1.0
+1909.13104,What baseline model is used?,fixed,bigrams,5,0.2,1.0
+1909.13104,What baseline model is used?,section,words,1,1.0,1.0
+1909.13104,What baseline model is used?,section,words,3,0.6666666666666666,1.0
+1909.13104,What baseline model is used?,section,words,5,0.4,1.0
+1909.13104,What baseline model is used?,section,bigrams,1,0.0,0.0
+1909.13104,What baseline model is used?,section,bigrams,3,0.3333333333333333,1.0
+1909.13104,What baseline model is used?,section,bigrams,5,0.2,1.0
+1909.13104,Which variation provides the best results on this dataset?,fixed,words,1,1.0,1.0
+1909.13104,Which variation provides the best results on this dataset?,fixed,words,3,0.3333333333333333,1.0
+1909.13104,Which variation provides the best results on this dataset?,fixed,words,5,0.2,1.0
+1909.13104,Which variation provides the best results on this dataset?,fixed,bigrams,1,0.0,0.0
+1909.13104,Which variation provides the best results on this dataset?,fixed,bigrams,3,0.0,0.0
+1909.13104,Which variation provides the best results on this dataset?,fixed,bigrams,5,0.0,0.0
+1909.13104,Which variation provides the best results on this dataset?,section,words,1,0.0,0.0
+1909.13104,Which variation provides the best results on this dataset?,section,words,3,0.0,0.0
+1909.13104,Which variation provides the best results on this dataset?,section,words,5,0.2,1.0
+1909.13104,Which variation provides the best results on this dataset?,section,bigrams,1,0.0,0.0
+1909.13104,Which variation provides the best results on this dataset?,section,bigrams,3,0.0,0.0
+1909.13104,Which variation provides the best results on this dataset?,section,bigrams,5,0.2,1.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,fixed,words,1,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,fixed,words,3,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,fixed,words,5,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,fixed,bigrams,1,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,fixed,bigrams,3,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,fixed,bigrams,5,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,section,words,1,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,section,words,3,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,section,words,5,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,section,bigrams,1,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,section,bigrams,3,0.0,0.0
+1909.13104,What are the different variations of the attention-based approach which are examined?,section,bigrams,5,0.0,0.0
+1909.13104,What dataset is used for this work?,fixed,words,1,1.0,1.0
+1909.13104,What dataset is used for this work?,fixed,words,3,0.3333333333333333,1.0
+1909.13104,What dataset is used for this work?,fixed,words,5,0.2,1.0
+1909.13104,What dataset is used for this work?,fixed,bigrams,1,0.0,0.0
+1909.13104,What dataset is used for this work?,fixed,bigrams,3,0.0,0.0
+1909.13104,What dataset is used for this work?,fixed,bigrams,5,0.0,0.0
+1909.13104,What dataset is used for this work?,section,words,1,0.0,0.0
+1909.13104,What dataset is used for this work?,section,words,3,0.0,0.0
+1909.13104,What dataset is used for this work?,section,words,5,0.0,0.0
+1909.13104,What dataset is used for this work?,section,bigrams,1,0.0,0.0
+1909.13104,What dataset is used for this work?,section,bigrams,3,0.0,0.0
+1909.13104,What dataset is used for this work?,section,bigrams,5,0.0,0.0
+1909.13104,What types of online harassment are studied?,fixed,words,1,0.0,0.0
+1909.13104,What types of online harassment are studied?,fixed,words,3,0.3333333333333333,0.5
+1909.13104,What types of online harassment are studied?,fixed,words,5,0.4,0.5
+1909.13104,What types of online harassment are studied?,fixed,bigrams,1,0.0,0.0
+1909.13104,What types of online harassment are studied?,fixed,bigrams,3,0.3333333333333333,0.5
+1909.13104,What types of online harassment are studied?,fixed,bigrams,5,0.2,0.5
+1909.13104,What types of online harassment are studied?,section,words,1,0.0,0.0
+1909.13104,What types of online harassment are studied?,section,words,3,0.0,0.0
+1909.13104,What types of online harassment are studied?,section,words,5,0.2,0.5
+1909.13104,What types of online harassment are studied?,section,bigrams,1,0.0,0.0
+1909.13104,What types of online harassment are studied?,section,bigrams,3,0.0,0.0
+1909.13104,What types of online harassment are studied?,section,bigrams,5,0.2,0.5
+1909.13104,What was the baseline?,fixed,words,1,0.0,0.0
+1909.13104,What was the baseline?,fixed,words,3,0.0,0.0
+1909.13104,What was the baseline?,fixed,words,5,0.2,1.0
+1909.13104,What was the baseline?,fixed,bigrams,1,0.0,0.0
+1909.13104,What was the baseline?,fixed,bigrams,3,0.0,0.0
+1909.13104,What was the baseline?,fixed,bigrams,5,0.0,0.0
+1909.13104,What was the baseline?,section,words,1,0.0,0.0
+1909.13104,What was the baseline?,section,words,3,0.0,0.0
+1909.13104,What was the baseline?,section,words,5,0.0,0.0
+1909.13104,What was the baseline?,section,bigrams,1,0.0,0.0
+1909.13104,What was the baseline?,section,bigrams,3,0.0,0.0
+1909.13104,What was the baseline?,section,bigrams,5,0.0,0.0
+1909.13104,What were the datasets used in this paper?,fixed,words,1,1.0,1.0
+1909.13104,What were the datasets used in this paper?,fixed,words,3,0.6666666666666666,1.0
+1909.13104,What were the datasets used in this paper?,fixed,words,5,0.6,1.0
+1909.13104,What were the datasets used in this paper?,fixed,bigrams,1,1.0,0.5
+1909.13104,What were the datasets used in this paper?,fixed,bigrams,3,0.3333333333333333,0.5
+1909.13104,What were the datasets used in this paper?,fixed,bigrams,5,0.2,0.5
+1909.13104,What were the datasets used in this paper?,section,words,1,0.0,0.0
+1909.13104,What were the datasets used in this paper?,section,words,3,0.3333333333333333,0.5
+1909.13104,What were the datasets used in this paper?,section,words,5,0.2,0.5
+1909.13104,What were the datasets used in this paper?,section,bigrams,1,0.0,0.0
+1909.13104,What were the datasets used in this paper?,section,bigrams,3,0.3333333333333333,0.5
+1909.13104,What were the datasets used in this paper?,section,bigrams,5,0.2,0.5
+1910.12574,Do they report results only on English data?,fixed,words,1,0.0,0.0
+1910.12574,Do they report results only on English data?,fixed,words,3,0.0,0.0
+1910.12574,Do they report results only on English data?,fixed,words,5,0.2,1.0
+1910.12574,Do they report results only on English data?,fixed,bigrams,1,0.0,0.0
+1910.12574,Do they report results only on English data?,fixed,bigrams,3,0.0,0.0
+1910.12574,Do they report results only on English data?,fixed,bigrams,5,0.2,1.0
+1910.12574,Do they report results only on English data?,section,words,1,0.0,0.0
+1910.12574,Do they report results only on English data?,section,words,3,0.0,0.0
+1910.12574,Do they report results only on English data?,section,words,5,0.0,0.0
+1910.12574,Do they report results only on English data?,section,bigrams,1,0.0,0.0
+1910.12574,Do they report results only on English data?,section,bigrams,3,0.0,0.0
+1910.12574,Do they report results only on English data?,section,bigrams,5,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,fixed,words,1,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,fixed,words,3,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,fixed,words,5,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,fixed,bigrams,1,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,fixed,bigrams,3,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,fixed,bigrams,5,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,section,words,1,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,section,words,3,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,section,words,5,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,section,bigrams,1,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,section,bigrams,3,0.0,0.0
+1910.12574,What evidence do the authors present that the model can capture some biases in data annotation and collection?,section,bigrams,5,0.0,0.0
+1910.12574,Which publicly available datasets are used?,fixed,words,1,0.0,0.0
+1910.12574,Which publicly available datasets are used?,fixed,words,3,0.0,0.0
+1910.12574,Which publicly available datasets are used?,fixed,words,5,0.4,1.0
+1910.12574,Which publicly available datasets are used?,fixed,bigrams,1,0.0,0.0
+1910.12574,Which publicly available datasets are used?,fixed,bigrams,3,0.0,0.0
+1910.12574,Which publicly available datasets are used?,fixed,bigrams,5,0.4,1.0
+1910.12574,Which publicly available datasets are used?,section,words,1,1.0,1.0
+1910.12574,Which publicly available datasets are used?,section,words,3,0.3333333333333333,1.0
+1910.12574,Which publicly available datasets are used?,section,words,5,0.2,1.0
+1910.12574,Which publicly available datasets are used?,section,bigrams,1,1.0,1.0
+1910.12574,Which publicly available datasets are used?,section,bigrams,3,0.3333333333333333,1.0
+1910.12574,Which publicly available datasets are used?,section,bigrams,5,0.2,1.0
+1910.12574,What baseline is used?,fixed,words,1,1.0,1.0
+1910.12574,What baseline is used?,fixed,words,3,0.3333333333333333,1.0
+1910.12574,What baseline is used?,fixed,words,5,0.2,1.0
+1910.12574,What baseline is used?,fixed,bigrams,1,1.0,1.0
+1910.12574,What baseline is used?,fixed,bigrams,3,0.3333333333333333,1.0
+1910.12574,What baseline is used?,fixed,bigrams,5,0.2,1.0
+1910.12574,What baseline is used?,section,words,1,1.0,1.0
+1910.12574,What baseline is used?,section,words,3,0.6666666666666666,1.0
+1910.12574,What baseline is used?,section,words,5,0.4,1.0
+1910.12574,What baseline is used?,section,bigrams,1,0.0,0.0
+1910.12574,What baseline is used?,section,bigrams,3,0.0,0.0
+1910.12574,What baseline is used?,section,bigrams,5,0.0,0.0
+1910.12574,What new fine-tuning methods are presented?,fixed,words,1,1.0,1.0
+1910.12574,What new fine-tuning methods are presented?,fixed,words,3,0.3333333333333333,1.0
+1910.12574,What new fine-tuning methods are presented?,fixed,words,5,0.4,1.0
+1910.12574,What new fine-tuning methods are presented?,fixed,bigrams,1,1.0,0.6
+1910.12574,What new fine-tuning methods are presented?,fixed,bigrams,3,0.3333333333333333,0.6
+1910.12574,What new fine-tuning methods are presented?,fixed,bigrams,5,0.4,0.6
+1910.12574,What new fine-tuning methods are presented?,section,words,1,1.0,0.2
+1910.12574,What new fine-tuning methods are presented?,section,words,3,0.3333333333333333,0.2
+1910.12574,What new fine-tuning methods are presented?,section,words,5,0.4,0.4
+1910.12574,What new fine-tuning methods are presented?,section,bigrams,1,1.0,0.2
+1910.12574,What new fine-tuning methods are presented?,section,bigrams,3,0.3333333333333333,0.2
+1910.12574,What new fine-tuning methods are presented?,section,bigrams,5,0.4,0.4
+1910.12574,What are the existing biases?,fixed,words,1,1.0,0.5
+1910.12574,What are the existing biases?,fixed,words,3,0.3333333333333333,0.5
+1910.12574,What are the existing biases?,fixed,words,5,0.2,0.5
+1910.12574,What are the existing biases?,fixed,bigrams,1,0.0,0.0
+1910.12574,What are the existing biases?,fixed,bigrams,3,0.0,0.0
+1910.12574,What are the existing biases?,fixed,bigrams,5,0.0,0.0
+1910.12574,What are the existing biases?,section,words,1,0.0,0.0
+1910.12574,What are the existing biases?,section,words,3,0.0,0.0
+1910.12574,What are the existing biases?,section,words,5,0.0,0.0
+1910.12574,What are the existing biases?,section,bigrams,1,0.0,0.0
+1910.12574,What are the existing biases?,section,bigrams,3,0.0,0.0
+1910.12574,What are the existing biases?,section,bigrams,5,0.0,0.0
+1910.12574,What biases does their model capture?,fixed,words,1,0.0,0.0
+1910.12574,What biases does their model capture?,fixed,words,3,0.0,0.0
+1910.12574,What biases does their model capture?,fixed,words,5,0.0,0.0
+1910.12574,What biases does their model capture?,fixed,bigrams,1,0.0,0.0
+1910.12574,What biases does their model capture?,fixed,bigrams,3,0.0,0.0
+1910.12574,What biases does their model capture?,fixed,bigrams,5,0.0,0.0
+1910.12574,What biases does their model capture?,section,words,1,0.0,0.0
+1910.12574,What biases does their model capture?,section,words,3,0.0,0.0
+1910.12574,What biases does their model capture?,section,words,5,0.2,1.0
+1910.12574,What biases does their model capture?,section,bigrams,1,0.0,0.0
+1910.12574,What biases does their model capture?,section,bigrams,3,0.0,0.0
+1910.12574,What biases does their model capture?,section,bigrams,5,0.2,1.0
+1910.12574,What existing approaches do they compare to?,fixed,words,1,0.0,0.0
+1910.12574,What existing approaches do they compare to?,fixed,words,3,0.0,0.0
+1910.12574,What existing approaches do they compare to?,fixed,words,5,0.2,1.0
+1910.12574,What existing approaches do they compare to?,fixed,bigrams,1,0.0,0.0
+1910.12574,What existing approaches do they compare to?,fixed,bigrams,3,0.0,0.0
+1910.12574,What existing approaches do they compare to?,fixed,bigrams,5,0.2,1.0
+1910.12574,What existing approaches do they compare to?,section,words,1,0.0,0.0
+1910.12574,What existing approaches do they compare to?,section,words,3,0.0,0.0
+1910.12574,What existing approaches do they compare to?,section,words,5,0.0,0.0
+1910.12574,What existing approaches do they compare to?,section,bigrams,1,0.0,0.0
+1910.12574,What existing approaches do they compare to?,section,bigrams,3,0.0,0.0
+1910.12574,What existing approaches do they compare to?,section,bigrams,5,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,fixed,words,1,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,fixed,words,3,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,fixed,words,5,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,fixed,bigrams,1,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,fixed,bigrams,3,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,fixed,bigrams,5,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,section,words,1,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,section,words,3,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,section,words,5,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,section,bigrams,1,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,section,bigrams,3,0.0,0.0
+1911.01214,what crowdsourcing platform did they use?,section,bigrams,5,0.0,0.0
+1911.01214,did they crowdsource annotations?,fixed,words,1,0.0,0.0
+1911.01214,did they crowdsource annotations?,fixed,words,3,0.0,0.0
+1911.01214,did they crowdsource annotations?,fixed,words,5,0.0,0.0
+1911.01214,did they crowdsource annotations?,fixed,bigrams,1,0.0,0.0
+1911.01214,did they crowdsource annotations?,fixed,bigrams,3,0.0,0.0
+1911.01214,did they crowdsource annotations?,fixed,bigrams,5,0.0,0.0
+1911.01214,did they crowdsource annotations?,section,words,1,0.0,0.0
+1911.01214,did they crowdsource annotations?,section,words,3,0.0,0.0
+1911.01214,did they crowdsource annotations?,section,words,5,0.2,0.5
+1911.01214,did they crowdsource annotations?,section,bigrams,1,0.0,0.0
+1911.01214,did they crowdsource annotations?,section,bigrams,3,0.0,0.0
+1911.01214,did they crowdsource annotations?,section,bigrams,5,0.2,0.5
+1911.01214,where does their data come from?,fixed,words,1,0.0,0.0
+1911.01214,where does their data come from?,fixed,words,3,0.3333333333333333,0.3333333333333333
+1911.01214,where does their data come from?,fixed,words,5,0.2,0.3333333333333333
+1911.01214,where does their data come from?,fixed,bigrams,1,0.0,0.0
+1911.01214,where does their data come from?,fixed,bigrams,3,0.3333333333333333,0.3333333333333333
+1911.01214,where does their data come from?,fixed,bigrams,5,0.2,0.3333333333333333
+1911.01214,where does their data come from?,section,words,1,1.0,0.6666666666666666
+1911.01214,where does their data come from?,section,words,3,0.3333333333333333,0.6666666666666666
+1911.01214,where does their data come from?,section,words,5,0.2,0.6666666666666666
+1911.01214,where does their data come from?,section,bigrams,1,1.0,0.3333333333333333
+1911.01214,where does their data come from?,section,bigrams,3,0.3333333333333333,0.3333333333333333
+1911.01214,where does their data come from?,section,bigrams,5,0.2,0.3333333333333333
+1911.01214,which existing corpora do they compare with?,fixed,words,1,1.0,0.2
+1911.01214,which existing corpora do they compare with?,fixed,words,3,1.0,0.5
+1911.01214,which existing corpora do they compare with?,fixed,words,5,1.0,0.7
+1911.01214,which existing corpora do they compare with?,fixed,bigrams,1,1.0,0.1
+1911.01214,which existing corpora do they compare with?,fixed,bigrams,3,0.6666666666666666,0.3
+1911.01214,which existing corpora do they compare with?,fixed,bigrams,5,0.6,0.5
+1911.01214,which existing corpora do they compare with?,section,words,1,1.0,0.1
+1911.01214,which existing corpora do they compare with?,section,words,3,1.0,0.3
+1911.01214,which existing corpora do they compare with?,section,words,5,1.0,0.8
+1911.01214,which existing corpora do they compare with?,section,bigrams,1,0.0,0.0
+1911.01214,which existing corpora do they compare with?,section,bigrams,3,0.3333333333333333,0.1
+1911.01214,which existing corpora do they compare with?,section,bigrams,5,0.6,0.4
+1911.01214,what is the size of their corpus?,fixed,words,1,0.0,0.0
+1911.01214,what is the size of their corpus?,fixed,words,3,0.6666666666666666,0.5
+1911.01214,what is the size of their corpus?,fixed,words,5,0.4,0.5
+1911.01214,what is the size of their corpus?,fixed,bigrams,1,0.0,0.0
+1911.01214,what is the size of their corpus?,fixed,bigrams,3,0.3333333333333333,0.5
+1911.01214,what is the size of their corpus?,fixed,bigrams,5,0.2,0.5
+1911.01214,what is the size of their corpus?,section,words,1,0.0,0.0
+1911.01214,what is the size of their corpus?,section,words,3,0.0,0.0
+1911.01214,what is the size of their corpus?,section,words,5,0.2,0.5
+1911.01214,what is the size of their corpus?,section,bigrams,1,0.0,0.0
+1911.01214,what is the size of their corpus?,section,bigrams,3,0.0,0.0
+1911.01214,what is the size of their corpus?,section,bigrams,5,0.2,0.5
+1911.01214,which architectures did they experiment with?,fixed,words,1,1.0,1.0
+1911.01214,which architectures did they experiment with?,fixed,words,3,0.3333333333333333,1.0
+1911.01214,which architectures did they experiment with?,fixed,words,5,0.4,1.0
+1911.01214,which architectures did they experiment with?,fixed,bigrams,1,1.0,0.16666666666666666
+1911.01214,which architectures did they experiment with?,fixed,bigrams,3,0.3333333333333333,0.16666666666666666
+1911.01214,which architectures did they experiment with?,fixed,bigrams,5,0.2,0.16666666666666666
+1911.01214,which architectures did they experiment with?,section,words,1,0.0,0.0
+1911.01214,which architectures did they experiment with?,section,words,3,0.3333333333333333,0.5
+1911.01214,which architectures did they experiment with?,section,words,5,0.6,0.6666666666666666
+1911.01214,which architectures did they experiment with?,section,bigrams,1,0.0,0.0
+1911.01214,which architectures did they experiment with?,section,bigrams,3,0.3333333333333333,0.16666666666666666
+1911.01214,which architectures did they experiment with?,section,bigrams,5,0.2,0.16666666666666666
+1911.01214,what domains are present in the corpus?,fixed,words,1,0.0,0.0
+1911.01214,what domains are present in the corpus?,fixed,words,3,0.3333333333333333,1.0
+1911.01214,what domains are present in the corpus?,fixed,words,5,0.2,1.0
+1911.01214,what domains are present in the corpus?,fixed,bigrams,1,0.0,0.0
+1911.01214,what domains are present in the corpus?,fixed,bigrams,3,0.3333333333333333,1.0
+1911.01214,what domains are present in the corpus?,fixed,bigrams,5,0.2,1.0
+1911.01214,what domains are present in the corpus?,section,words,1,0.0,0.0
+1911.01214,what domains are present in the corpus?,section,words,3,0.0,0.0
+1911.01214,what domains are present in the corpus?,section,words,5,0.0,0.0
+1911.01214,what domains are present in the corpus?,section,bigrams,1,0.0,0.0
+1911.01214,what domains are present in the corpus?,section,bigrams,3,0.0,0.0
+1911.01214,what domains are present in the corpus?,section,bigrams,5,0.0,0.0
+1911.01214,what was the inter-annotator agreement?,fixed,words,1,1.0,0.6666666666666666
+1911.01214,what was the inter-annotator agreement?,fixed,words,3,1.0,0.6666666666666666
+1911.01214,what was the inter-annotator agreement?,fixed,words,5,0.8,0.6666666666666666
+1911.01214,what was the inter-annotator agreement?,fixed,bigrams,1,0.0,0.0
+1911.01214,what was the inter-annotator agreement?,fixed,bigrams,3,0.3333333333333333,0.3333333333333333
+1911.01214,what was the inter-annotator agreement?,fixed,bigrams,5,0.2,0.3333333333333333
+1911.01214,what was the inter-annotator agreement?,section,words,1,0.0,0.0
+1911.01214,what was the inter-annotator agreement?,section,words,3,0.3333333333333333,0.6666666666666666
+1911.01214,what was the inter-annotator agreement?,section,words,5,0.4,0.6666666666666666
+1911.01214,what was the inter-annotator agreement?,section,bigrams,1,0.0,0.0
+1911.01214,what was the inter-annotator agreement?,section,bigrams,3,0.3333333333333333,0.3333333333333333
+1911.01214,what was the inter-annotator agreement?,section,bigrams,5,0.4,0.6666666666666666
+1911.07555,What is the approach of previous work?,fixed,words,1,1.0,0.3333333333333333
+1911.07555,What is the approach of previous work?,fixed,words,3,0.3333333333333333,0.3333333333333333
+1911.07555,What is the approach of previous work?,fixed,words,5,0.4,0.6666666666666666
+1911.07555,What is the approach of previous work?,fixed,bigrams,1,0.0,0.0
+1911.07555,What is the approach of previous work?,fixed,bigrams,3,0.0,0.0
+1911.07555,What is the approach of previous work?,fixed,bigrams,5,0.2,0.6666666666666666
+1911.07555,What is the approach of previous work?,section,words,1,0.0,0.0
+1911.07555,What is the approach of previous work?,section,words,3,0.3333333333333333,0.3333333333333333
+1911.07555,What is the approach of previous work?,section,words,5,0.2,0.3333333333333333
+1911.07555,What is the approach of previous work?,section,bigrams,1,0.0,0.0
+1911.07555,What is the approach of previous work?,section,bigrams,3,0.3333333333333333,0.3333333333333333
+1911.07555,What is the approach of previous work?,section,bigrams,5,0.2,0.3333333333333333
+1911.07555,Is the lexicon the same for all languages?,fixed,words,1,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,fixed,words,3,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,fixed,words,5,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,fixed,bigrams,1,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,fixed,bigrams,3,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,fixed,bigrams,5,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,section,words,1,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,section,words,3,0.3333333333333333,1.0
+1911.07555,Is the lexicon the same for all languages?,section,words,5,0.2,1.0
+1911.07555,Is the lexicon the same for all languages?,section,bigrams,1,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,section,bigrams,3,0.0,0.0
+1911.07555,Is the lexicon the same for all languages?,section,bigrams,5,0.0,0.0
+1911.07555,How do they obtain the lexicon?,fixed,words,1,0.0,0.0
+1911.07555,How do they obtain the lexicon?,fixed,words,3,0.0,0.0
+1911.07555,How do they obtain the lexicon?,fixed,words,5,0.0,0.0
+1911.07555,How do they obtain the lexicon?,fixed,bigrams,1,0.0,0.0
+1911.07555,How do they obtain the lexicon?,fixed,bigrams,3,0.0,0.0
+1911.07555,How do they obtain the lexicon?,fixed,bigrams,5,0.0,0.0
+1911.07555,How do they obtain the lexicon?,section,words,1,0.0,0.0
+1911.07555,How do they obtain the lexicon?,section,words,3,0.0,0.0
+1911.07555,How do they obtain the lexicon?,section,words,5,0.2,1.0
+1911.07555,How do they obtain the lexicon?,section,bigrams,1,0.0,0.0
+1911.07555,How do they obtain the lexicon?,section,bigrams,3,0.0,0.0
+1911.07555,How do they obtain the lexicon?,section,bigrams,5,0.0,0.0
+1911.07555,What evaluation metric is used?,fixed,words,1,0.0,0.0
+1911.07555,What evaluation metric is used?,fixed,words,3,0.0,0.0
+1911.07555,What evaluation metric is used?,fixed,words,5,0.4,1.0
+1911.07555,What evaluation metric is used?,fixed,bigrams,1,0.0,0.0
+1911.07555,What evaluation metric is used?,fixed,bigrams,3,0.0,0.0
+1911.07555,What evaluation metric is used?,fixed,bigrams,5,0.4,1.0
+1911.07555,What evaluation metric is used?,section,words,1,1.0,0.5
+1911.07555,What evaluation metric is used?,section,words,3,0.6666666666666666,1.0
+1911.07555,What evaluation metric is used?,section,words,5,0.4,1.0
+1911.07555,What evaluation metric is used?,section,bigrams,1,1.0,0.5
+1911.07555,What evaluation metric is used?,section,bigrams,3,0.6666666666666666,1.0
+1911.07555,What evaluation metric is used?,section,bigrams,5,0.4,1.0
+1911.07555,Which languages are similar to each other?,fixed,words,1,0.0,0.0
+1911.07555,Which languages are similar to each other?,fixed,words,3,0.3333333333333333,1.0
+1911.07555,Which languages are similar to each other?,fixed,words,5,0.4,1.0
+1911.07555,Which languages are similar to each other?,fixed,bigrams,1,0.0,0.0
+1911.07555,Which languages are similar to each other?,fixed,bigrams,3,0.3333333333333333,1.0
+1911.07555,Which languages are similar to each other?,fixed,bigrams,5,0.2,1.0
+1911.07555,Which languages are similar to each other?,section,words,1,0.0,0.0
+1911.07555,Which languages are similar to each other?,section,words,3,0.0,0.0
+1911.07555,Which languages are similar to each other?,section,words,5,0.0,0.0
+1911.07555,Which languages are similar to each other?,section,bigrams,1,0.0,0.0
+1911.07555,Which languages are similar to each other?,section,bigrams,3,0.0,0.0
+1911.07555,Which languages are similar to each other?,section,bigrams,5,0.0,0.0
+1911.07555,Which datasets are employed for South African languages LID?,fixed,words,1,1.0,1.0
+1911.07555,Which datasets are employed for South African languages LID?,fixed,words,3,1.0,1.0
+1911.07555,Which datasets are employed for South African languages LID?,fixed,words,5,0.8,1.0
+1911.07555,Which datasets are employed for South African languages LID?,fixed,bigrams,1,1.0,0.5
+1911.07555,Which datasets are employed for South African languages LID?,fixed,bigrams,3,0.6666666666666666,1.0
+1911.07555,Which datasets are employed for South African languages LID?,fixed,bigrams,5,0.6,1.0
+1911.07555,Which datasets are employed for South African languages LID?,section,words,1,1.0,0.75
+1911.07555,Which datasets are employed for South African languages LID?,section,words,3,0.6666666666666666,1.0
+1911.07555,Which datasets are employed for South African languages LID?,section,words,5,0.4,1.0
+1911.07555,Which datasets are employed for South African languages LID?,section,bigrams,1,1.0,0.25
+1911.07555,Which datasets are employed for South African languages LID?,section,bigrams,3,0.6666666666666666,1.0
+1911.07555,Which datasets are employed for South African languages LID?,section,bigrams,5,0.4,1.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,fixed,words,1,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,fixed,words,3,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,fixed,words,5,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,fixed,bigrams,1,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,fixed,bigrams,3,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,fixed,bigrams,5,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,section,words,1,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,section,words,3,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,section,words,5,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,section,bigrams,1,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,section,bigrams,3,0.0,0.0
+1911.07555,Does the paper report the performance of a baseline model on South African languages LID?,section,bigrams,5,0.0,0.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,fixed,words,1,0.0,0.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,fixed,words,3,0.3333333333333333,1.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,fixed,words,5,0.2,1.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,fixed,bigrams,1,0.0,0.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,fixed,bigrams,3,0.3333333333333333,1.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,fixed,bigrams,5,0.2,1.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,section,words,1,0.0,0.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,section,words,3,0.0,0.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,section,words,5,0.2,1.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,section,bigrams,1,0.0,0.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,section,bigrams,3,0.0,0.0
+1911.07555,Does the algorithm improve on the state-of-the-art methods?,section,bigrams,5,0.2,1.0
+2004.03090,Which baselines did they compare to?,fixed,words,1,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,words,3,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,words,5,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,bigrams,1,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,bigrams,3,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,bigrams,5,0.0,0.0
+2004.03090,Which baselines did they compare to?,section,words,1,0.0,0.0
+2004.03090,Which baselines did they compare to?,section,words,3,0.3333333333333333,0.3333333333333333
+2004.03090,Which baselines did they compare to?,section,words,5,0.4,1.0
+2004.03090,Which baselines did they compare to?,section,bigrams,1,0.0,0.0
+2004.03090,Which baselines did they compare to?,section,bigrams,3,0.0,0.0
+2004.03090,Which baselines did they compare to?,section,bigrams,5,0.0,0.0
+2004.03090,What dialog tasks was it experimented on?,fixed,words,1,0.0,0.0
+2004.03090,What dialog tasks was it experimented on?,fixed,words,3,0.6666666666666666,1.0
+2004.03090,What dialog tasks was it experimented on?,fixed,words,5,0.6,1.0
+2004.03090,What dialog tasks was it experimented on?,fixed,bigrams,1,0.0,0.0
+2004.03090,What dialog tasks was it experimented on?,fixed,bigrams,3,0.3333333333333333,0.5
+2004.03090,What dialog tasks was it experimented on?,fixed,bigrams,5,0.2,0.5
+2004.03090,What dialog tasks was it experimented on?,section,words,1,1.0,0.5
+2004.03090,What dialog tasks was it experimented on?,section,words,3,0.3333333333333333,0.5
+2004.03090,What dialog tasks was it experimented on?,section,words,5,0.6,1.0
+2004.03090,What dialog tasks was it experimented on?,section,bigrams,1,1.0,0.5
+2004.03090,What dialog tasks was it experimented on?,section,bigrams,3,0.3333333333333333,0.5
+2004.03090,What dialog tasks was it experimented on?,section,bigrams,5,0.2,0.5
+2004.03090,How was annotation done?,fixed,words,1,0.0,0.0
+2004.03090,How was annotation done?,fixed,words,3,0.0,0.0
+2004.03090,How was annotation done?,fixed,words,5,0.2,1.0
+2004.03090,How was annotation done?,fixed,bigrams,1,0.0,0.0
+2004.03090,How was annotation done?,fixed,bigrams,3,0.0,0.0
+2004.03090,How was annotation done?,fixed,bigrams,5,0.2,1.0
+2004.03090,How was annotation done?,section,words,1,0.0,0.0
+2004.03090,How was annotation done?,section,words,3,0.0,0.0
+2004.03090,How was annotation done?,section,words,5,0.2,1.0
+2004.03090,How was annotation done?,section,bigrams,1,0.0,0.0
+2004.03090,How was annotation done?,section,bigrams,3,0.0,0.0
+2004.03090,How was annotation done?,section,bigrams,5,0.0,0.0
+2004.03090,Which news outlets did they focus on?,fixed,words,1,0.0,0.0
+2004.03090,Which news outlets did they focus on?,fixed,words,3,0.0,0.0
+2004.03090,Which news outlets did they focus on?,fixed,words,5,0.0,0.0
+2004.03090,Which news outlets did they focus on?,fixed,bigrams,1,0.0,0.0
+2004.03090,Which news outlets did they focus on?,fixed,bigrams,3,0.0,0.0
+2004.03090,Which news outlets did they focus on?,fixed,bigrams,5,0.0,0.0
+2004.03090,Which news outlets did they focus on?,section,words,1,0.0,0.0
+2004.03090,Which news outlets did they focus on?,section,words,3,0.0,0.0
+2004.03090,Which news outlets did they focus on?,section,words,5,0.2,0.5
+2004.03090,Which news outlets did they focus on?,section,bigrams,1,0.0,0.0
+2004.03090,Which news outlets did they focus on?,section,bigrams,3,0.0,0.0
+2004.03090,Which news outlets did they focus on?,section,bigrams,5,0.2,0.5
+2004.03090,Do the interviews fall under a specific news category? ,fixed,words,1,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,fixed,words,3,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,fixed,words,5,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,fixed,bigrams,1,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,fixed,bigrams,3,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,fixed,bigrams,5,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,section,words,1,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,section,words,3,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,section,words,5,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,section,bigrams,1,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,section,bigrams,3,0.0,0.0
+2004.03090,Do the interviews fall under a specific news category? ,section,bigrams,5,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,words,1,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,words,3,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,words,5,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,bigrams,1,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,bigrams,3,0.0,0.0
+2004.03090,Which baselines did they compare to?,fixed,bigrams,5,0.0,0.0
+2004.03090,Which baselines did they compare to?,section,words,1,0.0,0.0
+2004.03090,Which baselines did they compare to?,section,words,3,0.3333333333333333,1.0
+2004.03090,Which baselines did they compare to?,section,words,5,0.4,1.0
+2004.03090,Which baselines did they compare to?,section,bigrams,1,0.0,0.0
+2004.03090,Which baselines did they compare to?,section,bigrams,3,0.0,0.0
+2004.03090,Which baselines did they compare to?,section,bigrams,5,0.0,0.0
+2004.03090,Which dialog tasks did they experiment on?,fixed,words,1,0.0,0.0
+2004.03090,Which dialog tasks did they experiment on?,fixed,words,3,0.3333333333333333,0.5
+2004.03090,Which dialog tasks did they experiment on?,fixed,words,5,0.6,1.0
+2004.03090,Which dialog tasks did they experiment on?,fixed,bigrams,1,0.0,0.0
+2004.03090,Which dialog tasks did they experiment on?,fixed,bigrams,3,0.0,0.0
+2004.03090,Which dialog tasks did they experiment on?,fixed,bigrams,5,0.0,0.0
+2004.03090,Which dialog tasks did they experiment on?,section,words,1,1.0,0.5
+2004.03090,Which dialog tasks did they experiment on?,section,words,3,0.6666666666666666,0.5
+2004.03090,Which dialog tasks did they experiment on?,section,words,5,0.6,1.0
+2004.03090,Which dialog tasks did they experiment on?,section,bigrams,1,1.0,0.5
+2004.03090,Which dialog tasks did they experiment on?,section,bigrams,3,0.3333333333333333,0.5
+2004.03090,Which dialog tasks did they experiment on?,section,bigrams,5,0.2,0.5
+2004.03090,Which news sources do the transcripts come from?,fixed,words,1,1.0,1.0
+2004.03090,Which news sources do the transcripts come from?,fixed,words,3,0.3333333333333333,1.0
+2004.03090,Which news sources do the transcripts come from?,fixed,words,5,0.2,1.0
+2004.03090,Which news sources do the transcripts come from?,fixed,bigrams,1,1.0,1.0
+2004.03090,Which news sources do the transcripts come from?,fixed,bigrams,3,0.3333333333333333,1.0
+2004.03090,Which news sources do the transcripts come from?,fixed,bigrams,5,0.2,1.0
+2004.03090,Which news sources do the transcripts come from?,section,words,1,1.0,1.0
+2004.03090,Which news sources do the transcripts come from?,section,words,3,0.3333333333333333,1.0
+2004.03090,Which news sources do the transcripts come from?,section,words,5,0.2,1.0
+2004.03090,Which news sources do the transcripts come from?,section,bigrams,1,1.0,1.0
+2004.03090,Which news sources do the transcripts come from?,section,bigrams,3,0.3333333333333333,1.0
+2004.03090,Which news sources do the transcripts come from?,section,bigrams,5,0.2,1.0
+1603.01514,What baseline model is used?,fixed,words,1,0.0,0.0
+1603.01514,What baseline model is used?,fixed,words,3,0.0,0.0
+1603.01514,What baseline model is used?,fixed,words,5,0.0,0.0
+1603.01514,What baseline model is used?,fixed,bigrams,1,0.0,0.0
+1603.01514,What baseline model is used?,fixed,bigrams,3,0.0,0.0
+1603.01514,What baseline model is used?,fixed,bigrams,5,0.0,0.0
+1603.01514,What baseline model is used?,section,words,1,0.0,0.0
+1603.01514,What baseline model is used?,section,words,3,0.0,0.0
+1603.01514,What baseline model is used?,section,words,5,0.0,0.0
+1603.01514,What baseline model is used?,section,bigrams,1,0.0,0.0
+1603.01514,What baseline model is used?,section,bigrams,3,0.0,0.0
+1603.01514,What baseline model is used?,section,bigrams,5,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,fixed,words,1,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,fixed,words,3,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,fixed,words,5,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,fixed,bigrams,1,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,fixed,bigrams,3,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,fixed,bigrams,5,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,section,words,1,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,section,words,3,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,section,words,5,0.2,0.5
+1603.01514,Which additional latent variables are used in the model?,section,bigrams,1,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,section,bigrams,3,0.0,0.0
+1603.01514,Which additional latent variables are used in the model?,section,bigrams,5,0.2,0.5
+1603.01514,Which parallel corpora are used?,fixed,words,1,1.0,1.0
+1603.01514,Which parallel corpora are used?,fixed,words,3,0.3333333333333333,1.0
+1603.01514,Which parallel corpora are used?,fixed,words,5,0.4,1.0
+1603.01514,Which parallel corpora are used?,fixed,bigrams,1,0.0,0.0
+1603.01514,Which parallel corpora are used?,fixed,bigrams,3,0.0,0.0
+1603.01514,Which parallel corpora are used?,fixed,bigrams,5,0.0,0.0
+1603.01514,Which parallel corpora are used?,section,words,1,1.0,1.0
+1603.01514,Which parallel corpora are used?,section,words,3,0.6666666666666666,1.0
+1603.01514,Which parallel corpora are used?,section,words,5,0.4,1.0
+1603.01514,Which parallel corpora are used?,section,bigrams,1,0.0,0.0
+1603.01514,Which parallel corpora are used?,section,bigrams,3,0.0,0.0
+1603.01514,Which parallel corpora are used?,section,bigrams,5,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",fixed,words,1,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",fixed,words,3,0.3333333333333333,1.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",fixed,words,5,0.2,1.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",fixed,bigrams,1,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",fixed,bigrams,3,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",fixed,bigrams,5,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",section,words,1,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",section,words,3,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",section,words,5,0.4,1.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",section,bigrams,1,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",section,bigrams,3,0.0,0.0
+1603.01514,"Overall, does having parallel data improve semantic role induction across multiple languages?",section,bigrams,5,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,fixed,words,1,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,fixed,words,3,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,fixed,words,5,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,fixed,bigrams,1,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,fixed,bigrams,3,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,fixed,bigrams,5,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,section,words,1,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,section,words,3,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,section,words,5,0.2,1.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,section,bigrams,1,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,section,bigrams,3,0.0,0.0
+1603.01514,Do they add one latent variable for each language pair in their Bayesian model?,section,bigrams,5,0.2,1.0
+1603.01514,What does an individual model consist of?,fixed,words,1,1.0,1.0
+1603.01514,What does an individual model consist of?,fixed,words,3,0.6666666666666666,1.0
+1603.01514,What does an individual model consist of?,fixed,words,5,0.6,1.0
+1603.01514,What does an individual model consist of?,fixed,bigrams,1,1.0,1.0
+1603.01514,What does an individual model consist of?,fixed,bigrams,3,0.3333333333333333,1.0
+1603.01514,What does an individual model consist of?,fixed,bigrams,5,0.2,1.0
+1603.01514,What does an individual model consist of?,section,words,1,1.0,1.0
+1603.01514,What does an individual model consist of?,section,words,3,0.3333333333333333,1.0
+1603.01514,What does an individual model consist of?,section,words,5,0.6,1.0
+1603.01514,What does an individual model consist of?,section,bigrams,1,1.0,1.0
+1603.01514,What does an individual model consist of?,section,bigrams,3,0.3333333333333333,1.0
+1603.01514,What does an individual model consist of?,section,bigrams,5,0.2,1.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,fixed,words,1,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,fixed,words,3,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,fixed,words,5,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,fixed,bigrams,1,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,fixed,bigrams,3,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,fixed,bigrams,5,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,section,words,1,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,section,words,3,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,section,words,5,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,section,bigrams,1,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,section,bigrams,3,0.0,0.0
+1603.01514,Do they improve on state-of-the-art semantic role induction?,section,bigrams,5,0.0,0.0

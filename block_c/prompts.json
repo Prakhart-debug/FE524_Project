@@ -1,0 +1,314 @@
+[
+  {
+    "question_id": "0fc2b5bc2ead08a6fe0280fb3a47477c6df1587c",
+    "kind": "qasper",
+    "question": "Paper: A Bayesian Model of Multilingual Unsupervised Semantic Role Induction\nQuestion: Do they improve on state-of-the-art semantic role induction?",
+    "paper_ids": [
+      "1603.01514"
+    ]
+  },
+  {
+    "question_id": "079e654c97508c521c07ab4d24cdaaede5602c61",
+    "kind": "qasper",
+    "question": "Paper: Tweet Acts: A Speech Act Classifier for Twitter\nQuestion: who labelled the tweets?",
+    "paper_ids": [
+      "1605.05156"
+    ]
+  },
+  {
+    "question_id": "4e63454275380787ebd0e38aa885977332ab33af",
+    "kind": "qasper",
+    "question": "Paper: Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset\nQuestion: what evaluation metrics were used?",
+    "paper_ids": [
+      "1708.01065"
+    ]
+  },
+  {
+    "question_id": "64f7337970e8d1989b2e1f7106d86f73c4a3d0af",
+    "kind": "qasper",
+    "question": "Paper: The Rapidly Changing Landscape of Conversational Agents\nQuestion: What type of statistical models were used initially?",
+    "paper_ids": [
+      "1803.08419"
+    ]
+  },
+  {
+    "question_id": "4130651509403becc468bdbe973e63d3716beade",
+    "kind": "qasper",
+    "question": "Paper: Neural network approach to classifying alarming student responses to online assessment\nQuestion: What type of neural network models are used?",
+    "paper_ids": [
+      "1809.08899"
+    ]
+  },
+  {
+    "question_id": "08c0d4db14773cbed8a63e69381a2265e85f8765",
+    "kind": "qasper",
+    "question": "Paper: Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\nQuestion: Where are the professional profiles crawled from?",
+    "paper_ids": [
+      "1901.05389"
+    ]
+  },
+  {
+    "question_id": "1b72aa2ec3ce02131e60626639f0cf2056ec23ca",
+    "kind": "qasper",
+    "question": "Paper: Predicting the Type and Target of Offensive Posts in Social Media\nQuestion: How long is the dataset for each step of hierarchy?",
+    "paper_ids": [
+      "1902.09666"
+    ]
+  },
+  {
+    "question_id": "1462eb312944926469e7cee067dfc7f1267a2a8c",
+    "kind": "qasper",
+    "question": "Paper: Named Entity Recognition for Nepali Language\nQuestion: How many different types of entities exist in the dataset?",
+    "paper_ids": [
+      "1908.05828"
+    ]
+  },
+  {
+    "question_id": "2ee4ecf98ef7d02c9e4d103968098fe35f067bbb",
+    "kind": "qasper",
+    "question": "Paper: Controversy in Context\nQuestion: what are the existing datasets for this task?",
+    "paper_ids": [
+      "1908.07491"
+    ]
+  },
+  {
+    "question_id": "1e775cf30784e6b1c2b573294a82e145a3f959bb",
+    "kind": "qasper",
+    "question": "Paper: Attention-based method for categorizing different types of online harassment language\nQuestion: What language(s) is/are represented in the dataset?",
+    "paper_ids": [
+      "1909.13104"
+    ]
+  },
+  {
+    "question_id": "1062a0506c3691a93bb914171c2701d2ae9621cb",
+    "kind": "qasper",
+    "question": "Paper: FacTweet: Profiling Fake News Twitter Accounts\nQuestion: What features are extracted?",
+    "paper_ids": [
+      "1910.06592"
+    ]
+  },
+  {
+    "question_id": "41b2355766a4260f41b477419d44c3fd37f3547d",
+    "kind": "qasper",
+    "question": "Paper: A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media\nQuestion: What are the existing biases?",
+    "paper_ids": [
+      "1910.12574"
+    ]
+  },
+  {
+    "question_id": "29794bda61665a1fbe736111e107fd181eacba1b",
+    "kind": "qasper",
+    "question": "Paper: A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking\nQuestion: where does their data come from?",
+    "paper_ids": [
+      "1911.01214"
+    ]
+  },
+  {
+    "question_id": "012b8a89aea27485797373adbcda32f16f9d7b54",
+    "kind": "qasper",
+    "question": "Paper: Short Text Language Identification for Under Resourced Languages\nQuestion: What is the approach of previous work?",
+    "paper_ids": [
+      "1911.07555"
+    ]
+  },
+  {
+    "question_id": "25e6ba07285155266c3154d3e2ca1ae05c2f7f2d",
+    "kind": "qasper",
+    "question": "Paper: Interview: A Large-Scale Open-Source Corpus of Media Dialog\nQuestion: Which baselines did they compare to?",
+    "paper_ids": [
+      "2004.03090"
+    ]
+  },
+  {
+    "question_id": "111afb77cfbf4c98e0458606378fa63a0e965e36",
+    "kind": "qasper",
+    "question": "Paper: A Bayesian Model of Multilingual Unsupervised Semantic Role Induction\nQuestion: Overall, does having parallel data improve semantic role induction across multiple languages?",
+    "paper_ids": [
+      "1603.01514"
+    ]
+  },
+  {
+    "question_id": "415014a5bcd83df52c9307ad16fab1f03d80f705",
+    "kind": "qasper",
+    "question": "Paper: Tweet Acts: A Speech Act Classifier for Twitter\nQuestion: What syntactic and semantic features are proposed?",
+    "paper_ids": [
+      "1605.05156"
+    ]
+  },
+  {
+    "question_id": "86d1c990c1639490c239c3dbf5492ecc44ab6652",
+    "kind": "qasper",
+    "question": "Paper: Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset\nQuestion: how many experts were there?",
+    "paper_ids": [
+      "1708.01065"
+    ]
+  },
+  {
+    "question_id": "833d3ae7613500f2867ed8b33d233d71781014e7",
+    "kind": "qasper",
+    "question": "Paper: The Rapidly Changing Landscape of Conversational Agents\nQuestion: What GAN and RL approaches are used?",
+    "paper_ids": [
+      "1803.08419"
+    ]
+  },
+  {
+    "question_id": "6b302280522c350c4d1527d8c6ebc5b470f9314c",
+    "kind": "qasper",
+    "question": "Paper: Neural network approach to classifying alarming student responses to online assessment\nQuestion: How is severity identified and what metric is used to quantify it?",
+    "paper_ids": [
+      "1809.08899"
+    ]
+  },
+  {
+    "question_id": "2cb20bae085b67e357ab1e18ebafeac4bbde5b4a",
+    "kind": "qasper",
+    "question": "Paper: Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\nQuestion: What kind of inference model do they build to estimate socioeconomic status?",
+    "paper_ids": [
+      "1901.05389"
+    ]
+  },
+  {
+    "question_id": "290ee79b5e3872e0496a6a0fc9b103ab7d8f6c30",
+    "kind": "qasper",
+    "question": "Paper: Predicting the Type and Target of Offensive Posts in Social Media\nQuestion: What are the three layers of the annotation scheme?",
+    "paper_ids": [
+      "1902.09666"
+    ]
+  },
+  {
+    "question_id": "567dc9bad8428ea9a2658c88203a0ed0f8da0dc3",
+    "kind": "qasper",
+    "question": "Paper: Named Entity Recognition for Nepali Language\nQuestion: What is the best model?",
+    "paper_ids": [
+      "1908.05828"
+    ]
+  },
+  {
+    "question_id": "376e8ed6e039e07c892c77b7525778178d56acb7",
+    "kind": "qasper",
+    "question": "Paper: Controversy in Context\nQuestion: did they crowdsource annotations?",
+    "paper_ids": [
+      "1908.07491"
+    ]
+  },
+  {
+    "question_id": "203337c15bd1ee05763c748391d295a1f6415b9b",
+    "kind": "qasper",
+    "question": "Paper: Attention-based method for categorizing different types of online harassment language\nQuestion: Which variation provides the best results on this dataset?",
+    "paper_ids": [
+      "1909.13104"
+    ]
+  },
+  {
+    "question_id": "2317ca8d475b01f6632537b95895608dc40c4415",
+    "kind": "qasper",
+    "question": "Paper: FacTweet: Profiling Fake News Twitter Accounts\nQuestion: How is a \"chunk of posts\" defined in this work?",
+    "paper_ids": [
+      "1910.06592"
+    ]
+  },
+  {
+    "question_id": "81a35b9572c9d574a30cc2164f47750716157fc8",
+    "kind": "qasper",
+    "question": "Paper: A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media\nQuestion: What existing approaches do they compare to?",
+    "paper_ids": [
+      "1910.12574"
+    ]
+  },
+  {
+    "question_id": "4ed58d828cd6bb9beca1471a9fa9f5e77488b1d1",
+    "kind": "qasper",
+    "question": "Paper: A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking\nQuestion: which architectures did they experiment with?",
+    "paper_ids": [
+      "1911.01214"
+    ]
+  },
+  {
+    "question_id": "0ab3df10f0b7203e859e9b62ffa7d6d79ffbbe50",
+    "kind": "qasper",
+    "question": "Paper: Short Text Language Identification for Under Resourced Languages\nQuestion: What evaluation metric is used?",
+    "paper_ids": [
+      "1911.07555"
+    ]
+  },
+  {
+    "question_id": "369d7bc5351409910c7a5e05c0cbb5abab8e50ec",
+    "kind": "qasper",
+    "question": "Paper: Interview: A Large-Scale Open-Source Corpus of Media Dialog\nQuestion: Do the interviews fall under a specific news category? ",
+    "paper_ids": [
+      "2004.03090"
+    ]
+  },
+  {
+    "question_id": "comparison-01",
+    "kind": "comparison",
+    "question": "Paper A: Predicting the Type and Target of Offensive Posts in Social Media\nPaper B: Attention-based method for categorizing different types of online harassment language\nQuestion: What are the three levels of the OLID annotation hierarchy in Paper A, and what three subcategories does Paper B use for harassment tweets?",
+    "paper_ids": [
+      "1902.09666",
+      "1909.13104"
+    ]
+  },
+  {
+    "question_id": "comparison-02",
+    "kind": "comparison",
+    "question": "Paper A: Attention-based method for categorizing different types of online harassment language\nPaper B: A BERT-Based Transfer Learning Approach for Hate Speech Detection in Online Social Media\nQuestion: How does Paper A add examples for underrepresented classes, and how does Paper B initialize and adapt its language model for hate speech classification?",
+    "paper_ids": [
+      "1909.13104",
+      "1910.12574"
+    ]
+  },
+  {
+    "question_id": "comparison-03",
+    "kind": "comparison",
+    "question": "Paper A: Predicting the Type and Target of Offensive Posts in Social Media\nPaper B: FacTweet: Profiling Fake News Twitter Accounts\nQuestion: Which paper labels individual tweets, which labels accounts, and how does the account-level system combine chunk predictions?",
+    "paper_ids": [
+      "1902.09666",
+      "1910.06592"
+    ]
+  },
+  {
+    "question_id": "comparison-04",
+    "kind": "comparison",
+    "question": "Paper A: FacTweet: Profiling Fake News Twitter Accounts\nPaper B: A Richly Annotated Corpus for Different Tasks in Automated Fact-Checking\nQuestion: What is the unit whose factuality or verdict is predicted in each paper, and what evidence does each system use for that prediction?",
+    "paper_ids": [
+      "1910.06592",
+      "1911.01214"
+    ]
+  },
+  {
+    "question_id": "comparison-05",
+    "kind": "comparison",
+    "question": "Paper A: Reader-Aware Multi-Document Summarization: An Enhanced Model and The First Dataset\nPaper B: Interview: A Large-Scale Open-Source Corpus of Media Dialog\nQuestion: What source material is collected in each dataset, and how large is each in its own reported unit of topics or transcripts?",
+    "paper_ids": [
+      "1708.01065",
+      "2004.03090"
+    ]
+  },
+  {
+    "question_id": "comparison-06",
+    "kind": "comparison",
+    "question": "Paper A: Tweet Acts: A Speech Act Classifier for Twitter\nPaper B: Predicting the Type and Target of Offensive Posts in Social Media\nQuestion: What cross-validation setup does Paper A describe for its classifier evaluation, and what primary aggregate metric does Paper B report for OLID?",
+    "paper_ids": [
+      "1605.05156",
+      "1902.09666"
+    ]
+  },
+  {
+    "question_id": "comparison-07",
+    "kind": "comparison",
+    "question": "Paper A: Named Entity Recognition for Nepali Language\nPaper B: Short Text Language Identification for Under Resourced Languages\nQuestion: How do the prediction targets differ between the Nepali named entity system and the South African language identification system?",
+    "paper_ids": [
+      "1908.05828",
+      "1911.07555"
+    ]
+  },
+  {
+    "question_id": "comparison-08",
+    "kind": "comparison",
+    "question": "Paper A: Location, Occupation, and Semantics based Socioeconomic Status Inference on Twitter\nPaper B: Controversy in Context\nQuestion: Where does Paper A's census-based socioeconomic signal come from, and how does Paper B obtain the scores for Dataset III?",
+    "paper_ids": [
+      "1901.05389",
+      "1908.07491"
+    ]
+  }
+]

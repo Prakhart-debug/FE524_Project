@@ -1,0 +1,21 @@
+[
+  {
+    "question_id": "demo-qa-01",
+    "kind": "qasper",
+    "paper_ids": ["synthetic_a"],
+    "question": "Which metric did the synthetic Paper A report?",
+    "reference_answers": ["macro F1", "macro-averaged F1"],
+    "evidence": [{"paper_id": "synthetic_a", "text": "Paper A reports macro F1."}]
+  },
+  {
+    "question_id": "demo-comparison-01",
+    "kind": "comparison",
+    "paper_ids": ["synthetic_a", "synthetic_b"],
+    "question": "Which metric did each synthetic paper report?",
+    "reference_answers": ["Paper A reported macro F1. Paper B reported accuracy."],
+    "evidence": [
+      {"paper_id": "synthetic_a", "page": 2, "text": "Paper A reports macro F1."},
+      {"paper_id": "synthetic_b", "page": 3, "text": "Paper B reports accuracy."}
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "paper_id": "1902.09666",
+  "title": "Predicting the Type and Target of Offensive Posts in Social Media",
+  "authors": [
+    "Marcos Zampieri",
+    "Shervin Malmasi",
+    "Preslav Nakov",
+    "Sara Rosenthal",
+    "Noura Farra",
+    "Ritesh Kumar"
+  ],
+  "research_objective": "The paper aims to identify offensive posts in social media and further classify their type and target. It addresses the lack of datasets and approaches that jointly capture these distinctions.",
+  "methodology": "The authors introduce a three-level hierarchical annotation scheme and the OLID dataset of English tweets. They compare a word-unigram linear SVM, a BiLSTM with pretrained and trainable embeddings, and a CNN across the three classification levels.",
+  "datasets": [
+    "Offensive Language Identification Dataset (OLID)"
+  ],
+  "evaluation_metrics": [
+    "Precision",
+    "Recall",
+    "F1-score",
+    "Macro-averaged F1-score",
+    "Weighted-average F1-score"
+  ],
+  "key_results": "The CNN achieved the best macro-F1 for offensive language detection (0.80) and offense-type categorization (0.69). For target identification, the CNN and BiLSTM each achieved macro-F1 of 0.47; all models had an F1-score of 0 for the OTH class with the neural models.",
+  "limitations": "The authors note that the target-identification task is challenging because OTH combines heterogeneous targets and has fewer training examples than the other target classes. They also identify the limited number of instances for some classes as a data-collection challenge."
+}

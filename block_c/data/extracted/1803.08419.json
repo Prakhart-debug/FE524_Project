@@ -1,0 +1,24 @@
+{
+  "paper_id": "1803.08419",
+  "title": "The Rapidly Changing Landscape of Conversational Agents",
+  "authors": [
+    "Vinayak Mathur",
+    "Arpit Singh"
+  ],
+  "research_objective": "To survey the development of conversational agents, from early rule-based systems to recent statistical, neural, adversarial, and reinforcement-learning approaches. The paper also reviews key challenges, including context, persona, and evaluation.",
+  "methodology": "A literature survey organized around the evolution of conversational-agent methods and challenges. It summarizes and compares previously published systems rather than proposing or experimentally evaluating a new model.",
+  "datasets": [],
+  "evaluation_metrics": [
+    "BLEU",
+    "perplexity",
+    "task success rate",
+    "dialog-act classification error rate",
+    "false alarm rate",
+    "detection rate",
+    "human rating",
+    "reward/objective score",
+    "machine-vs-random accuracy"
+  ],
+  "key_results": "The survey identifies sequence-to-sequence neural models as a major turning point in conversational-agent development and reviews extensions using dialogue context, external knowledge, reinforcement learning, persona, and emotion. It notes that evaluation remains an open problem because common automatic metrics such as BLEU and perplexity correlate weakly with human judgments.",
+  "limitations": "The paper does not state specific limitations of the survey itself. It describes field-level limitations, including scarce dialogue data, lack of context and common-sense grounding, cold-start and noise sensitivity in reinforcement-learning systems, and inadequate evaluation metrics."
+}
