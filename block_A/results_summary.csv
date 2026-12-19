@@ -18,7 +18,7 @@ title,exact_match,15/15
 "evaluation_metrics (high, n=10)",mean_precision,0.88
 "evaluation_metrics (high, n=10)",mean_recall,1.0
 "evaluation_metrics (high, n=10)",mean_f1,0.889
-research_objective,mean_rating_0_to_2,还没打分
-methodology,mean_rating_0_to_2,还没打分
-key_results,mean_rating_0_to_2,还没打分
-limitations,mean_rating_0_to_2,还没打分
+research_objective,mean_rating_0_to_2,2.0 (n=15)
+methodology,mean_rating_0_to_2,2.0 (n=15)
+key_results,mean_rating_0_to_2,2.0 (n=15)
+limitations,mean_rating_0_to_2,1.93 (n=15)
