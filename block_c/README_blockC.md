@@ -34,7 +34,7 @@ The chunk and embedding files are included, so `c2_assistant.py` does not embed 
 
 For a Vercel Flask deployment, set the project Root Directory to `block_c`. The `pyproject.toml` entry point loads `c4_app:app`. Keep `OPENAI_API_KEY` configured for the existing demo.
 
-1. Connect hosted Postgres and run `visits.sql` once against that database.
+1. Connect hosted Postgres. The first recorded visit creates the table using `visits.sql`. If the connection role lacks permission to create tables, run `visits.sql` once with the database owner before deploying.
 2. Set `VISITS_DATABASE_URL` to the database connection string and `VISITS_ADMIN_PASSWORD` to a strong, unique password in Vercel's Production environment. Keep both values server-side.
 3. Redeploy. Open `/admin/visits` on the production site and sign in with username `admin` and the configured password.
 

@@ -4,6 +4,7 @@ import os
 from datetime import datetime, timezone
 from hmac import compare_digest
 from ipaddress import ip_address
+from pathlib import Path
 from urllib.parse import unquote
 from zoneinfo import ZoneInfo
 
@@ -24,6 +25,23 @@ def database_url():
 
 def location_header(name, limit):
     return unquote(request.headers.get(name, "")).strip()[:limit] or None
+
+
+def ensure_schema(db):
+    table_exists = (
+        "SELECT EXISTS (SELECT FROM pg_catalog.pg_tables "
+        "WHERE schemaname = current_schema() AND tablename = 'demo_visits')"
+    )
+    if db.execute(table_exists).fetchone()[0]:
+        return False
+
+    # Serialize initial setup across concurrent Vercel instances.
+    db.execute("SELECT pg_advisory_xact_lock(524, 1)")
+    if db.execute(table_exists).fetchone()[0]:
+        return False
+
+    db.execute(Path(__file__).with_name("visits.sql").read_text(encoding="utf-8"))
+    return True
 
 
 @visits.after_app_request
@@ -54,6 +72,7 @@ def log_page_open(response):
 
     try:
         with psycopg.connect(url, connect_timeout=2) as db:
+            created_schema = ensure_schema(db)
             db.execute(
                 "DELETE FROM demo_visits WHERE opened_at < now() - interval '30 days'"
             )
@@ -62,7 +81,9 @@ def log_page_open(response):
                 "VALUES (%s, %s, %s, %s, %s)",
                 (opened_at, ip, city, region, country),
             )
-    except psycopg.Error:
+        if created_schema:
+            print("Initialized visit storage and recorded the first visit.", flush=True)
+    except (OSError, psycopg.Error):
         current_app.logger.warning("Unable to record a site visit.")
     return response
 
