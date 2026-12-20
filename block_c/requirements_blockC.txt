@@ -1,6 +1,1 @@
-openai
-python-dotenv
-numpy
-pandas
-tiktoken
-flask
+-r requirements.txt

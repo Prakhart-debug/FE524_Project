@@ -11,8 +11,10 @@ import threading
 import time
 from flask import Flask, Response, jsonify, request, send_from_directory
 from c2_assistant import client, MODEL, tools, functions, instructions, chunks
+from visits import visits
 
 app = Flask(__name__, static_folder="app", static_url_path="")
+app.register_blueprint(visits)
 app.config["SEND_FILE_MAX_AGE_DEFAULT"] = 3600          # browser caching for static files
 client = client.with_options(timeout=90)                # do not hang on a slow API call
 

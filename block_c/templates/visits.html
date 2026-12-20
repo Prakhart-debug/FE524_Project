@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Visit history</title>
+  <style>
+    :root { color-scheme: dark; font: 1rem system-ui, sans-serif; background: #17191e; color: #edf0f5; }
+    body { max-width: 58rem; margin: 4rem auto; padding: 0 1.25rem; }
+    h1 { margin-bottom: .4rem; }
+    p { color: #bec5d1; line-height: 1.5; }
+    .table { overflow-x: auto; border: 1px solid #404752; border-radius: .7rem; }
+    table { border-collapse: collapse; width: 100%; text-align: left; }
+    th, td { padding: .8rem 1rem; border-bottom: 1px solid #404752; }
+    th { background: #232731; }
+    tr:last-child td { border-bottom: 0; }
+    time, code { white-space: nowrap; font-variant-numeric: tabular-nums; }
+    nav { display: flex; gap: 1rem; align-items: center; margin-top: 1.25rem; }
+    a { color: #adccff; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Visit history</h1>
+    <p>Site opens from the last 30 days, newest first. Locations are estimated from public IP addresses.</p>
+    {% if rows %}
+    <div class="table" tabindex="0" role="region" aria-label="Recorded visits">
+      <table>
+        <thead>
+          <tr><th scope="col">Opened (New York time)</th><th scope="col">Approximate location</th><th scope="col">Public IP</th></tr>
+        </thead>
+        <tbody>
+          {% for stamp, ip, city, region, country in rows %}
+          <tr>
+            <td><time datetime="{{ stamp.isoformat() }}">{{ stamp.astimezone(timezone).strftime('%b %d, %Y %I:%M:%S %p %Z') }}</time></td>
+            <td>{{ ([city, region, country] | reject('none') | join(', ')) or 'Unknown' }}</td>
+            <td><code>{{ ip }}</code></td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <p>{{ 'No visits recorded yet.' if page == 1 else 'No visits on this page.' }}</p>
+    {% endif %}
+    {% if page > 1 or has_next %}
+    <nav aria-label="Visit history pages">
+      {% if page > 1 %}<a href="{{ url_for('visits.dashboard', page=page - 1) }}">Newer</a>{% endif %}
+      <span>Page {{ page }}</span>
+      {% if has_next %}<a href="{{ url_for('visits.dashboard', page=page + 1) }}">Older</a>{% endif %}
+    </nav>
+    {% endif %}
+  </main>
+</body>
+</html>

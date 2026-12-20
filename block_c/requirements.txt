@@ -1,0 +1,7 @@
+openai
+python-dotenv
+numpy
+pandas
+tiktoken
+flask
+psycopg[binary]>=3.2,<4

@@ -30,6 +30,16 @@ python c4_app.py          # then open http://127.0.0.1:5524 (do not open app/ind
 ```
 The chunk and embedding files are included, so `c2_assistant.py` does not embed again.
 
+## Vercel visit dashboard
+
+For a Vercel Flask deployment, set the project Root Directory to `block_c`. The `pyproject.toml` entry point loads `c4_app:app`. Keep `OPENAI_API_KEY` configured for the existing demo.
+
+1. Connect hosted Postgres and run `visits.sql` once against that database.
+2. Set `VISITS_DATABASE_URL` to the database connection string and `VISITS_ADMIN_PASSWORD` to a strong, unique password in Vercel's Production environment. Keep both values server-side.
+3. Redeploy. Open `/admin/visits` on the production site and sign in with username `admin` and the configured password.
+
+The tracker records new home-page requests in production. It shows timestamps in New York time and retains 30 days of history. Expired rows are removed on the next recorded visit.
+
 ## The four tools (function calling)
 | Tool | What it returns |
 |---|---|
